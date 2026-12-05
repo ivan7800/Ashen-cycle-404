@@ -107,3 +107,6 @@ button,input,select{touch-action:manipulation}
 .card:not(.selected){background:linear-gradient(155deg,#313a3a,#161c23);border-color:#80705a}.card img{background:#11191e;box-shadow:0 2px 5px #0007}.card small{color:#d5c7ac}
 @media(max-width:480px){.hero{min-height:215px;background-position:60% 65%}.boss-arena .arena{min-height:125px}.boss-arena .enemy-fighter .combat-sprite{width:78px}.building-visual img{width:48px;height:48px}}
 .high-contrast .hero{background:#12191f}.high-contrast .battle{background:#12191f}
+
+/* Grimdark guardians: distinguish their silhouettes and actual engine mechanics. */
+.guardian-cue{display:grid;gap:3px;padding:7px;border:1px solid var(--region-glow);background:#101820e8;text-align:left;font-size:12px}.guardian-cue strong{color:var(--region)}.guardian-cue small{color:#e1dbd0;line-height:1.35}.guardian-cue.urgent{border-color:#d39780;background:#332027}.guardian-cue.urgent strong{color:#ffbca7}.boss-arena .enemy-fighter{align-self:stretch;align-content:center}.boss-arena .combat-sprite{filter:drop-shadow(0 3px 2px #000b) drop-shadow(0 0 8px var(--region-glow))}.boss-arena .fighter{align-content:center}.high-contrast .guardian-cue{background:#12191f;color:#fff}.high-contrast .guardian-cue strong,.high-contrast .guardian-cue small{color:#fff}
