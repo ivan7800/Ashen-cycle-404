@@ -71,3 +71,9 @@
 - New original raster environments for four chapters and the camp.
 - Camp building level visualization, class preview, battle and card presentation.
 - PWA cache revision and raster asset regression test; RC1 gameplay and saves unchanged.
+
+
+## Unreleased — Grimdark Masterpiece / Guardians
+- Redesigned four guardians and their four independently composed frames.
+- Explicit mechanics cues for armor growth, poison/acceleration, reflection/piercing, and double-attack cadence.
+- No engine or save changes; updated offline cache and regression coverage.

@@ -76,3 +76,8 @@
 - Visual building level indicators and class preview, no changes to engine or save schema.
 - Adds raster integration/cache test. CI and manual artistic acceptance must be checked separately; no new run is claimed here.
 - Remaining: full sprite animation, card art, boss mechanics, balance, narrative, adaptive audio and physical acceptance.
+
+
+## Grimdark Art II — guardians
+- Four bespoke vector pixel-grid designs with separately drawn combat poses. Guardian cues reflect existing combat rules; no new boss phase or balance change.
+- Added cue boundary tests, atlas uniqueness tests, browser fixture cue assertions. New CI run required.

@@ -49,6 +49,8 @@ with sync_playwright() as pw:
   assert fp.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.chapter")==chapter
   fp.reload();fp.wait_for_selector('.boss-arena.chapter-'+str(chapter));assert fp.locator('.boss-arena').count()==1
   assert fp.locator('.board.chapter-'+str(chapter)).count()==1
+  assert fp.locator('.guardian-cue').count()==1
+  assert fp.locator('.guardian-cue strong').inner_text() in ['Armadura acumulada','Coro contenido','Coro desatado','Sentencia de sal','Hambre del vacío','Doble ataque inminente']
   assert fp.locator('.boss-arena').evaluate('(el)=>getComputedStyle(el).backgroundImage').find('grimdark-'+str(chapter)+'.png')>=0
   assert fp.evaluate('''() => Promise.all(Array.from(document.images, i => i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))''')
   fp.screenshot(path=str(ART/('boss-chapter-'+str(chapter+1)+'.png')),full_page=True)
