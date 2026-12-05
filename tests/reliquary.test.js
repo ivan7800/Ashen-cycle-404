@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {freshProfile,startRun,stats,equip} from '../src/engine.js';
+import {compareEquipment} from '../src/equipment-preview.js';
+import {readFileSync} from 'node:fs';
+test('equipment projection agrees with actual equip and preserves original profile',()=>{const p=freshProfile();startRun(p,'sentinel',0,42);const item={id:999,slot:'weapon',rarity:1,level:1,stats:{attack:12,crit:.1}};p.run.inventory.push(item);const before=stats(p),snapshot=structuredClone(p);const deltas=Object.fromEntries(compareEquipment(p,item));assert.deepEqual(p,snapshot);const clone=structuredClone(p);assert.ok(equip(clone,999));const after=stats(clone);for(const k of Object.keys(before))assert.ok(Math.abs((after[k]-before[k])-(deltas[k]??0))<1e-8,k);});
+test('equipment projection respects stat caps and removal of previous item',()=>{const p=freshProfile();startRun(p,'sentinel',0,42);p.run.equipment.ring={stats:{crit:.9,attack:2}};const diff=Object.fromEntries(compareEquipment(p,{slot:'ring',stats:{crit:.95}}));assert.equal(diff.attack,-2);assert.equal(diff.crit,undefined);});
+test('all resident and equipment artwork is unique and cached',()=>{const cache=JSON.parse(readFileSync(new URL('../sw.js',import.meta.url),'utf8').match(/const FILES=(\[[^\n]+\]);/)[1]);const files=['portrait-mara','portrait-oren','portrait-sira','portrait-bel','item-weapon','item-armor','item-shield','item-ring','item-boots'].map(n=>'assets/art/'+n+'.svg');const art=files.map(f=>{assert.ok(cache.includes('./'+f));return readFileSync(new URL('../'+f,import.meta.url),'utf8');});assert.equal(new Set(art).size,9);});
