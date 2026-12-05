@@ -20,6 +20,8 @@ with sync_playwright() as pw:
  page.screenshot(path=str(ART/'camp-desktop.png'),full_page=True)
  page.locator('#seed').fill('42');page.locator('[data-action=start]').click();assert page.locator('.tile').count()==108
  assert page.locator('.route-base').count()>=30
+ assert page.locator('.formation-panel').count()==1
+ assert page.locator('.tile[data-mask]').count()==108
  assert page.locator('.hero-tile img.unit').get_attribute('src').endswith('/sentinel.svg')
  assert page.evaluate('''() => Promise.all(Array.from(document.images, i => i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))''')
  assert page.locator('.encounter [data-action=encounter]').count()==2
