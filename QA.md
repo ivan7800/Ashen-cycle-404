@@ -4,7 +4,7 @@
 
 - Full Control v0.7.0: 54 pruebas Node, Chromium con mando simulado, teclado, audio, capítulos, narrativa, PWA y Pages correctos (run 47566250590).
 - Revisión estática: se cierran reciclaje y talentos tras liquidación, identificadores heredados, guardados con duplicados, posiciones no canónicas, grupos vacíos y estados de combate incoherentes, selector de mando sin opciones disponibles y temporizador con talentos pendientes.
-- Seis pruebas nuevas, incluidas 50 expediciones de muestra distribuidas entre las cinco clases. Resultados y despliegue de RC1 pendientes del workflow. No se alteró el balance deliberadamente. Pruebas físicas, valoración audiovisual y accesibilidad manual pendientes. REA no ejecutado.
+- Seis pruebas nuevas, incluidas 50 expediciones de muestra distribuidas entre las cinco clases. Resultados de RC1 confirmados: 60/60 pruebas Node, Chromium sin errores JS ni HTTP, modo offline, artefactos de capturas y despliegue Pages exitosos en ejecución [47566946776](https://github.com/ivan7800/Ashen-cycle-404/actions/runs/47566946776), commit `4c3f537a4fd44394ea35bf666cd3e2b1342c8ed6`. Las 50 simulaciones del capítulo I dieron 10/10 victorias con cada clase (Centinela, Acechador, Médium, Custodio, Alquimista). La campaña simulada registró victoria en I, II y III, derrota y victoria en IV. Estos resultados no certifican dificultad ni calidad percibida por jugadores. No se alteró el balance deliberadamente. Pruebas físicas, valoración audiovisual y accesibilidad manual pendientes. REA no ejecutado.
 
 
 ## Full Control

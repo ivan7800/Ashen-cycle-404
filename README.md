@@ -15,7 +15,7 @@ Repositorio oficial: https://github.com/ivan7800/Ashen-cycle-404. La primera imp
 
 Después, en GitHub: Settings > Pages > Build and deployment > Source > GitHub Actions. Ejecutar el workflow manualmente si el primer intento fue anterior a la configuración. Las pruebas del motor y el smoke test de Chromium deben pasar antes de publicar.
 
-Jugar en https://ivan7800.github.io/Ashen-cycle-404/ (v0.7.0 confirmada mediante Actions; verificar la última ejecución para la versión vigente).
+Jugar en https://ivan7800.github.io/Ashen-cycle-404/ (v1.0.0-rc.1 confirmada mediante [Actions](https://github.com/ivan7800/Ashen-cycle-404/actions/runs/47566946776); 60/60 pruebas Node y Chromium correctos).
 
 El workflow publica exclusivamente HTML/CSS/JS, imágenes y manifiesto, no pruebas ni herramientas. Alternativamente, para una prueba manual se puede configurar Pages desde `main` / `(root)`; esa alternativa no impone el gate de calidad.
 

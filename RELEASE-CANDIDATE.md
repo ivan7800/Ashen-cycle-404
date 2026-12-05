@@ -7,7 +7,7 @@ Aplicación estática web sin dependencias de ejecución externas. Motor determi
 ## Evidencias previas
 
 - 54 pruebas de Node y navegador Chromium con mando emulado, audio, guardado, restauración offline, viewport móvil, cuatro escenas de jefe y despliegue de v0.7.0: ejecución 47566250590.
-- Pruebas de RC1: consultar la ejecución del commit actual; seis nuevas pruebas incluidas. Los resultados de la simulación de 50 expediciones se imprimen como Class balance sample. Muestra automatizada, no tasas de éxito de jugadores.
+- RC1: [ejecución 47566946776](https://github.com/ivan7800/Ashen-cycle-404/actions/runs/47566946776) del commit `4c3f537a4fd44394ea35bf666cd3e2b1342c8ed6`: 60/60 pruebas Node, Chromium correcto sin errores JS ni HTTP y Pages correcto. Cada clase obtuvo 10/10 victorias en el capítulo I; campaña simulada I, II, III, derrota y victoria en IV. Muestra automatizada, no tasas de éxito de jugadores.
 
 ## Aceptación manual antes de GOLD
 
@@ -18,7 +18,8 @@ Aplicación estática web sin dependencias de ejecución externas. Motor determi
 - [ ] Probar mando físico Xbox y DualShock/DualSense con mapeo estándar; teclado, ratón, táctil y opciones accesibles.
 - [ ] Probar instalación PWA, exportar/importar y arranque offline en Windows y Linux reales; verificar Safari/iOS si se ofrece ese soporte.
 - [ ] Confirmar decisión del titular sobre licencia de distribución; repositorio público no implica licencia abierta.
-- [ ] Confirmar workflow y Pages verdes del commit candidato; verificar URL y versión en Opciones.
+- [x] Confirmar workflow y Pages verdes del commit candidato (ejecución 47566946776).
+- [ ] Verificar URL y versión en Opciones desde equipo de usuario.
 
 ## Limitaciones
 
