@@ -1,4 +1,11 @@
-# Registro de QA · v0.7.0
+# Registro de QA · v1.0.0-rc.1
+
+## Release Candidate 1
+
+- Full Control v0.7.0: 54 pruebas Node, Chromium con mando simulado, teclado, audio, capítulos, narrativa, PWA y Pages correctos (run 47566250590).
+- Revisión estática: se cierran reciclaje y talentos tras liquidación, identificadores heredados, guardados con duplicados, posiciones no canónicas, grupos vacíos y estados de combate incoherentes, selector de mando sin opciones disponibles y temporizador con talentos pendientes.
+- Seis pruebas nuevas, incluidas 50 expediciones de muestra distribuidas entre las cinco clases. Resultados y despliegue de RC1 pendientes del workflow. No se alteró el balance deliberadamente. Pruebas físicas, valoración audiovisual y accesibilidad manual pendientes. REA no ejecutado.
+
 
 ## Full Control
 

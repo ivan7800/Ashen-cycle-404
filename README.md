@@ -1,4 +1,4 @@
-# ASHEN CYCLE 404 · v0.7.0
+# ASHEN CYCLE 404 · v1.0.0-rc.1
 
 Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
 
@@ -15,9 +15,13 @@ Repositorio oficial: https://github.com/ivan7800/Ashen-cycle-404. La primera imp
 
 Después, en GitHub: Settings > Pages > Build and deployment > Source > GitHub Actions. Ejecutar el workflow manualmente si el primer intento fue anterior a la configuración. Las pruebas del motor y el smoke test de Chromium deben pasar antes de publicar.
 
-Jugar en https://ivan7800.github.io/Ashen-cycle-404/ (v0.6.0 confirmada mediante Actions; verificar la última ejecución para la versión vigente).
+Jugar en https://ivan7800.github.io/Ashen-cycle-404/ (v0.7.0 confirmada mediante Actions; verificar la última ejecución para la versión vigente).
 
 El workflow publica exclusivamente HTML/CSS/JS, imágenes y manifiesto, no pruebas ni herramientas. Alternativamente, para una prueba manual se puede configurar Pages desde `main` / `(root)`; esa alternativa no impone el gate de calidad.
+
+## Release Candidate 1
+
+Candidata a versión final, no GOLD. Auditoría de identificadores, acciones después de finalizar, unicidad de progreso, geometría de campamento, grupos de enemigos, vida y coherencia de combate importados. Navegación con selector vacío o sin opciones habilitadas acotada. Nuevas simulaciones de las cinco clases mediante acciones públicas. No se modifican las estadísticas ni se declara equilibrio humano a partir de simulaciones. Véase `RELEASE-CANDIDATE.md` para aceptación manual.
 
 ## Full Control
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0-rc.1 — Release Candidate
+
+- Endurecimiento de validación de guardados y acciones de motor; rechazo de progresos duplicados, grupos vacíos, vida imposible y claves no canónicas.
+- Límite del recorrido de selectores para evitar bucles, velocidad validada y temporizador detenido cuando hay talentos pendientes.
+- Seis regresiones adicionales, incluidas 50 simulaciones de las cinco clases. Lista de aceptación manual y registro de QA; sin cambios de equilibrio intencionados.
+
 ## 0.7.0 — Full Control
 
 - Gamepad API estándar, navegación espacial por cruceta/stick y flechas, confirmación y cancelación, cambio de sección y atajos de combate.
