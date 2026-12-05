@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 — Depth II
+
+- Custodio y Alquimista desbloqueables mediante Vigía y Enfermería, respectivamente; habilidades automáticas propias.
+- Cantor del vacío (curación de aliados) y Coloso de escoria (carga periódica); cartas Osario resonante y Cantera maldita.
+- Quinta rareza, Legendaria: cinco objetos con nombre y bonificación por hueco. Compatible con guardado v1.
+- Siete pruebas nuevas; seis ilustraciones SVG originales provisionales; códice, rareza visual y PWA actualizados.
+
 ## 0.2.0 — Depth I
 
 - Cinco cartas desbloqueables, un enemigo con perforación de defensa y cuatro talentos.

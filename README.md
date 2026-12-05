@@ -1,4 +1,4 @@
-# ASHEN CYCLE 404 · v0.2.0
+# ASHEN CYCLE 404 · v0.3.0
 
 Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
 
@@ -15,17 +15,17 @@ Repositorio oficial: https://github.com/ivan7800/Ashen-cycle-404. La primera imp
 
 Después, en GitHub: Settings > Pages > Build and deployment > Source > GitHub Actions. Ejecutar el workflow manualmente si el primer intento fue anterior a la configuración. Las pruebas del motor y el smoke test de Chromium deben pasar antes de publicar.
 
-URL prevista: https://ivan7800.github.io/Ashen-cycle-404/ (pendiente de despliegue).
+Jugar en https://ivan7800.github.io/Ashen-cycle-404/ (primer despliegue de v0.2.0 confirmado mediante Actions; verificar la última ejecución para la versión vigente).
 
 El workflow publica exclusivamente HTML/CSS/JS, imágenes y manifiesto, no pruebas ni herramientas. Alternativamente, para una prueba manual se puede configurar Pages desde `main` / `(root)`; esa alternativa no impone el gate de calidad.
 
 ## Jugabilidad implementada
 
 - Ruta cerrada procedural, semilla reproducible, marcha y combate automáticos por asaltos, tres velocidades y pausa de planificación.
-- Tres clases diferenciadas; cuatro capítulos con jefes únicos, desbloqueo progresivo y cierre narrativo; repetición de capítulos.
-- 29 cartas, con reglas de camino, borde y terreno, eliminación y descarte. Bonificaciones por adyacencia, generación de enemigos, mejoras de curación y defensa.
-- 8 enemigos ordinarios y 4 jefes; evasión, veneno, reflejo, robo de vida, ataques múltiples, eco invocado.
-- 5 huecos de equipo, botín por rareza/nivel, intercambio y reciclaje. 12 talentos y elecciones al subir de nivel.
+- Cinco clases diferenciadas; cuatro capítulos con jefes únicos, desbloqueo progresivo y cierre narrativo; repetición de capítulos.
+- 31 cartas, con reglas de camino, borde y terreno, eliminación y descarte. Bonificaciones por adyacencia, generación de enemigos, mejoras de curación y defensa.
+- 11 enemigos ordinarios y 4 jefes; evasión, veneno, reflejo, robo de vida, ataques múltiples, eco invocado.
+- 5 huecos de equipo, botín por rareza/nivel, intercambio y reciclaje; cinco piezas legendarias con nombre y bonificación por hueco. El Custodio replica al primer atacante de cada asalto; el Alquimista purga y cura cada tres asaltos. 12 talentos y elecciones al subir de nivel.
 - 6 edificios de campamento con 3 niveles, 4 recursos, desbloqueo de clases y cartas, pociones, retorno programado y penalizaciones de retirada/derrota.
 - Bestiario, atlas, historial, opciones, exportación/importación JSON validada, guardado automático, PWA offline después de primera carga y efectos/música sintetizados opcionales.
 

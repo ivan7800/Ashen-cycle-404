@@ -1,4 +1,10 @@
-# Registro de QA · v0.2.0
+# Registro de QA · v0.3.0
+
+## Depth II
+
+- Node 22.16.0: 35/35 pruebas locales superadas (incluye las 28 anteriores y siete regresiones de nuevas clases, enemigos, spawners, equipo legendario y guardado). Se mantienen las simulaciones previas de campaña.
+- Depth I: GitHub Actions run 47561363684 completado correctamente, incluidos Chromium emulado de escritorio y móvil, modo offline y despliegue Pages.
+- Depth II: CI y despliegue de esta revisión pendientes de verificar; equilibrio humano y arte premium pendientes. No se ejecutó REA.
 
 ## Depth I
 

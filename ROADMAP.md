@@ -4,8 +4,8 @@ Repositorio oficial de desarrollo. Objetivo: roguelite web original de fantasía
 
 ## Estado inicial
 
-- Base v0.1.1 importada en main por el titular. Depth I v0.2.0: 29 cartas, 13 enemigos (incluidos cuatro jefes) y 12 talentos.
-- 28/28 pruebas locales superadas; faltan confirmar CI, pruebas de navegador y despliegue. Fase 2 en progreso: clases y botín aún pendientes.
+- Base v0.1.1 importada en main por el titular; Depth II v0.3.0: 31 cartas, 15 enemigos (incluidos cuatro jefes), cinco clases, 12 talentos y cinco objetos legendarios.
+- 35/35 pruebas locales superadas. Depth I: CI, Chromium y Pages confirmados (run 47561363684). Depth II: pendiente confirmar CI y despliegue; equilibrio humano pendiente. Próxima fase: Art.
 - `main` será la base estable; cambios incrementales, sin force push. No declarar GOLD sin pruebas reales.
 
 ## Fases y criterios de aceptación

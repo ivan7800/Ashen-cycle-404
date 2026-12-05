@@ -3,7 +3,9 @@ export const W=12,H=9;
 export const classes={
  sentinel:{name:'Centinela',hp:110,attack:12,armor:3,evade:.06,crit:.09,desc:'Resiste y contraataca. Escudo innato.',unlock:null},
  stalker:{name:'Acechador',hp:82,attack:16,armor:1,evade:.22,crit:.23,desc:'Golpes críticos y evasión. Dos ataques ocasionales.',unlock:'forge'},
- medium:{name:'Médium',hp:90,attack:10,armor:2,evade:.10,crit:.12,desc:'Invoca un eco que absorbe daño y ataca.',unlock:'archive'}
+ medium:{name:'Médium',hp:90,attack:10,armor:2,evade:.10,crit:.12,desc:'Invoca un eco que absorbe daño y ataca.',unlock:'archive'},
+ warden:{name:'Custodio',hp:124,attack:10,armor:5,evade:.04,crit:.07,desc:'Devuelve 4 de daño al primer adversario que lo hiere cada asalto.',unlock:'watch'},
+ alchemist:{name:'Alquimista',hp:88,attack:13,armor:2,evade:.12,crit:.10,desc:'Cada tres asaltos purga 4 de veneno y recupera 6 de vida.',unlock:'infirmary'}
 };
 // zone: road, near (off-road touching the road), wild (off-road), any
 export const cards={
@@ -35,6 +37,8 @@ export const cards={
  orchard:{name:'Huerto espectral',zone:'wild',symbol:'✿',desc:'+1 regeneración; +2 si toca bosque. Requiere Huerto.',unlock:'farm'},
  rift:{name:'Grieta de obsidiana',zone:'near',symbol:'✧',desc:'Genera un Desollador cada tres días. Requiere Santuario.',spawn:'husk',rate:3,unlock:'shrine'},
  sundial:{name:'Reloj de sal',zone:'wild',symbol:'◷',desc:'+2% crítico; +4% junto a salinas. Requiere Archivo.',unlock:'archive'},
+ ossuary:{name:'Osario resonante',zone:'near',symbol:'♰',desc:'Genera un Cantor cada tres días. Requiere Archivo.',spawn:'cantor',rate:3,unlock:'archive'},
+ quarry:{name:'Cantera maldita',zone:'road',symbol:'▨',desc:'Genera un Coloso cada tres días. Requiere Vigía.',spawn:'colossus',rate:3,unlock:'watch'},
  erase:{name:'Disolver',zone:'any',symbol:'×',desc:'Elimina una loseta construida y sus criaturas. No borra el campamento.'}
 };
 export const enemies={
@@ -47,6 +51,8 @@ export const enemies={
  leech:{name:'Sanguijuela',hp:38,atk:10,armor:1,speed:1,leech:.35,desc:'Recupera vida al atacar.'},
  wing:{name:'Alado',hp:21,atk:7,armor:0,speed:2,desc:'Ataca dos veces por asalto.'},
  husk:{name:'Desollador',hp:30,atk:12,armor:1,speed:1,pierce:.4,desc:'Ignora el 40% de la defensa del héroe.'},
+ cantor:{name:'Cantor del vacío',hp:26,atk:7,armor:1,speed:1,support:5,desc:'Cada dos asaltos cura 5 de vida a cada aliado vivo; no resucita.'},
+ colossus:{name:'Coloso de escoria',hp:48,atk:12,armor:4,speed:1,charge:1.6,desc:'Prepara un golpe potente cada tercer asalto (+60% daño base).'},
  keeper:{name:'Guardián del polvo',hp:135,atk:13,armor:4,speed:1,boss:true,desc:'Refuerza su armadura durante el duelo.'},
  choir:{name:'Coro sin rostro',hp:190,atk:17,armor:4,speed:1,boss:true,poison:2,desc:'Envenena y acelera al perder vida.'},
  judge:{name:'Juez de sal',hp:250,atk:21,armor:6,speed:1,boss:true,reflect:3,desc:'Refleja y atraviesa parte de la armadura.'},
@@ -61,13 +67,14 @@ export const chapters=[
 export const buildings={
  forge:{name:'Forja',cost:{wood:8,stone:5},desc:'Desbloquea Acechador, Horno y +2 ataque por nivel.'},
  archive:{name:'Archivo',cost:{stone:8,essence:5},desc:'Desbloquea Médium y cartas de conocimiento. +1 XP por nivel.'},
- infirmary:{name:'Enfermería',cost:{wood:6,food:6},desc:'+1 poción y +4 curación de campamento por nivel.'},
+ infirmary:{name:'Enfermería',cost:{wood:6,food:6},desc:'Desbloquea Alquimista; +1 poción y +4 curación de campamento por nivel.'},
  shrine:{name:'Santuario',cost:{stone:10,essence:7},desc:'+8 vida máxima por nivel. Desbloquea Obelisco.'},
  farm:{name:'Huerto',cost:{wood:5,food:4},desc:'+2 alimentos al completar una vuelta por nivel.'},
- watch:{name:'Vigía',cost:{wood:9,stone:7},desc:'+2 armadura base por nivel.'}
+ watch:{name:'Vigía',cost:{wood:9,stone:7},desc:'Desbloquea Custodio; +2 armadura base por nivel.'}
 };
 export const traits={vigor:{name:'Voluntad férrea',desc:'+20 vida máxima y cura 20.'},fury:{name:'Filo hambriento',desc:'+5 ataque.'},guard:{name:'Piel de hierro',desc:'+3 armadura.'},swift:{name:'Paso fugaz',desc:'+10% evasión.'},vamp:{name:'Sed de ceniza',desc:'Roba 20% del daño infligido.'},study:{name:'Memoria residual',desc:'+2 XP por victoria.'},haste:{name:'Pulso doble',desc:'+20% ataque adicional.'},medicine:{name:'Último remedio',desc:'+1 poción por vuelta.'},focus:{name:'Ojo de ceniza',desc:'+12% crítico.'},mend:{name:'Sangre de raíz',desc:'+2 regeneración.'},bulwark:{name:'Bastión interior',desc:'+12 vida máxima y +2 defensa.'},bond:{name:'Pacto del eco',desc:'+4 daño del eco para Médium; +3 ataque para otras clases.'}};
 export const resources={wood:'Madera',stone:'Piedra',food:'Víveres',essence:'Esencia'};
 export const slots={weapon:'Arma',armor:'Armadura',shield:'Talismán',ring:'Anillo',boots:'Botas'};
-export const rarities=['Común','Inusual','Rara','Reliquia'];
+export const rarities=['Común','Inusual','Rara','Reliquia','Legendaria'];
+export const legendaries={weapon:{name:'Filo del eclipse',stat:'crit',bonus:.10},armor:{name:'Coraza de la aurora',stat:'armor',bonus:3},shield:{name:'Sello del último fuego',stat:'regen',bonus:3},ring:{name:'Anillo de la sed',stat:'leech',bonus:.12},boots:{name:'Pasos del espectro',stat:'extra',bonus:.15}};
 export const starterDeck=['cairn','mire','hamlet','grove','crossing','altar','ruins','thorn','crypt','beacon','ward','market','nest','tower','field','rock','wood','canal','desert','erase'];
