@@ -1,4 +1,9 @@
-# Registro de QA · v0.3.0
+# Registro de QA · v0.4.0
+
+## Art I
+
+- Depth II: CI, Chromium, modo offline y Pages superados en ejecución 47561788693.
+- Nueva revisión: pruebas de catálogo y caché, capturas de campamento, mapa, combate y móvil; CI pendiente de resultado. No se modifican motor, reglas, datos ni persistencia. Arte vectorial de cuadrícula original, animaciones por CSS (no spritesheets individuales); valoración artística humana pendiente.
 
 ## Depth II
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 — Dark Pixel Edition (Art I)
+
+- Nueva colección de arte SVG de cuadrícula 64×64: 20 unidades transparentes, terrenos y seis conexiones de camino, más panorama de campamento y arena.
+- Animación CSS de marcha, ataques normales, flotantes y pesados; combate con indicadores de acciones y enemigos derrotados. Respeta movimiento reducido.
+- Interfaz y cartas renovadas, sin cambios en el motor ni formato de guardado.
+- Pruebas de recursos, capturas de QA en Chromium y caché PWA actualizada. Calidad artística subjetiva y animación por fotogramas individuales aún pendientes.
+
 ## 0.3.0 — Depth II
 
 - Custodio y Alquimista desbloqueables mediante Vigía y Enfermería, respectivamente; habilidades automáticas propias.
