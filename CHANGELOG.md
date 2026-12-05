@@ -65,3 +65,9 @@
 - Motor de expediciones, cuatro capítulos, tres clases, combate automático, progresión, cartas y reconstrucción.
 - Arte original, audio sintetizado, interfaz adaptativa, PWA y partidas portables.
 - Pruebas deterministas del motor, simulación de campaña, workflow de calidad y despliegue.
+
+
+## Unreleased — Grimdark Masterpiece / Art I
+- New original raster environments for four chapters and the camp.
+- Camp building level visualization, class preview, battle and card presentation.
+- PWA cache revision and raster asset regression test; RC1 gameplay and saves unchanged.
