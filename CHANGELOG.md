@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.0 — Full Control
+
+- Gamepad API estándar, navegación espacial por cruceta/stick y flechas, confirmación y cancelación, cambio de sección y atajos de combate.
+- Foco restaurado al actualizar interfaz, incluyendo la opción concreta de cada encuentro; controles táctiles ampliados.
+- Texto ampliado, alto contraste, movimiento reducido y habilitación de mando, con guardados compatibles.
+- Cinco pruebas unitarias nuevas y recorrido Chromium con mando simulado. Pendiente prueba física y evaluación de accesibilidad manual.
+
 ## 0.6.0 — Chronicle
 
 - Cuatro habitantes con diálogos progresivos; doce encuentros opcionales, dos elecciones por encuentro, recursos y diario persistente.

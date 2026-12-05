@@ -5,7 +5,7 @@ Repositorio oficial de desarrollo. Objetivo: roguelite web original de fantasía
 ## Estado inicial
 
 - Base v0.1.1 importada en main por el titular; Depth II v0.3.0: 31 cartas, 15 enemigos (incluidos cuatro jefes), cinco clases, 12 talentos y cinco objetos legendarios.
-- 35/35 pruebas locales superadas. Depth I: CI, Chromium y Pages confirmados (run 47561363684). Depth II: CI y Pages confirmados (run 47561788693). Art I v0.4.0: CI y Pages confirmados (run 47562731577). Art II v0.4.1: 38 pruebas Node superadas; fixture Chromium fallido y despliegue omitido (run 47563871242). Echoes of Ash v0.5.0: 43 pruebas Node superadas, smoke de audio fallido (run 47564444269). Chronicle v0.6.0: 12 encuentros, cuatro habitantes, tres epílogos y reparación de instrumentación; CI y evaluación audiovisual pendientes. Próxima fase: Controls.
+- 35/35 pruebas locales superadas. Depth I: CI, Chromium y Pages confirmados (run 47561363684). Depth II: CI y Pages confirmados (run 47561788693). Art I v0.4.0: CI y Pages confirmados (run 47562731577). Art II v0.4.1: 38 pruebas Node superadas; fixture Chromium fallido y despliegue omitido (run 47563871242). Echoes of Ash v0.5.0: 43 pruebas Node superadas, smoke de audio fallido (run 47564444269). Chronicle v0.6.0: CI, Chromium, audio, diario y Pages correctos (run 47565314513). Full Control v0.7.0: mando estándar, navegación espacial y accesibilidad; CI y pruebas físicas pendientes. Próxima fase: Release Candidate, aceptación manual antes de GOLD.
 - `main` será la base estable; cambios incrementales, sin force push. No declarar GOLD sin pruebas reales.
 
 ## Fases y criterios de aceptación

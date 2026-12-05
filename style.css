@@ -77,3 +77,16 @@ header{background:linear-gradient(180deg,#1d262e99,transparent);border-bottom-co
 .resident small,.chronicle>small{font:11px monospace;letter-spacing:1px;color:#c7ae83}.resident h3{margin:6px 0}
 .encounter .camp-grid{margin:14px 0}.encounter button{display:grid;gap:6px;text-align:left;background:#293b3a;border-color:#8c795b;padding:12px}
 .encounter button small{color:#c6d4bc}.ending{margin:12px 0;padding:16px;border:1px solid #89765a}
+
+/* Full Control: visible focus across all input modes. */
+body[data-input=gamepad] :focus,body[data-input=keyboard] :focus-visible{outline:3px solid #ffe6a3!important;outline-offset:2px!important;box-shadow:0 0 0 3px #19242d,0 0 15px #f4d18c80;position:relative;z-index:5}
+body[data-input=gamepad] .tile:focus,body[data-input=keyboard] .tile:focus-visible{outline-offset:-3px!important}
+button,input,select{touch-action:manipulation}
+.large-text main p,.large-text main label,.large-text main .help{font-size:1.13rem;line-height:1.6}
+.large-text main small,.large-text .statgrid,.large-text .meter-label{font-size:.92rem}
+.high-contrast{--gold:#ffdf9a;--muted:#e5e8e7;--line:#b6c4c6;--ink:#fff}
+.high-contrast .panel,.high-contrast .item,.high-contrast .resident{background:#12191f;color:#fff;border-color:#a6bbc1}
+.high-contrast .tile.illegal{opacity:.55}.high-contrast .tile.legal{outline:3px solid #caffb1}
+.low-motion *,.low-motion *:before,.low-motion *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(pointer:coarse){button:not(.tile){min-height:44px}input[type=checkbox]{width:22px;height:22px}select{min-height:44px}input[type=range]{min-height:36px}.toolbar{gap:7px}.hand{gap:7px}}
+#input-status{color:var(--gold)}

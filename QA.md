@@ -1,4 +1,10 @@
-# Registro de QA · v0.6.0
+# Registro de QA · v0.7.0
+
+## Full Control
+
+- Chronicle v0.6.0: 49 pruebas Node, Chromium (incluidos cuatro jefes, Web Audio, diario y modo offline) y Pages correctos en run 47565314513. Se confirma la reparación de los bloqueos anteriores de Art II y Audio.
+- Full Control: cinco pruebas unitarias nuevas y recorrido real de interfaz con Gamepad API simulada, teclado y preferencias persistentes. CI de esta revisión pendiente. No se ha conectado un mando físico, ni se ha comprobado accesibilidad con lector de pantalla. REA no ejecutado.
+
 
 ## Chronicle
 

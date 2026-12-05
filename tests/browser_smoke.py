@@ -61,5 +61,22 @@ with sync_playwright() as pw:
  assert ap.locator('#music-volume').input_value()=='0.4' and ap.locator('#effects-volume').input_value()=='0.8'
  assert not ap.locator('#music').is_checked() and not ap.locator('#sound').is_checked()
  ac.close()
+ # Keyboard and simulated standard controller: exercise actual UI, not just mapping.
+ cc=browser.new_context(service_workers='block',viewport={'width':1366,'height':900});cp=cc.new_page();cp.on('pageerror',lambda e:errors.append(str(e)))
+ cp.add_init_script('''(() => {window.__padButtons=[];window.__padAxes=[0,0];Object.defineProperty(navigator,'getGamepads',{value:()=>[{index:0,connected:true,mapping:'standard',axes:window.__padAxes,buttons:Array.from({length:17},(_,i)=>({pressed:window.__padButtons.includes(i)}))}]});})()''')
+ cp.goto(BASE);cp.locator('[data-view=camp]').focus();cp.keyboard.press('ArrowRight');assert cp.locator('[data-view=run]').evaluate('(e)=>document.activeElement===e')
+ cp.keyboard.press('Enter');assert cp.get_by_role('heading',name='No hay expedición').count()==1
+ def press_pad(button):
+  cp.evaluate('(i)=>window.__padButtons=[i]',button);cp.wait_for_timeout(110);cp.evaluate('()=>window.__padButtons=[]');cp.wait_for_timeout(110)
+ press_pad(4);cp.wait_for_selector('[data-action=start]');cp.locator('[data-action=start]').focus();press_pad(0);cp.wait_for_selector('.board')
+ assert cp.locator('body').get_attribute('data-input')=='gamepad'
+ cp.locator('[data-action=card]').first.focus();press_pad(0);cp.wait_for_selector('.tile.legal');cp.locator('.tile.legal').first.focus();press_pad(0);assert cp.locator('.card').count()==4
+ press_pad(3);assert cp.locator('[data-action=toggle]').inner_text()=='Ⅱ Planificar';press_pad(3);assert cp.locator('[data-action=toggle]').inner_text()=='▶ Marchar'
+ press_pad(5);cp.wait_for_selector('.list-card');press_pad(5);cp.wait_for_selector('#large-text')
+ for name in ['large-text','low-motion','high-contrast']:cp.locator('#'+name).check()
+ assert cp.locator('body').evaluate("e=>['large-text','low-motion','high-contrast'].every(c=>e.classList.contains(c))")
+ cp.reload();cp.locator('[data-view=settings]').click();assert cp.locator('#low-motion').is_checked()
+ cp.locator('#gamepad-enabled').uncheck();press_pad(4);assert cp.locator('#gamepad-enabled').count()==1
+ cc.close()
  print('Chromium desktop/mobile emulated: start, place, discard, run, navigation, reload, export, codex, offline, viewport: PASS');print('JS errors:',errors,'HTTP errors:',failed);assert not errors and not failed
  browser.close()

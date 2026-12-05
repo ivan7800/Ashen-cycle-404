@@ -1,4 +1,4 @@
-# ASHEN CYCLE 404 · v0.6.0
+# ASHEN CYCLE 404 · v0.7.0
 
 Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
 
@@ -15,9 +15,13 @@ Repositorio oficial: https://github.com/ivan7800/Ashen-cycle-404. La primera imp
 
 Después, en GitHub: Settings > Pages > Build and deployment > Source > GitHub Actions. Ejecutar el workflow manualmente si el primer intento fue anterior a la configuración. Las pruebas del motor y el smoke test de Chromium deben pasar antes de publicar.
 
-Jugar en https://ivan7800.github.io/Ashen-cycle-404/ (primer despliegue de v0.2.0 confirmado mediante Actions; verificar la última ejecución para la versión vigente).
+Jugar en https://ivan7800.github.io/Ashen-cycle-404/ (v0.6.0 confirmada mediante Actions; verificar la última ejecución para la versión vigente).
 
 El workflow publica exclusivamente HTML/CSS/JS, imágenes y manifiesto, no pruebas ni herramientas. Alternativamente, para una prueba manual se puede configurar Pages desde `main` / `(root)`; esa alternativa no impone el gate de calidad.
+
+## Full Control
+
+Ratón, teclado y pantallas táctiles; mando mediante Gamepad API con mapeo estándar (Xbox/PlayStation cuando el navegador lo expone). Cruceta/stick: foco espacial; A/✕: confirmar; B/○: cancelar; X/□: poción; Y/△ o Start: pausa; LB/RB: sección anterior/siguiente. Izquierda/derecha modifica selectores y sliders; arriba/abajo permite salir. Tab, flechas, Intro, P y 1/2/4 funcionan con teclado; los controles nativos conservan su teclado habitual. Semilla manual e importación de archivos requieren teclado/ratón; algunas políticas de navegador requieren una interacción física para activar audio. Ajustes persistentes de texto ampliado, contraste, movimiento reducido y mando. Los mandos físicos requieren validación manual.
 
 ## Chronicle · Recuerdos del fuego
 
