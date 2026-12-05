@@ -88,3 +88,6 @@ Se desbloquea al vencer los cuatro capítulos. Refuerza a enemigos y guardianes 
 
 ## Classic visual recovery — owner feedback
 Restored RC1 camp, regional battle backgrounds, original four guardian sprites/atlases and card presentation from baseline 53dd862c7522eb9c9afd44f847c3f06b4f4adf17. Removed unapproved portrait/equipment illustrations from default rendering. Experimental assets preserved in repository/history and backup branch; not precached. Kept all functional additions: comparison of equipment stats, guardian cues, building level display, class preview, oath mode, 1,000-run audit and saves. No new premium art claimed; see ART-BIBLE.md.
+
+## Eternal Loop — terrain systems I
+Four derived terrain formations, orthogonal adjacency masks, placement preview and actual armor/extra attack/healing/resource effects, plus forest spawn risk. Existing classic artwork and save schema retained. Added focused regression tests and browser assertions; new CI required. Premium raster visual slice and broader content expansion remain pending.
