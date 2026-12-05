@@ -86,3 +86,7 @@
 ## Grimdark Art III — reliquary
 - Four original resident portraits and five equipment slot icons; effective equipment comparison uses the real stats engine, not a heuristic.
 - Tests cover projection parity, stat caps, no mutation and cached art. Browser fixture includes one generated loot item and resident portraits. CI and artistic acceptance pending.
+
+
+## Grimdark — optional Ash Oath
+Baseline simulation found 25/25 wins in Chapter I for prudent, aggressive and novice policies; no-gear negative control 19/25. A uniform harder variant made Chapter IV excessively harsh; a chapter-adjusted candidate yielded 12/25 prudent and 15/25 aggressive wins at Chapter IV with level-2 buildings. Added 1,000 deterministic sample audit, tests for locked mode, persistence, rewards and browser selection. Normal rules unchanged. Synthetic progression fixtures do not substitute for physical gameplay acceptance. CI must be checked for final integrated results.

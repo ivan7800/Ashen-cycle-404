@@ -80,3 +80,7 @@ python tests/browser_smoke.py
 ```
 
 Consultar `QA.md` para resultados reales y limitaciones. Versión inicial, no equivalencia 1:1 con ningún videojuego comercial ni certificación de producción.
+
+
+### Juramento de ceniza (desafío opcional)
+Se desbloquea al vencer los cuatro capítulos. Refuerza a enemigos y guardianes con multiplicadores ajustados por capítulo; no cambia el ciclo original. La victoria concede 10 de esencia en lugar de 5 y queda marcada en las crónicas. El guardado v1 sigue siendo compatible. Auditoría reproducible: `npm run audit:balance` (1.000 simulaciones con perfiles sintéticos, no partidas humanas).
