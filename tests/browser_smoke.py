@@ -34,14 +34,26 @@ with sync_playwright() as pw:
  mobile.screenshot(path=str(ART/'expedition-mobile.png'),full_page=True)
  reduced=browser.new_context(reduced_motion='reduce');rp=reduced.new_page();rp.goto(BASE);rp.locator('[data-action=start]').click();rp.locator('[data-action=toggle]').click();assert rp.locator('.hero-tile .unit').evaluate('(el)=>getComputedStyle(el).animationName')=='none'
  # Isolated fixture: verify rendering of every boss and chapter, not campaign completion.
- fixture=browser.new_context(viewport={'width':1366,'height':900},reduced_motion='reduce');fp=fixture.new_page();fp.on('pageerror',lambda e:errors.append(str(e)));fp.goto(BASE)
  for chapter in range(4):
+  fixture=browser.new_context(viewport={'width':1366,'height':900},reduced_motion='reduce',service_workers='block');fp=fixture.new_page();fp.on('pageerror',lambda e:errors.append(str(e)));fp.goto(BASE)
+  fp.wait_for_selector('[data-action=start]')
   fp.evaluate('''async chapter=>{const e=await import('./src/engine.js');const d=await import('./src/data.js');const p=e.freshProfile();p.unlocked=3;e.startRun(p,'sentinel',chapter,42);e.beginBattle(p,[d.chapters[chapter].boss]);localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}''',chapter)
-  fp.reload();fp.wait_for_selector('.boss-arena');assert fp.locator('.boss-arena.chapter-'+str(chapter)).count()==1
+  assert fp.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.chapter")==chapter
+  fp.reload();fp.wait_for_selector('.boss-arena.chapter-'+str(chapter));assert fp.locator('.boss-arena').count()==1
   assert fp.locator('.board.chapter-'+str(chapter)).count()==1
   assert fp.locator('.boss-arena').evaluate('(el)=>getComputedStyle(el).backgroundImage').find('arena-'+str(chapter)+'.svg')>=0
   assert fp.evaluate('''() => Promise.all(Array.from(document.images, i => i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))''')
   fp.screenshot(path=str(ART/('boss-chapter-'+str(chapter+1)+'.png')),full_page=True)
- fixture.close()
+  fixture.close()
+ # Real Web Audio API, independent controls and persistence. Audio quality is a manual check.
+ ac=browser.new_context(service_workers='block');ap=ac.new_page();ap.on('pageerror',lambda e:errors.append(str(e)))
+ ap.add_init_script('''() => {const C=window.AudioContext;if(C){window.__audioContexts=[];window.AudioContext=class extends C{constructor(...a){super(...a);window.__audioContexts.push(this);}};}}''')
+ ap.goto(BASE);ap.locator('[data-view=settings]').click();ap.locator('#music').check();ap.locator('#sound').check()
+ ap.wait_for_function("window.__audioContexts?.some(c=>c.state==='running')")
+ ap.locator('#music-volume').fill('0.4');ap.locator('#effects-volume').fill('0.8');ap.locator('#volume').fill('0.5')
+ ap.locator('#music').uncheck();ap.locator('#sound').uncheck();ap.reload();ap.locator('[data-view=settings]').click()
+ assert ap.locator('#music-volume').input_value()=='0.4' and ap.locator('#effects-volume').input_value()=='0.8'
+ assert not ap.locator('#music').is_checked() and not ap.locator('#sound').is_checked()
+ ac.close()
  print('Chromium desktop/mobile emulated: start, place, discard, run, navigation, reload, export, codex, offline, viewport: PASS');print('JS errors:',errors,'HTTP errors:',failed);assert not errors and not failed
  browser.close()

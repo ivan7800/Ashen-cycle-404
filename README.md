@@ -1,4 +1,4 @@
-# ASHEN CYCLE 404 · v0.4.1
+# ASHEN CYCLE 404 · v0.5.0
 
 Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
 
@@ -18,6 +18,10 @@ Después, en GitHub: Settings > Pages > Build and deployment > Source > GitHub A
 Jugar en https://ivan7800.github.io/Ashen-cycle-404/ (primer despliegue de v0.2.0 confirmado mediante Actions; verificar la última ejecución para la versión vigente).
 
 El workflow publica exclusivamente HTML/CSS/JS, imágenes y manifiesto, no pruebas ni herramientas. Alternativamente, para una prueba manual se puede configurar Pages desde `main` / `(root)`; esa alternativa no impone el gate de calidad.
+
+## Echoes of Ash · Audio
+
+Doce temas originales sintetizados con Web Audio: campamento, cuatro regiones, combate normal, cuatro jefes, victoria y derrota. Cada tema tiene su propia progresión armónica, melodía y tempo. Efectos para construcción, equipo, pociones, talentos, encuentro, golpes, críticos y resultados. Volumen general, música y efectos independientes, apagados inicialmente para respetar las políticas de reproducción automática. La planificación reduce la música; ocultar la pestaña silencia los buses. Sin descargas musicales, sin muestras de terceros y compatible con el guardado v1 anterior. La calidad sonora se debe valorar escuchando en equipo físico.
 
 ## Dark Pixel Edition · Art II
 

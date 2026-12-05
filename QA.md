@@ -1,4 +1,9 @@
-# Registro de QA · v0.4.1
+# Registro de QA · v0.5.0
+
+## Echoes of Ash
+
+- Art II: 38/38 pruebas Node superadas en ejecución 47563871242; prueba Chromium falló en la aserción del capítulo de un jefe, despliegue omitido. Causa exacta de discrepancia no demostrada. Se aislaron los contextos y se añadieron comprobaciones del guardado y selector específico.
+- Audio: cinco pruebas unitarias nuevas para composición, selección, niveles, señales y ciclo Web Audio con doble de prueba; prueba Chromium de activación y persistencia de controles. Resultados de esta revisión pendientes de CI. No se ha escuchado el audio en hardware físico. REA no disponible en el entorno.
 
 ## Art II
 

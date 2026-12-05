@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0 — Echoes of Ash
+
+- Motor de audio Web Audio separado, doce temas originales procedurales y efectos diferenciados; selección dinámica según región, combate, jefe y resultado.
+- Volúmenes independientes y compatibles con guardados v1, reducción durante planificación y silencio en pestaña oculta; inicialización mediante interacción.
+- Pruebas de partituras, selección, niveles, ciclo de audio y controles reales de navegador. Caché PWA ampliada.
+- Art II: aislar fixtures de jefes por contexto, comprobar capítulo guardado y esperar selector específico tras recargar. El fallo anterior impedía el despliegue; se mantiene el gate de calidad.
+
 ## 0.4.1 — Art II
 
 - 20 atlas de cuatro poses por unidad, con desplazamientos y efectos diferenciados; 4 arenas de capítulo originales, paletas, partículas y escala de jefes.
