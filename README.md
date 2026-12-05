@@ -1,4 +1,4 @@
-# ASHEN CYCLE 404 · v0.4.0
+# ASHEN CYCLE 404 · v0.4.1
 
 Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
 
@@ -18,6 +18,10 @@ Después, en GitHub: Settings > Pages > Build and deployment > Source > GitHub A
 Jugar en https://ivan7800.github.io/Ashen-cycle-404/ (primer despliegue de v0.2.0 confirmado mediante Actions; verificar la última ejecución para la versión vigente).
 
 El workflow publica exclusivamente HTML/CSS/JS, imágenes y manifiesto, no pruebas ni herramientas. Alternativamente, para una prueba manual se puede configurar Pages desde `main` / `(root)`; esa alternativa no impone el gate de calidad.
+
+## Dark Pixel Edition · Art II
+
+Cuatro ambientes de capítulo con arenas diferenciadas, atlas de cuatro poses de combate por cada unidad, efectos de armas y criaturas, partículas ambientales y escala de jefes. Las poses se componen a partir de las siluetas originales y efectos vectoriales; no son animación dibujada a mano fotograma a fotograma. La preferencia de movimiento reducido desactiva los efectos animados.
 
 ## Dark Pixel Edition
 

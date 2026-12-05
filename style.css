@@ -41,3 +41,32 @@ header{background:linear-gradient(180deg,#1d262e99,transparent);border-bottom-co
 .deck img{width:36px}.list-card img{width:64px;max-width:28%}
 @media(max-width:480px){.hero{min-height:190px}.board{border-width:3px;padding:2px}.arena{min-height:108px;padding:5px 0}.fighter img{width:58px;height:58px}.card{min-height:100px}.card img{width:38px;height:38px}.list-card img{width:48px}}
 @media(prefers-reduced-motion:reduce){.board .unit,.arena img{animation:none!important}}
+
+/* Art II: atlas de cuatro poses, regiones y efectos ambientales. */
+.chapter-0{--region:#d2aa73;--region-glow:#bf7947}
+.chapter-1{--region:#9fc6d7;--region-glow:#608ba7}
+.chapter-2{--region:#d8cfaa;--region-glow:#b8a47a}
+.chapter-3{--region:#c5a5e8;--region-glow:#875bb8}
+.region-label{color:var(--region);font:11px monospace;border:1px solid var(--region-glow);padding:4px 7px;background:#111a23;border-radius:3px}
+.board{position:relative;border-color:var(--region-glow)}
+.board.chapter-1 .terrain-art,.board.chapter-1 .route-base{filter:hue-rotate(15deg) saturate(.8)}
+.board.chapter-2 .terrain-art,.board.chapter-2 .route-base{filter:sepia(.38) brightness(1.13)}
+.board.chapter-3 .terrain-art,.board.chapter-3 .route-base{filter:hue-rotate(39deg) saturate(.9) brightness(.83)}
+.board:after{content:'';position:absolute;inset:5px;pointer-events:none;z-index:4;box-shadow:inset 0 0 22px 4px #0b111c70;background:radial-gradient(circle at 13% 14%,var(--region) 0 1px,transparent 2px),radial-gradient(circle at 61% 45%,var(--region) 0 1px,transparent 2px),radial-gradient(circle at 83% 70%,var(--region) 0 1px,transparent 2px);background-size:95px 115px,140px 135px,160px 100px;opacity:.22}
+.board.marching:after{animation:drift-ash 5s linear infinite}
+@keyframes drift-ash{to{background-position:0 -115px,140px -135px,-160px -100px}}
+.battle.chapter-0{background:linear-gradient(#171c2988,#141c22a0),url('assets/art/arena-0.svg') center/cover}
+.battle.chapter-1{background:linear-gradient(#171c2988,#141c22a0),url('assets/art/arena-1.svg') center/cover}
+.battle.chapter-2{background:linear-gradient(#171c2988,#141c22a0),url('assets/art/arena-2.svg') center/cover}
+.battle.chapter-3{background:linear-gradient(#171c2988,#141c22a0),url('assets/art/arena-3.svg') center/cover}
+.battle{border-color:var(--region-glow)}
+.boss-arena{border-color:var(--region);box-shadow:inset 0 0 24px var(--region-glow),0 0 15px #0006}
+.combat-sprite{width:clamp(64px,12vw,124px);max-width:100%;aspect-ratio:1;overflow:hidden;display:block;margin:auto;position:relative;filter:drop-shadow(0 4px 2px #0009)}
+.arena .combat-strip{width:400%;height:100%;max-width:none;object-fit:fill;display:block;position:absolute;left:0;top:0;margin:0;filter:none;animation:none;transform:none}
+.boss-arena .enemy-fighter .combat-sprite{width:clamp(82px,15vw,158px)}
+.battle.marching.round-active .fighter:not(.fallen) .combat-strip{animation:combat-frames .62s steps(1,end) 1}
+.battle.marching.round-active.speed-2 .fighter:not(.fallen) .combat-strip{animation-duration:.31s}
+.battle.marching.round-active.speed-4 .fighter:not(.fallen) .combat-strip{animation-duration:.155s}
+@keyframes combat-frames{0%,100%{transform:translateX(0)}25%{transform:translateX(-25%)}50%{transform:translateX(-50%)}75%{transform:translateX(-75%)}}
+@media(max-width:480px){.combat-sprite{width:58px}.boss-arena .enemy-fighter .combat-sprite{width:76px}.region-label{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.board:after,.battle .combat-strip{animation:none!important}}

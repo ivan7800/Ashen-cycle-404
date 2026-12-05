@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1 — Art II
+
+- 20 atlas de cuatro poses por unidad, con desplazamientos y efectos diferenciados; 4 arenas de capítulo originales, paletas, partículas y escala de jefes.
+- Animación ajustada a velocidad de expedición y movimiento reducido; capturas de los cuatro jefes en fixtures de navegador.
+- Sin cambios en motor, catálogos ni persistencia. Pruebas de recursos y caché ampliadas.
+
 ## 0.4.0 — Dark Pixel Edition (Art I)
 
 - Nueva colección de arte SVG de cuadrícula 64×64: 20 unidades transparentes, terrenos y seis conexiones de camino, más panorama de campamento y arena.

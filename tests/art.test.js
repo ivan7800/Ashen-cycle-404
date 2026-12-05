@@ -17,3 +17,14 @@ test('unit silhouettes have no opaque tile-sized background; arena and camp are 
  for(const id of [...Object.keys(classes),...Object.keys(enemies)])assert.ok(!read('assets/art/'+id+'.svg').includes('width="64" height="64"'),id);
  for(const id of ['arena','camp-panorama'])assert.ok(read('sw.js').includes('./assets/art/'+id+'.svg'));
 });
+
+test('each combatant has a four-pose sprite atlas and each chapter a distinct cached arena',()=>{
+ const cache=JSON.parse(read('sw.js').match(/const FILES=(\[[^\n]+\]);/)[1]);
+ for(const id of [...Object.keys(classes),...Object.keys(enemies)]){
+  const p='assets/art/anim/'+id+'.svg',s=read(p);
+  assert.ok(cache.includes('./'+p),p);assert.ok(s.includes('viewBox="0 0 256 64"'),p);
+  for(const x of [0,64,128,192])assert.ok(s.includes('x="'+x+'" y="0" width="64"'),p);
+  assert.equal((s.match(/overflow="hidden"/g)||[]).length,4,p);
+ }
+ const scenes=new Set();for(let i=0;i<4;i++){const p='assets/art/arena-'+i+'.svg';assert.ok(cache.includes('./'+p));scenes.add(read(p));}assert.equal(scenes.size,4);
+});

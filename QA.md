@@ -1,4 +1,9 @@
-# Registro de QA · v0.4.0
+# Registro de QA · v0.4.1
+
+## Art II
+
+- Art I: pruebas de motor, Chromium, modo offline, artefactos de capturas y Pages confirmados en ejecución 47562731577.
+- Art II: 20 atlas, 4 arenas y pruebas de integridad; fixtures aislados de los cuatro capítulos para comprobar presentación, no para acreditar victoria. CI de esta revisión pendiente. No se modifican las reglas ni guardados. Valoración artística manual pendiente; REA no ejecutado.
 
 ## Art I
 
