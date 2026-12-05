@@ -69,3 +69,10 @@
 - Prueba manual en navegadores reales (Chrome/Edge, Firefox, Safari iOS) y dispositivos físicos. Verificar audio, ergonomía móvil, importación de copias, PWA, rendimiento prolongado y accesibilidad.
 - Playtesting humano y ajuste de dificultad/variedad. El arte es pixel art original procedimental de baja resolución; no se afirma paridad audiovisual o de contenido con un juego comercial.
 - No se ha publicado ningún repositorio desde esta sesión. El paquete contiene un workflow de Pages que debe pasar antes del despliegue.
+
+
+## Grimdark Art I — candidate increment
+- Adds five original indexed PNG backgrounds (320px wide), four region compositions and camp. Existing SVG catalog/atlases retained.
+- Visual building level indicators and class preview, no changes to engine or save schema.
+- Adds raster integration/cache test. CI and manual artistic acceptance must be checked separately; no new run is claimed here.
+- Remaining: full sprite animation, card art, boss mechanics, balance, narrative, adaptive audio and physical acceptance.

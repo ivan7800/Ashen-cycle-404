@@ -90,3 +90,20 @@ button,input,select{touch-action:manipulation}
 .low-motion *,.low-motion *:before,.low-motion *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(pointer:coarse){button:not(.tile){min-height:44px}input[type=checkbox]{width:22px;height:22px}select{min-height:44px}input[type=range]{min-height:36px}.toolbar{gap:7px}.hand{gap:7px}}
 #input-status{color:var(--gold)}
+
+/* Grimdark art pass: original indexed raster scenes, distinct chapter compositions. */
+.hero{min-height:320px;background:linear-gradient(90deg,#0b1019f5 0%,#0b1019df 30%,#0b10195c 63%,#0b10191a 100%),url('assets/art/grimdark-camp.png') center 62%/cover;border:3px double #a17d52;image-rendering:pixelated}
+.hero h2{color:#f3d9ac;letter-spacing:1px;text-shadow:2px 3px #100e12}
+.hero small{color:#e8bc83}.hero p{color:#efe2cc;max-width:48ch}
+.battle{image-rendering:pixelated}.battle.chapter-0{background:linear-gradient(#12131b38,#12131bbd),url('assets/art/grimdark-0.png') center 64%/cover}
+.battle.chapter-1{background:linear-gradient(#11192338,#111923bd),url('assets/art/grimdark-1.png') center 64%/cover}
+.battle.chapter-2{background:linear-gradient(#20191a38,#20191abd),url('assets/art/grimdark-2.png') center 64%/cover}
+.battle.chapter-3{background:linear-gradient(#10101b38,#10101bbd),url('assets/art/grimdark-3.png') center 64%/cover}
+.battle .fighter b,.battle .row h3,.battle .row small{text-shadow:1px 2px #08080d}
+.boss-arena .arena{min-height:175px}.boss-arena .enemy-fighter .combat-sprite{width:clamp(90px,18vw,178px)}
+.building-card{position:relative;display:grid;align-content:start;gap:8px}.building-card h3{margin:0}.building-visual{display:flex;align-items:center;gap:12px;padding:7px;background:#0d161c;border:1px solid #665744}.building-visual img{width:60px;height:60px;image-rendering:pixelated}.building-level-0 img{filter:grayscale(1) brightness(.65)}.building-level-1 img{filter:saturate(.75)}.building-level-3 img{filter:drop-shadow(0 0 5px #dca35b88)}
+.building-marks{display:flex;gap:4px}.building-marks i{width:12px;height:7px;background:#283336;border:1px solid #77674e}.building-marks .lit{background:#d1a26d}
+.class-preview{display:flex;gap:12px;align-items:center;margin-top:8px}.class-preview img{width:58px;height:58px;image-rendering:pixelated}
+.card:not(.selected){background:linear-gradient(155deg,#313a3a,#161c23);border-color:#80705a}.card img{background:#11191e;box-shadow:0 2px 5px #0007}.card small{color:#d5c7ac}
+@media(max-width:480px){.hero{min-height:215px;background-position:60% 65%}.boss-arena .arena{min-height:125px}.boss-arena .enemy-fighter .combat-sprite{width:78px}.building-visual img{width:48px;height:48px}}
+.high-contrast .hero{background:#12191f}.high-contrast .battle{background:#12191f}
