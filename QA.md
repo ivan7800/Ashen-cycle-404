@@ -1,0 +1,27 @@
+# Registro de QA · v0.1.1
+
+## Actualización 0.1.1
+
+- Node.js 22.16.0: 22/22 pruebas superadas, incluidas las 19 anteriores.
+- Tres regresiones nuevas: importación de terreno sobre campamento o zona ilegal; vida superior al máximo real; identificadores de cartas heredados y coordenadas fuera del mapa.
+- Campaña reproducida: victorias I, II, III; derrota y victoria IV.
+- No se ejecutó REA, ni se ha probado Chromium en esta actualización. CI y Pages pendientes.
+- Conexión Git directa desde el entorno de trabajo: fallo DNS; se conserva el ZIP original.
+
+## Registro histórico 0.1.0
+
+## Evidencias observadas
+
+- Node.js 22.16.0: 19 pruebas del motor exitosas (incluye 500 semillas de rutas cerradas conectadas y unicidad de casillas, diversidad de mapas, bloqueo/desbloqueo, 24 cartas, recursos, botín, equipos, guardado, retirada, muerte, rasgos, jefes y progresión).
+- 30/30 semillas del capítulo I completadas por un agente heurístico que utiliza acciones del motor, sin alterar estadísticas ni inventario. No implica que todas las estrategias humanas ganen.
+- Una campaña completa desde perfil nuevo: capítulos I, II y III ganados al primer intento, IV perdido una vez y luego ganado; botín y mejoras obtenidos mediante acciones normales. La prueba adicional de desbloqueo usa equipo artificial para aislar el comportamiento del jefe; no se confunde con el ensayo de campaña.
+- Corregidos dos problemas detectados: saturación de mano por descarte y curación explotable por intercambio de armadura.
+- Se intentó abrir Chromium del entorno en localhost y 127.0.0.1. La política del navegador denegó ambas navegaciones con `ERR_BLOCKED_BY_ADMINISTRATOR`. No se cambió esa política. No hay resultado E2E positivo ni capturas verificadas de la interfaz.
+- La referencia REA del proyecto se consultó; no había ejecutable `rea` disponible ni un artefacto original autorizado para analizar. Se realizó desarrollo de código original, no descompilación ni extracción de Loop Hero.
+
+## Pendiente antes de una publicación definitiva
+
+- GitHub Actions: ejecutar el smoke de Chromium (inicio, construcción, descarte, marcha, recarga, exportación, códice, modo offline y viewport móvil emulado).
+- Prueba manual en navegadores reales (Chrome/Edge, Firefox, Safari iOS) y dispositivos físicos. Verificar audio, ergonomía móvil, importación de copias, PWA, rendimiento prolongado y accesibilidad.
+- Playtesting humano y ajuste de dificultad/variedad. El arte es pixel art original procedimental de baja resolución; no se afirma paridad audiovisual o de contenido con un juego comercial.
+- No se ha publicado ningún repositorio desde esta sesión. El paquete contiene un workflow de Pages que debe pasar antes del despliegue.

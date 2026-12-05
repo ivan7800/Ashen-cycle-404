@@ -1,0 +1,58 @@
+# ASHEN CYCLE 404 · v0.1.1
+
+Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
+
+## Jugar localmente
+
+- Windows: instalar Python 3 si no lo tienes, ejecutar `start-windows.cmd` y abrir http://127.0.0.1:8080/.
+- Linux/Mint: `bash start-linux.sh` y abrir la misma dirección.
+- Alternativa: `python -m http.server 8080 --bind 127.0.0.1`.
+- No abrir `index.html` con `file://`: los módulos JavaScript y la PWA necesitan HTTP/HTTPS.
+
+## Publicar en GitHub Pages
+
+Repositorio oficial: https://github.com/ivan7800/Ashen-cycle-404. La primera importación se realiza con el lanzador `IMPORTAR-GITHUB.cmd` (Windows) incluido en el paquete de distribución. Requiere Git, Node.js >=20 y acceso de escritura. Clona el repositorio en una carpeta nueva, ejecuta las pruebas y publica sin force push. Si el repositorio ya contiene archivos distintos del ROADMAP inicial, se detiene para evitar sobrescribir cambios.
+
+Después, en GitHub: Settings > Pages > Build and deployment > Source > GitHub Actions. Ejecutar el workflow manualmente si el primer intento fue anterior a la configuración. Las pruebas del motor y el smoke test de Chromium deben pasar antes de publicar.
+
+URL prevista: https://ivan7800.github.io/Ashen-cycle-404/ (pendiente de despliegue).
+
+El workflow publica exclusivamente HTML/CSS/JS, imágenes y manifiesto, no pruebas ni herramientas. Alternativamente, para una prueba manual se puede configurar Pages desde `main` / `(root)`; esa alternativa no impone el gate de calidad.
+
+## Jugabilidad implementada
+
+- Ruta cerrada procedural, semilla reproducible, marcha y combate automáticos por asaltos, tres velocidades y pausa de planificación.
+- Tres clases diferenciadas; cuatro capítulos con jefes únicos, desbloqueo progresivo y cierre narrativo; repetición de capítulos.
+- 24 cartas, con reglas de camino, borde y terreno, eliminación y descarte. Bonificaciones por adyacencia, generación de enemigos, mejoras de curación y defensa.
+- 8 enemigos ordinarios y 4 jefes; evasión, veneno, reflejo, robo de vida, ataques múltiples, eco invocado.
+- 5 huecos de equipo, botín por rareza/nivel, intercambio y reciclaje. 8 talentos y elecciones al subir de nivel.
+- 6 edificios de campamento con 3 niveles, 4 recursos, desbloqueo de clases y cartas, pociones, retorno programado y penalizaciones de retirada/derrota.
+- Bestiario, atlas, historial, opciones, exportación/importación JSON validada, guardado automático, PWA offline después de primera carga y efectos/música sintetizados opcionales.
+
+## Controles
+
+Selecciona carta, pulsa casilla resaltada, reanuda. Puedes descartar cartas seleccionadas; equipa objetos incluso en combate. Espacio pausa/marcha cuando no hay un control enfocado; P poción, 1/2/4 velocidad y Esc cancela la selección. Los botones funcionan con ratón, teclado y toque. La marcha se pausa al cambiar de pestaña o navegar por el menú. El audio requiere interacción del usuario.
+
+## Arquitectura
+
+- `src/data.js`: catálogo de reglas y contenido.
+- `src/engine.js`: estado, RNG determinista, mapas, colocación, combate, progresión; independiente del DOM.
+- `src/storage.js`: validación y persistencia de partidas, exportación/importación.
+- `src/ui.js`: presentación y eventos, temporizador, audio Web Audio.
+- `assets/`: arte propio; `tools/art.py` reproduce las ilustraciones PNG con Pillow (no hace falta para jugar).
+- `sw.js`: caché local versionada. Cambiar su versión y listado al publicar cambios de recursos.
+- `tests/`: pruebas del motor y smoke de interfaz.
+
+No hay backend, dependencias de ejecución externas, cuentas, analytics, servicios de terceros ni claves. La política CSP restringe carga de scripts y recursos al mismo origen. El almacenamiento local no es una frontera antifraude y las partidas exportadas pueden modificarse; no guardar datos sensibles allí. No se ofrece multijugador ni sincronización cloud.
+
+## Validación
+
+```sh
+npm test
+# Smoke opcional: en otra terminal, iniciar el servidor en el puerto 8765.
+python -m pip install playwright==1.51.0
+python -m playwright install chromium
+python tests/browser_smoke.py
+```
+
+Consultar `QA.md` para resultados reales y limitaciones. Versión inicial, no equivalencia 1:1 con ningún videojuego comercial ni certificación de producción.
