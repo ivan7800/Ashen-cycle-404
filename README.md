@@ -1,4 +1,4 @@
-# ASHEN CYCLE 404 · v0.5.0
+# ASHEN CYCLE 404 · v0.6.0
 
 Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
 
@@ -18,6 +18,10 @@ Después, en GitHub: Settings > Pages > Build and deployment > Source > GitHub A
 Jugar en https://ivan7800.github.io/Ashen-cycle-404/ (primer despliegue de v0.2.0 confirmado mediante Actions; verificar la última ejecución para la versión vigente).
 
 El workflow publica exclusivamente HTML/CSS/JS, imágenes y manifiesto, no pruebas ni herramientas. Alternativamente, para una prueba manual se puede configurar Pages desde `main` / `(root)`; esa alternativa no impone el gate de calidad.
+
+## Chronicle · Recuerdos del fuego
+
+Cuatro habitantes del campamento (Mara, Oren, Sira y Bel), con diálogos según el capítulo desbloqueado. Doce encuentros opcionales, tres por capítulo, disponibles en el fuego durante las primeras tres vueltas al estar en pausa. La semilla cambia el orden. Cada decisión modifica los recursos de la expedición y registra el recuerdo en el códice; puede omitirse sin bloquear la campaña. El epílogo del capítulo IV depende de las decisiones acumuladas: memoria, poder o equilibrio. El diario conserva la última elección por encuentro; las decisiones no afectan al generador aleatorio del combate. Formato de guardado v1 compatible.
 
 ## Echoes of Ash · Audio
 

@@ -70,3 +70,10 @@ header{background:linear-gradient(180deg,#1d262e99,transparent);border-bottom-co
 @keyframes combat-frames{0%,100%{transform:translateX(0)}25%{transform:translateX(-25%)}50%{transform:translateX(-50%)}75%{transform:translateX(-75%)}}
 @media(max-width:480px){.combat-sprite{width:58px}.boss-arena .enemy-fighter .combat-sprite{width:76px}.region-label{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.board:after,.battle .combat-strip{animation:none!important}}
+
+/* Chronicle: original narrative panels. */
+.chronicle{border-color:#89765a;background:linear-gradient(150deg,#2c2d2b,#18252b)}
+.chronicle h2{color:#e8c994}.resident{border-left:2px solid #857254;padding:12px;background:#172229}
+.resident small,.chronicle>small{font:11px monospace;letter-spacing:1px;color:#c7ae83}.resident h3{margin:6px 0}
+.encounter .camp-grid{margin:14px 0}.encounter button{display:grid;gap:6px;text-align:left;background:#293b3a;border-color:#8c795b;padding:12px}
+.encounter button small{color:#c6d4bc}.ending{margin:12px 0;padding:16px;border:1px solid #89765a}

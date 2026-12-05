@@ -14,6 +14,9 @@ with sync_playwright() as pw:
  assert page.locator('.route-base').count()>=30
  assert page.locator('.hero-tile img.unit').get_attribute('src').endswith('/sentinel.svg')
  assert page.evaluate('''() => Promise.all(Array.from(document.images, i => i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))''')
+ assert page.locator('.encounter [data-action=encounter]').count()==2
+ page.locator('.encounter [data-action=encounter]').first.click();assert page.locator('.encounter').count()==0
+ assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).chronicle.lantern")==0
  page.screenshot(path=str(ART/'expedition-desktop.png'),full_page=True)
  page.locator('[data-action=card]').first.click();page.locator('.tile.legal').first.click();assert page.locator('.card').count()==4
  page.locator('[data-action=card]').first.click();page.locator('[data-action=discard]').click();assert page.locator('.card').count()==3
@@ -28,6 +31,7 @@ with sync_playwright() as pw:
  with page.expect_download() as dl:page.locator('[data-action=export]').click()
  assert dl.value.suggested_filename=='ashen-cycle-save.json'
  page.locator('[data-view=codex]').click();assert page.locator('.list-card').count()==46
+ assert page.get_by_role('heading',name='Diario de recuerdos · 1/12').count()==1
  page.locator('[data-view=run]').click();page.wait_for_function("navigator.serviceWorker.controller !== null",timeout=10000)
  context.set_offline(True);page.reload();page.wait_for_selector('.board');context.set_offline(False)
  mobile=browser.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True);mobile.on('pageerror',lambda e:errors.append(str(e)));mobile.goto(BASE);mobile.locator('[data-action=start]').click();assert mobile.locator('.tile').count()==108;assert mobile.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
@@ -47,10 +51,12 @@ with sync_playwright() as pw:
   fixture.close()
  # Real Web Audio API, independent controls and persistence. Audio quality is a manual check.
  ac=browser.new_context(service_workers='block');ap=ac.new_page();ap.on('pageerror',lambda e:errors.append(str(e)))
- ap.add_init_script('''() => {const C=window.AudioContext;if(C){window.__audioContexts=[];window.AudioContext=class extends C{constructor(...a){super(...a);window.__audioContexts.push(this);}};}}''')
+ ap.add_init_script('''(() => {const C=window.AudioContext;if(C){window.__audioContexts=[];window.AudioContext=class extends C{constructor(...a){super(...a);window.__audioContexts.push(this);}};}})();''')
  ap.goto(BASE);ap.locator('[data-view=settings]').click();ap.locator('#music').check();ap.locator('#sound').check()
  ap.wait_for_function("window.__audioContexts?.some(c=>c.state==='running')")
- ap.locator('#music-volume').fill('0.4');ap.locator('#effects-volume').fill('0.8');ap.locator('#volume').fill('0.5')
+ for selector,steps in [('#music-volume',8),('#effects-volume',16),('#volume',10)]:
+  slider=ap.locator(selector);slider.focus();slider.press('Home')
+  for _ in range(steps):slider.press('ArrowRight')
  ap.locator('#music').uncheck();ap.locator('#sound').uncheck();ap.reload();ap.locator('[data-view=settings]').click()
  assert ap.locator('#music-volume').input_value()=='0.4' and ap.locator('#effects-volume').input_value()=='0.8'
  assert not ap.locator('#music').is_checked() and not ap.locator('#sound').is_checked()

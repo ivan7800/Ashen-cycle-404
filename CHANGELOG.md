@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0 — Chronicle
+
+- Cuatro habitantes con diálogos progresivos; doce encuentros opcionales, dos elecciones por encuentro, recursos y diario persistente.
+- Tres epílogos determinados por elecciones acumuladas. No se bloquea la campaña ni se modifica el RNG de combate.
+- Seis pruebas unitarias adicionales y flujo de decisión en Chromium. Corrección del script de instrumentación de AudioContext y prueba de sliders mediante teclado.
+
 ## 0.5.0 — Echoes of Ash
 
 - Motor de audio Web Audio separado, doce temas originales procedurales y efectos diferenciados; selección dinámica según región, combate, jefe y resultado.

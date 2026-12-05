@@ -1,4 +1,9 @@
-# Registro de QA · v0.5.0
+# Registro de QA · v0.6.0
+
+## Chronicle
+
+- Echoes of Ash: pruebas Node superadas (43); fixtures visuales de los cuatro jefes llegaron a completarse, pero el smoke falló esperando AudioContext (run 47564444269), impidiendo Pages. El script de instrumentación era una función no invocada; se ejecuta ahora como IIFE. Se prueban sliders con teclado en vez de fill.
+- Chronicle: seis nuevas pruebas de selección, recompensas, costes, persistencia, compatibilidad y epílogos; prueba de elección y diario en Chromium. CI de esta revisión pendiente. La campaña previa puede ignorar los eventos sin alterar su RNG. REA consultado documentalmente, no instalado ni ejecutado.
 
 ## Echoes of Ash
 
