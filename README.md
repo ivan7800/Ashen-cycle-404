@@ -84,3 +84,7 @@ Consultar `QA.md` para resultados reales y limitaciones. Versión inicial, no eq
 
 ### Juramento de ceniza (desafío opcional)
 Se desbloquea al vencer los cuatro capítulos. Refuerza a enemigos y guardianes con multiplicadores ajustados por capítulo; no cambia el ciclo original. La victoria concede 10 de esencia en lugar de 5 y queda marcada en las crónicas. El guardado v1 sigue siendo compatible. Auditoría reproducible: `npm run audit:balance` (1.000 simulaciones con perfiles sintéticos, no partidas humanas).
+
+
+## Classic visual recovery — owner feedback
+Restored RC1 camp, regional battle backgrounds, original four guardian sprites/atlases and card presentation from baseline 53dd862c7522eb9c9afd44f847c3f06b4f4adf17. Removed unapproved portrait/equipment illustrations from default rendering. Experimental assets preserved in repository/history and backup branch; not precached. Kept all functional additions: comparison of equipment stats, guardian cues, building level display, class preview, oath mode, 1,000-run audit and saves. No new premium art claimed; see ART-BIBLE.md.

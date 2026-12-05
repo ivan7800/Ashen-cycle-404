@@ -9,13 +9,14 @@ with sync_playwright() as pw:
  page=context.new_page();errors=[];failed=[]
  page.on('pageerror',lambda e: errors.append(str(e)));page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
  page.goto(BASE);page.wait_for_selector('[data-action=start]');assert page.locator('#class-select option').count()==5
- assert page.locator('.hero').evaluate('(el)=>getComputedStyle(el).backgroundImage').find('grimdark-camp.png')>=0
+ assert page.locator('.hero').evaluate('(el)=>getComputedStyle(el).backgroundImage').find('camp-panorama.svg')>=0
  assert page.locator('.building-visual').count()==6
  assert page.locator('.class-preview img').count()==1
  assert page.locator('#oath-select option[value=ash]').evaluate('(el)=>el.disabled && el.hasAttribute("disabled")')
  assert page.locator('#oath-select').input_value()=='normal'
- assert page.locator('.resident-portrait').count()==4
- assert page.evaluate('''async () => {for(const id of [0,1,2,3,"camp"]){const i=new Image();i.src="assets/art/grimdark-"+id+".png";await i.decode();if(i.naturalWidth!==320)return false;}return true;}''')
+ assert page.locator('.resident-portrait').count()==0
+ assert page.locator('.resident').count()==4
+ assert page.evaluate('''async () => {for(const name of ['arena-0','arena-1','arena-2','arena-3','camp-panorama']){const i=new Image();i.src='assets/art/'+name+'.svg';await i.decode();if(i.naturalWidth<=0)return false;}return true;}''')
  page.screenshot(path=str(ART/'camp-desktop.png'),full_page=True)
  page.locator('#seed').fill('42');page.locator('[data-action=start]').click();assert page.locator('.tile').count()==108
  assert page.locator('.route-base').count()>=30
@@ -53,10 +54,10 @@ with sync_playwright() as pw:
   fp.reload();fp.wait_for_selector('.boss-arena.chapter-'+str(chapter));assert fp.locator('.boss-arena').count()==1
   assert fp.locator('.board.chapter-'+str(chapter)).count()==1
   assert fp.locator('.guardian-cue').count()==1
-  assert fp.locator('.equipment-icon').count()==6
+  assert fp.locator('.equipment-icon').count()==0
   assert fp.locator('.equipment-compare').count()==1
   assert fp.locator('.guardian-cue strong').inner_text() in ['Armadura acumulada','Coro contenido','Coro desatado','Sentencia de sal','Hambre del vacío','Doble ataque inminente']
-  assert fp.locator('.boss-arena').evaluate('(el)=>getComputedStyle(el).backgroundImage').find('grimdark-'+str(chapter)+'.png')>=0
+  assert fp.locator('.boss-arena').evaluate('(el)=>getComputedStyle(el).backgroundImage').find('arena-'+str(chapter)+'.svg')>=0
   assert fp.evaluate('''() => Promise.all(Array.from(document.images, i => i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))''')
   fp.screenshot(path=str(ART/('boss-chapter-'+str(chapter+1)+'.png')),full_page=True)
   fixture.close()

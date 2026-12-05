@@ -90,3 +90,8 @@
 
 ## Grimdark — optional Ash Oath
 Baseline simulation found 25/25 wins in Chapter I for prudent, aggressive and novice policies; no-gear negative control 19/25. A uniform harder variant made Chapter IV excessively harsh; a chapter-adjusted candidate yielded 12/25 prudent and 15/25 aggressive wins at Chapter IV with level-2 buildings. Added 1,000 deterministic sample audit, tests for locked mode, persistence, rewards and browser selection. Normal rules unchanged. Synthetic progression fixtures do not substitute for physical gameplay acceptance. CI must be checked for final integrated results.
+
+
+## Classic visual recovery — owner feedback
+Restored RC1 camp, regional battle backgrounds, original four guardian sprites/atlases and card presentation from baseline 53dd862c7522eb9c9afd44f847c3f06b4f4adf17. Removed unapproved portrait/equipment illustrations from default rendering. Experimental assets preserved in repository/history and backup branch; not precached. Kept all functional additions: comparison of equipment stats, guardian cues, building level display, class preview, oath mode, 1,000-run audit and saves. No new premium art claimed; see ART-BIBLE.md.
+Updated browser assertions to verify restored scene loading, retained mechanics, and absence of unapproved illustrations. Guardian byte identity checked against Git baseline. New CI run required.

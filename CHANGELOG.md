@@ -89,3 +89,7 @@
 - Optional post-campaign challenge with chapter-adjusted enemy and guardian scaling.
 - Victory grants 10 essence instead of 5; challenge marked in expedition and chronicle.
 - Backward-compatible optional save field; deterministic 1,000-run balance audit and browser coverage.
+
+
+## Classic visual recovery — owner feedback
+Restored RC1 camp, regional battle backgrounds, original four guardian sprites/atlases and card presentation from baseline 53dd862c7522eb9c9afd44f847c3f06b4f4adf17. Removed unapproved portrait/equipment illustrations from default rendering. Experimental assets preserved in repository/history and backup branch; not precached. Kept all functional additions: comparison of equipment stats, guardian cues, building level display, class preview, oath mode, 1,000-run audit and saves. No new premium art claimed; see ART-BIBLE.md.
