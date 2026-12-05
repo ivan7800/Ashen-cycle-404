@@ -113,3 +113,5 @@ button,input,select{touch-action:manipulation}
 
 /* Grimdark reliquary: resident portraits, slot illustrations, effective stat comparisons. */
 .resident-head,.equipment-head{display:flex;align-items:center;gap:10px;min-width:0}.resident-portrait{width:64px;height:64px;flex-shrink:0;image-rendering:pixelated}.resident-head h3{margin:4px 0}.resident p{margin-top:8px}.equipment-icon{width:39px;height:39px;flex-shrink:0;image-rendering:pixelated}.equipment-head b{overflow-wrap:anywhere;line-height:1.3}.equipment-compare{display:flex;flex-wrap:wrap;gap:4px 7px;padding:7px;background:#0d171c;border:1px solid #425351;font:11px/1.45 monospace}.equipment-compare small{flex-basis:100%;font:11px/1.4 Georgia,serif;color:#d4c6ad}.equipment-compare .loss{color:#ffb1a2}.equipment-compare .good{color:#a6e5ad}.high-contrast .equipment-compare{background:#12191f;border-color:#fff}
+
+.oath-label{display:inline-block;padding:5px 8px;border:1px solid #bd8963;color:#f5ce92;background:#32221e;font:12px/1.35 monospace}.result .oath-label{margin-bottom:10px}

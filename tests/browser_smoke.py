@@ -12,6 +12,8 @@ with sync_playwright() as pw:
  assert page.locator('.hero').evaluate('(el)=>getComputedStyle(el).backgroundImage').find('grimdark-camp.png')>=0
  assert page.locator('.building-visual').count()==6
  assert page.locator('.class-preview img').count()==1
+ assert page.locator('#oath-select option[value=ash]').evaluate('(el)=>el.disabled && el.hasAttribute("disabled")')
+ assert page.locator('#oath-select').input_value()=='normal'
  assert page.locator('.resident-portrait').count()==4
  assert page.evaluate('''async () => {for(const id of [0,1,2,3,"camp"]){const i=new Image();i.src="assets/art/grimdark-"+id+".png";await i.decode();if(i.naturalWidth!==320)return false;}return true;}''')
  page.screenshot(path=str(ART/'camp-desktop.png'),full_page=True)
@@ -58,6 +60,13 @@ with sync_playwright() as pw:
   assert fp.evaluate('''() => Promise.all(Array.from(document.images, i => i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))''')
   fp.screenshot(path=str(ART/('boss-chapter-'+str(chapter+1)+'.png')),full_page=True)
   fixture.close()
+ # Unlock challenge through a valid completed-campaign fixture; verify real UI persistence.
+ oc=browser.new_context(service_workers='block');op=oc.new_page();op.on('pageerror',lambda e:errors.append(str(e)));op.goto(BASE);op.wait_for_selector('[data-action=start]')
+ op.evaluate('''async()=>{const e=await import('./src/engine.js');const p=e.freshProfile();p.wins=[0,1,2,3];p.unlocked=3;localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}''')
+ op.reload();op.wait_for_selector('#oath-select');op.locator('#oath-select').select_option('ash');op.locator('#seed').fill('42');op.locator('[data-action=start]').click()
+ assert op.locator('.oath-label').inner_text()=='Juramento de ceniza'
+ assert op.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.oath")== 'ash'
+ op.reload();op.wait_for_selector('.oath-label');oc.close()
  # Real Web Audio API, independent controls and persistence. Audio quality is a manual check.
  ac=browser.new_context(service_workers='block');ap=ac.new_page();ap.on('pageerror',lambda e:errors.append(str(e)))
  ap.add_init_script('''(() => {const C=window.AudioContext;if(C){window.__audioContexts=[];window.AudioContext=class extends C{constructor(...a){super(...a);window.__audioContexts.push(this);}};}})();''')

@@ -83,3 +83,9 @@
 - Four resident portraits and five original equipment slot icons.
 - Inventory compares actual effective stat changes with engine caps, without modifying saves.
 - Adds test coverage and cache revision.
+
+
+## Unreleased — Juramento de ceniza
+- Optional post-campaign challenge with chapter-adjusted enemy and guardian scaling.
+- Victory grants 10 essence instead of 5; challenge marked in expedition and chronicle.
+- Backward-compatible optional save field; deterministic 1,000-run balance audit and browser coverage.
