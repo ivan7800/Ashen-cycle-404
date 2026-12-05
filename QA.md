@@ -81,3 +81,8 @@
 ## Grimdark Art II — guardians
 - Four bespoke vector pixel-grid designs with separately drawn combat poses. Guardian cues reflect existing combat rules; no new boss phase or balance change.
 - Added cue boundary tests, atlas uniqueness tests, browser fixture cue assertions. New CI run required.
+
+
+## Grimdark Art III — reliquary
+- Four original resident portraits and five equipment slot icons; effective equipment comparison uses the real stats engine, not a heuristic.
+- Tests cover projection parity, stat caps, no mutation and cached art. Browser fixture includes one generated loot item and resident portraits. CI and artistic acceptance pending.

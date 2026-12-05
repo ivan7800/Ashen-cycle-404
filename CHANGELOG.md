@@ -77,3 +77,9 @@
 - Redesigned four guardians and their four independently composed frames.
 - Explicit mechanics cues for armor growth, poison/acceleration, reflection/piercing, and double-attack cadence.
 - No engine or save changes; updated offline cache and regression coverage.
+
+
+## Unreleased — Grimdark Masterpiece / Reliquary
+- Four resident portraits and five original equipment slot icons.
+- Inventory compares actual effective stat changes with engine caps, without modifying saves.
+- Adds test coverage and cache revision.

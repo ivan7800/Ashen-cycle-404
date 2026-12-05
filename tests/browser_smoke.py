@@ -12,6 +12,7 @@ with sync_playwright() as pw:
  assert page.locator('.hero').evaluate('(el)=>getComputedStyle(el).backgroundImage').find('grimdark-camp.png')>=0
  assert page.locator('.building-visual').count()==6
  assert page.locator('.class-preview img').count()==1
+ assert page.locator('.resident-portrait').count()==4
  assert page.evaluate('''async () => {for(const id of [0,1,2,3,"camp"]){const i=new Image();i.src="assets/art/grimdark-"+id+".png";await i.decode();if(i.naturalWidth!==320)return false;}return true;}''')
  page.screenshot(path=str(ART/'camp-desktop.png'),full_page=True)
  page.locator('#seed').fill('42');page.locator('[data-action=start]').click();assert page.locator('.tile').count()==108
@@ -45,11 +46,13 @@ with sync_playwright() as pw:
  for chapter in range(4):
   fixture=browser.new_context(viewport={'width':1366,'height':900},reduced_motion='reduce',service_workers='block');fp=fixture.new_page();fp.on('pageerror',lambda e:errors.append(str(e)));fp.goto(BASE)
   fp.wait_for_selector('[data-action=start]')
-  fp.evaluate('''async chapter=>{const e=await import('./src/engine.js');const d=await import('./src/data.js');const p=e.freshProfile();p.unlocked=3;e.startRun(p,'sentinel',chapter,42);e.beginBattle(p,[d.chapters[chapter].boss]);localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}''',chapter)
+  fp.evaluate('''async chapter=>{const e=await import('./src/engine.js');const d=await import('./src/data.js');const p=e.freshProfile();p.unlocked=3;e.startRun(p,'sentinel',chapter,42);e.beginBattle(p,[d.chapters[chapter].boss]);e.loot(p.run);localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}''',chapter)
   assert fp.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.chapter")==chapter
   fp.reload();fp.wait_for_selector('.boss-arena.chapter-'+str(chapter));assert fp.locator('.boss-arena').count()==1
   assert fp.locator('.board.chapter-'+str(chapter)).count()==1
   assert fp.locator('.guardian-cue').count()==1
+  assert fp.locator('.equipment-icon').count()==6
+  assert fp.locator('.equipment-compare').count()==1
   assert fp.locator('.guardian-cue strong').inner_text() in ['Armadura acumulada','Coro contenido','Coro desatado','Sentencia de sal','Hambre del vacío','Doble ataque inminente']
   assert fp.locator('.boss-arena').evaluate('(el)=>getComputedStyle(el).backgroundImage').find('grimdark-'+str(chapter)+'.png')>=0
   assert fp.evaluate('''() => Promise.all(Array.from(document.images, i => i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))''')
