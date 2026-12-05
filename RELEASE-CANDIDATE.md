@@ -24,3 +24,8 @@ Aplicación estática web sin dependencias de ejecución externas. Motor determi
 ## Limitaciones
 
 Sin auditoría externa certificada, sin análisis dinámico con REA (no disponible), sin pruebas de hardware físico ni evaluación humana completa de equilibrio/arte/audio. No afirmar ausencia total de bugs. Las pruebas de controlador usan Gamepad API simulada. No se ha adoptado licencia en nombre del titular.
+
+
+## Classic visual recovery — owner feedback
+Restored RC1 camp, regional battle backgrounds, original four guardian sprites/atlases and card presentation from baseline 53dd862c7522eb9c9afd44f847c3f06b4f4adf17. Removed unapproved portrait/equipment illustrations from default rendering. Experimental assets preserved in repository/history and backup branch; not precached. Kept all functional additions: comparison of equipment stats, guardian cues, building level display, class preview, oath mode, 1,000-run audit and saves. No new premium art claimed; see ART-BIBLE.md.
+- [ ] Owner accepts new premium vertical slice before broader artistic rollout.

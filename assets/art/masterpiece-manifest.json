@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "baselineCommit": "53dd862c7522eb9c9afd44f847c3f06b4f4adf17",
+  "backupBranch": "backup/pre-masterpiece-recovery",
+  "status": "classic-restoration; premium art not accepted",
+  "active": {
+    "camp": "assets/art/camp-panorama.svg",
+    "arenas": [
+      "assets/art/arena-0.svg",
+      "assets/art/arena-1.svg",
+      "assets/art/arena-2.svg",
+      "assets/art/arena-3.svg"
+    ],
+    "guardians": {
+      "assets/art/anim/choir.svg": "091c4197d120abe77ae3068cd692f7aa94340b85",
+      "assets/art/anim/judge.svg": "0e5f3d129a4a19fb50385e162af27d46abb00755",
+      "assets/art/anim/keeper.svg": "33d7a1bb689ce8e62f0f4128a1451e1244e7b25b",
+      "assets/art/anim/null.svg": "d44b9fe12bcc85f7dde3369b5a7c37685a79209e",
+      "assets/art/choir.svg": "925318d8be6445951692df303da336b36b2af258",
+      "assets/art/judge.svg": "abba265adc1c7d8e9cf806836139a077d4702305",
+      "assets/art/keeper.svg": "f439002c4e424bacaa686a22628488d1fc0f14d6",
+      "assets/art/null.svg": "d5971b2c31d3bdb7958029f096ee75863f82a333"
+    },
+    "unitResolution": [
+      64,
+      64
+    ],
+    "combatAtlas": [
+      256,
+      64
+    ],
+    "poses": 4
+  },
+  "experimental": {
+    "status": "rejected from default presentation; kept for recovery only",
+    "paths": [
+      "assets/art/grimdark-0.png",
+      "assets/art/grimdark-1.png",
+      "assets/art/grimdark-2.png",
+      "assets/art/grimdark-3.png",
+      "assets/art/grimdark-camp.png",
+      "assets/art/portrait-mara.svg",
+      "assets/art/portrait-oren.svg",
+      "assets/art/portrait-sira.svg",
+      "assets/art/portrait-bel.svg",
+      "assets/art/item-weapon.svg",
+      "assets/art/item-armor.svg",
+      "assets/art/item-shield.svg",
+      "assets/art/item-ring.svg",
+      "assets/art/item-boots.svg"
+    ]
+  },
+  "future": {
+    "format": [
+      "PNG",
+      "lossless WebP"
+    ],
+    "approval": "Compare actual browser screenshots against baseline and obtain owner approval before rollout",
+    "license": "Original project work; distribution license not yet adopted"
+  }
+}
