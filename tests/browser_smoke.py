@@ -12,7 +12,8 @@ with sync_playwright() as pw:
  assert page.locator('.hero').evaluate('(el)=>getComputedStyle(el).backgroundImage').find('grimdark-camp.png')>=0
  assert page.locator('.building-visual').count()==6
  assert page.locator('.class-preview img').count()==1
- assert page.locator('#oath-select option[value=ash]').is_disabled()
+ assert page.locator('#oath-select option[value=ash]').evaluate('(el)=>el.disabled && el.hasAttribute("disabled")')
+ assert page.locator('#oath-select').input_value()=='normal'
  assert page.locator('.resident-portrait').count()==4
  assert page.evaluate('''async () => {for(const id of [0,1,2,3,"camp"]){const i=new Image();i.src="assets/art/grimdark-"+id+".png";await i.decode();if(i.naturalWidth!==320)return false;}return true;}''')
  page.screenshot(path=str(ART/'camp-desktop.png'),full_page=True)
