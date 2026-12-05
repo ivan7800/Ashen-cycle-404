@@ -1,4 +1,9 @@
-# Registro de QA · v0.1.1
+# Registro de QA · v0.2.0
+
+## Depth I
+
+- Base local verificada contra los hashes Git de los módulos y pruebas de main. Node 22.16.0: 28/28 pruebas superadas, incluidas 500 semillas, 30 expediciones y campaña completa.
+- Seis nuevas pruebas de cartas, sinergias, combate, talentos y guardado v1. Las ilustraciones SVG son provisionales; no se ha verificado el navegador ni el despliegue. REA no está instalado.
 
 ## Actualización 0.1.1
 

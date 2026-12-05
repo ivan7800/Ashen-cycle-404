@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 — Depth I
+
+- Cinco cartas desbloqueables, un enemigo con perforación de defensa y cuatro talentos.
+- Cuatro sinergias de terreno y seis ilustraciones SVG originales provisionales.
+- Validación de catálogos dinámica y rechazo de talentos duplicados; guardados v1 conservados.
+- Seis pruebas de regresión adicionales; actualizadas las simulaciones, el códice y la caché PWA.
+
 ## 0.1.1
 
 - Validación de importación: geometría de terrenos y límite de vida calculado por el motor.

@@ -15,7 +15,7 @@ with sync_playwright() as pw:
  page.locator('[data-view=settings]').click()
  with page.expect_download() as dl:page.locator('[data-action=export]').click()
  assert dl.value.suggested_filename=='ashen-cycle-save.json'
- page.locator('[data-view=codex]').click();assert page.locator('.list-card').count()==36
+ page.locator('[data-view=codex]').click();assert page.locator('.list-card').count()==42
  page.locator('[data-view=run]').click();page.wait_for_function("navigator.serviceWorker.controller !== null",timeout=10000)
  context.set_offline(True);page.reload();page.wait_for_selector('.board');context.set_offline(False)
  mobile=browser.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True);mobile.on('pageerror',lambda e:errors.append(str(e)));mobile.goto(BASE);mobile.locator('[data-action=start]').click();assert mobile.locator('.tile').count()==108;assert mobile.evaluate('document.documentElement.scrollWidth <= window.innerWidth')

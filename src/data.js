@@ -21,15 +21,20 @@ export const cards={
  market:{name:'Caravana',zone:'near',symbol:'◇',desc:'Obtén un botín extra por vuelta.'},
  nest:{name:'Nido',zone:'near',symbol:'✺',desc:'Genera un alado cada tres días.',spawn:'wing',rate:3},
  tower:{name:'Atalaya',zone:'near',symbol:'♜',desc:'Dispara 4 de daño por asalto en caminos vecinos.'},
- field:{name:'Pradera',zone:'wild',symbol:'✿',desc:'Cura 2 cada amanecer; 4 si toca otro terreno.'},
+ field:{name:'Pradera',zone:'wild',symbol:'✿',desc:'Cura 2 cada amanecer; 4 junto a terreno, 6 junto a canal.'},
  rock:{name:'Peñasco',zone:'wild',symbol:'◆',desc:'+5 vida máxima; +2 por roca vecina.'},
  wood:{name:'Bosque',zone:'wild',symbol:'♣',desc:'+2% velocidad de ataque; +5% junto a un canal.'},
  canal:{name:'Canal de ceniza',zone:'wild',symbol:'~',desc:'Potencia bosques y praderas contiguos.'},
  desert:{name:'Salinas',zone:'wild',symbol:'░',desc:'Reduce 2% vida enemiga (máx. 24%).'},
  library:{name:'Biblioteca',zone:'wild',symbol:'▤',desc:'+1 XP por combate. Requiere Archivo.',unlock:'archive'},
  garden:{name:'Jardín de huesos',zone:'wild',symbol:'✚',desc:'+2 daño al eco o +1 daño base. Requiere Archivo.',unlock:'archive'},
- furnace:{name:'Horno',zone:'wild',symbol:'▧',desc:'+1 armadura. Requiere Forja.',unlock:'forge'},
+ furnace:{name:'Horno',zone:'wild',symbol:'▧',desc:'+1 armadura; +2 junto a roca. Requiere Forja.',unlock:'forge'},
  obelisk:{name:'Obelisco',zone:'wild',symbol:'♦',desc:'+3% daño crítico. Requiere Santuario.',unlock:'shrine'},
+ well:{name:'Pozo del alba',zone:'road',symbol:'○',desc:'Cura 8 y reduce el veneno en 3 al cruzarlo.',heal:8,unlock:'infirmary'},
+ bastion:{name:'Bastión',zone:'near',symbol:'▣',desc:'+2 defensa en caminos vecinos. Requiere Vigía.',unlock:'watch'},
+ orchard:{name:'Huerto espectral',zone:'wild',symbol:'✿',desc:'+1 regeneración; +2 si toca bosque. Requiere Huerto.',unlock:'farm'},
+ rift:{name:'Grieta de obsidiana',zone:'near',symbol:'✧',desc:'Genera un Desollador cada tres días. Requiere Santuario.',spawn:'husk',rate:3,unlock:'shrine'},
+ sundial:{name:'Reloj de sal',zone:'wild',symbol:'◷',desc:'+2% crítico; +4% junto a salinas. Requiere Archivo.',unlock:'archive'},
  erase:{name:'Disolver',zone:'any',symbol:'×',desc:'Elimina una loseta construida y sus criaturas. No borra el campamento.'}
 };
 export const enemies={
@@ -41,6 +46,7 @@ export const enemies={
  thornling:{name:'Espina',hp:25,atk:6,armor:3,speed:1,reflect:2,desc:'Refleja daño.'},
  leech:{name:'Sanguijuela',hp:38,atk:10,armor:1,speed:1,leech:.35,desc:'Recupera vida al atacar.'},
  wing:{name:'Alado',hp:21,atk:7,armor:0,speed:2,desc:'Ataca dos veces por asalto.'},
+ husk:{name:'Desollador',hp:30,atk:12,armor:1,speed:1,pierce:.4,desc:'Ignora el 40% de la defensa del héroe.'},
  keeper:{name:'Guardián del polvo',hp:135,atk:13,armor:4,speed:1,boss:true,desc:'Refuerza su armadura durante el duelo.'},
  choir:{name:'Coro sin rostro',hp:190,atk:17,armor:4,speed:1,boss:true,poison:2,desc:'Envenena y acelera al perder vida.'},
  judge:{name:'Juez de sal',hp:250,atk:21,armor:6,speed:1,boss:true,reflect:3,desc:'Refleja y atraviesa parte de la armadura.'},
@@ -60,7 +66,7 @@ export const buildings={
  farm:{name:'Huerto',cost:{wood:5,food:4},desc:'+2 alimentos al completar una vuelta por nivel.'},
  watch:{name:'Vigía',cost:{wood:9,stone:7},desc:'+2 armadura base por nivel.'}
 };
-export const traits={vigor:{name:'Voluntad férrea',desc:'+20 vida máxima y cura 20.'},fury:{name:'Filo hambriento',desc:'+5 ataque.'},guard:{name:'Piel de hierro',desc:'+3 armadura.'},swift:{name:'Paso fugaz',desc:'+10% evasión.'},vamp:{name:'Sed de ceniza',desc:'Roba 20% del daño infligido.'},study:{name:'Memoria residual',desc:'+2 XP por victoria.'},haste:{name:'Pulso doble',desc:'+20% ataque adicional.'},medicine:{name:'Último remedio',desc:'+1 poción por vuelta.'}};
+export const traits={vigor:{name:'Voluntad férrea',desc:'+20 vida máxima y cura 20.'},fury:{name:'Filo hambriento',desc:'+5 ataque.'},guard:{name:'Piel de hierro',desc:'+3 armadura.'},swift:{name:'Paso fugaz',desc:'+10% evasión.'},vamp:{name:'Sed de ceniza',desc:'Roba 20% del daño infligido.'},study:{name:'Memoria residual',desc:'+2 XP por victoria.'},haste:{name:'Pulso doble',desc:'+20% ataque adicional.'},medicine:{name:'Último remedio',desc:'+1 poción por vuelta.'},focus:{name:'Ojo de ceniza',desc:'+12% crítico.'},mend:{name:'Sangre de raíz',desc:'+2 regeneración.'},bulwark:{name:'Bastión interior',desc:'+12 vida máxima y +2 defensa.'},bond:{name:'Pacto del eco',desc:'+4 daño del eco para Médium; +3 ataque para otras clases.'}};
 export const resources={wood:'Madera',stone:'Piedra',food:'Víveres',essence:'Esencia'};
 export const slots={weapon:'Arma',armor:'Armadura',shield:'Talismán',ring:'Anillo',boots:'Botas'};
 export const rarities=['Común','Inusual','Rara','Reliquia'];

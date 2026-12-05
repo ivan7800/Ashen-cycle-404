@@ -1,4 +1,4 @@
-# ASHEN CYCLE 404 · v0.1.1
+# ASHEN CYCLE 404 · v0.2.0
 
 Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
 
@@ -23,9 +23,9 @@ El workflow publica exclusivamente HTML/CSS/JS, imágenes y manifiesto, no prueb
 
 - Ruta cerrada procedural, semilla reproducible, marcha y combate automáticos por asaltos, tres velocidades y pausa de planificación.
 - Tres clases diferenciadas; cuatro capítulos con jefes únicos, desbloqueo progresivo y cierre narrativo; repetición de capítulos.
-- 24 cartas, con reglas de camino, borde y terreno, eliminación y descarte. Bonificaciones por adyacencia, generación de enemigos, mejoras de curación y defensa.
+- 29 cartas, con reglas de camino, borde y terreno, eliminación y descarte. Bonificaciones por adyacencia, generación de enemigos, mejoras de curación y defensa.
 - 8 enemigos ordinarios y 4 jefes; evasión, veneno, reflejo, robo de vida, ataques múltiples, eco invocado.
-- 5 huecos de equipo, botín por rareza/nivel, intercambio y reciclaje. 8 talentos y elecciones al subir de nivel.
+- 5 huecos de equipo, botín por rareza/nivel, intercambio y reciclaje. 12 talentos y elecciones al subir de nivel.
 - 6 edificios de campamento con 3 niveles, 4 recursos, desbloqueo de clases y cartas, pociones, retorno programado y penalizaciones de retirada/derrota.
 - Bestiario, atlas, historial, opciones, exportación/importación JSON validada, guardado automático, PWA offline después de primera carga y efectos/música sintetizados opcionales.
 

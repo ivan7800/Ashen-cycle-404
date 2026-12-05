@@ -4,8 +4,8 @@ Repositorio oficial de desarrollo. Objetivo: roguelite web original de fantasía
 
 ## Estado inicial
 
-- Importación pendiente del paquete local v0.1.1 RC (no se ha subido el juego todavía).
-- En el paquete local, 22/22 pruebas de Node superadas; faltan CI, pruebas de navegador y despliegue.
+- Base v0.1.1 importada en main por el titular. Depth I v0.2.0: 29 cartas, 13 enemigos (incluidos cuatro jefes) y 12 talentos.
+- 28/28 pruebas locales superadas; faltan confirmar CI, pruebas de navegador y despliegue. Fase 2 en progreso: clases y botín aún pendientes.
 - `main` será la base estable; cambios incrementales, sin force push. No declarar GOLD sin pruebas reales.
 
 ## Fases y criterios de aceptación
