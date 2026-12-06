@@ -1,4 +1,4 @@
-# ASHEN CYCLE 404 · Eternal Loop Edition · v1.0.0-rc.2
+# ASHEN CYCLE 404 · Eternal Loop Edition · v1.0.0-rc.3
 
 Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
 
@@ -115,3 +115,7 @@ Quince temas procedurales originales (doce conservados y tres nuevos de combate 
 
 ## Eternal Loop — Preview 24 / 1.0.0-rc.2
 Candidata final, no GOLD. Corregidos ataques del eco/atalaya tras muerte por reflejo, pérdida de semilla durante redibujado del campamento, acceso del mando al catálogo musical, y coherencia de versión del shell PWA. Textos de cartas, clase y formación alineados con el motor. Sin migración de guardado: versión de datos 1. Auditoría ampliada a 1.000 expediciones con desglose por clase, pruebas de los tres epílogos mediante duelos finales reales con fixtures de diario, controles, caché y regresión acumulada. Sin cambios deliberados de dificultad ni arte. No se certifica ausencia total de bugs. Para actualizar una PWA controlada, cerrar todas las pestañas/ventanas del juego y volver a abrir. Aceptación manual pendiente.
+
+
+## Eternal Loop 1.0.0-rc.3 — Claridad táctica
+Respuesta a la legibilidad insuficiente: modo claro por defecto, suelos vacíos de baja frecuencia visual, caminos más luminosos, contraste de unidades, etiquetas compactas distintas por carta, indicadores de héroe/enemigos, detalle al tocar/enfocar, zoom local y preferencia gráfica persistente independiente del guardado. Arte atmosférico y clásico conservados; animación Eternal activada por defecto. Cartas sin recortar y nombres de combate contrastados. Sin cambios en el motor, economía ni guardado. Se valida en Chromium y se conserva la aceptación visual humana pendiente.
