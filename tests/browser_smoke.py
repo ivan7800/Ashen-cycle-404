@@ -141,3 +141,68 @@ with sync_playwright() as pw:
  assert not errors,errors
  print('Eternal mode: actual PNG decode, reversible art, offline and four animated guardians PASS')
  browser.close()
+
+# Preview 20: interactive settlement, real engine actions, persistence and responsive layout.
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ ctx=browser.new_context(viewport={'width':1280,'height':800})
+ page=ctx.new_page();errors=[];failed=[]
+ page.on('pageerror',lambda e:errors.append(str(e)))
+ page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
+ page.goto(ETERNAL_BASE);page.wait_for_selector('.settlement-map')
+ assert page.locator('.settlement-plot').count()==6
+ assert page.locator('.settlement-plot[data-level="0"]').count()==6
+ assert page.locator('.settlement-plot[aria-pressed="true"]').get_attribute('data-id')=='farm'
+ assert page.locator('.settlement-detail [data-action=build]').is_enabled()
+ original=page.evaluate("JSON.stringify(JSON.parse(localStorage.getItem('ashen-cycle-404-v1')))")
+ page.locator('.settlement-plot[data-id=archive]').focus()
+ page.keyboard.press('Enter')
+ assert page.locator('.settlement-detail h3').inner_text()=='Archivo'
+ assert page.locator('.settlement-detail [data-action=build]').is_disabled()
+ assert page.evaluate("JSON.stringify(JSON.parse(localStorage.getItem('ashen-cycle-404-v1')))")==original
+ page.locator('.settlement-plot[data-id=farm]').click()
+ page.locator('.settlement-detail [data-action=build]').click()
+ assert page.locator('.settlement-plot[data-id=farm]').get_attribute('data-level')=='1'
+ assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).bank.wood")==1
+ assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).bank.food")==0
+ page.reload();page.wait_for_selector('.settlement-map')
+ assert page.locator('.settlement-plot[data-id=farm]').get_attribute('data-level')=='1'
+ # Test higher levels through real UI actions after funding a valid fixture.
+ page.evaluate("""async()=>{const {freshProfile}=await import('./src/engine.js');const p=freshProfile();p.bank={wood:100,stone:100,food:100,essence:100};localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}""")
+ page.reload();page.wait_for_selector('.settlement-map')
+ for level in range(1,4):
+  page.locator('.settlement-detail [data-action=build]').click()
+  assert page.locator('.settlement-plot[data-id=farm]').get_attribute('data-level')==str(level)
+  assert page.locator('.settlement-plot[data-id=farm] .plot-layer').count()==level
+ assert page.locator('.settlement-detail [data-action=build]').is_disabled()
+ assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).bank.wood")==70
+ assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).bank.food")==76
+ page.locator('.settlement-plot[data-id=forge]').click()
+ page.locator('.settlement-detail [data-action=build]').click()
+ assert page.locator('#class-select option[value=stalker]').is_enabled()
+ assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
+ page.screenshot(path=str(ART/'settlement-progress.png'),full_page=True)
+ for width,height in [(390,844),(1280,800)]:
+  page.set_viewport_size({'width':width,'height':height})
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+  page.screenshot(path=str(ART/('settlement-'+str(width)+'.png')),full_page=True)
+ before=page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")
+ page.locator('.settlement [data-action=art-mode]').click()
+ assert page.locator('.settlement').count()==0
+ assert page.locator('.building-card').count()==6
+ page.locator('[data-action=art-mode]').click()
+ assert page.locator('.settlement').count()==1
+ assert page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")==before
+ page.locator('#seed').fill('42');page.locator('[data-action=start]').click()
+ page.locator('[data-view=camp]').click()
+ page.locator('.settlement-plot[data-id=archive]').click()
+ assert page.locator('.settlement-detail [data-action=build]').is_disabled()
+ assert page.locator('.settlement-status').inner_text()=='Finaliza la expedición antes de construir.'
+ page.evaluate('navigator.serviceWorker.ready')
+ page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ ctx.set_offline(True);page.reload();page.locator('[data-view=camp]').click()
+ assert page.locator('.settlement-plot').count()==6
+ assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
+ assert not errors and not failed,(errors,failed)
+ print('Settlement: selection, build, levels, exact costs, class unlock, persistence, classic, mobile and offline PASS')
+ browser.close()

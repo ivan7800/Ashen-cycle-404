@@ -100,3 +100,7 @@ Four derived terrain formations, orthogonal adjacency masks, placement preview a
 
 ## Eternal Loop — Art Preview 19 (candidato)
 203 recursos rasterizados, 31 cartas, 20 atlas de combate, 4 arenas, 28 terrenos y 16 construcciones regionales. HUD renovado. Se conserva el motor original. El arte clásico sigue disponible con el selector o ?art=classic. Ver README-PREVIEW.txt y QA-REPORT.json. Pruebas originales conservadas; se añade regresión Eternal HTTP/PWA y cuatro guardianes animados. La aceptación artística y partida humana siguen pendientes.
+
+
+## Eternal Loop — Preview 20: Campamento interactivo
+Plano de seis parcelas seleccionables con cuatro estados visuales y ficha de coste, beneficio y nivel. Composición de arte original ya incluido, no seis atlas arquitectónicos nuevos. Reutiliza las reglas existentes de build(), los mismos guardados y el modo clásico. Se añaden pruebas de proyección, costes y activos precacheados, y recorrido HTTP de construcción y persistencia. Aceptación manual pendiente.
