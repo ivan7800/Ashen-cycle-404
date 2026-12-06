@@ -100,3 +100,243 @@ button,input,select{touch-action:manipulation}
 
 /* Connected terrain: functional cues, classic artwork retained. */
 .formation-panel{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;padding:7px 9px;border:1px solid var(--line);background:#101a20}.formation-panel>small{font:10px monospace;letter-spacing:1px;color:var(--gold)}.formation-entry{font:11px/1.35 monospace;padding:4px 6px;border:1px solid #6c755f;background:#1a2928;color:var(--ink)}.formation-entry b{color:#d9c99a}.tile.connected-terrain::after{content:'';position:absolute;inset:auto 2px 2px auto;width:5px;height:5px;background:#d2ae6e;box-shadow:0 0 0 1px #111;pointer-events:none;z-index:3}.tile.formation-preview{outline:2px solid #efcc77;outline-offset:-2px;z-index:2}.high-contrast .formation-entry{border-color:white}.high-contrast .tile.connected-terrain::after{background:white}
+
+/* Eternal Loop raster candidate — shared raster board in all four chapters. */
+.hero{background:linear-gradient(90deg,#0b1117df 0%,#0b1117af 32%,#0b111718 75%),url('assets/art/masterpiece/backgrounds/camp.png') center 62%/cover;min-height:300px;border:3px double #84684d}
+.eternal-preview{border:3px double #90734e;padding:4px;background:#1a1412;box-shadow:0 6px 20px #0008;isolation:isolate}
+.eternal-preview .tile:is([data-terrain="void"],[data-terrain="field"],[data-terrain="wood"],[data-terrain="rock"]){background-image:url('assets/art/masterpiece/tilesets/ash-atlas.png');background-size:400% 400%;background-position:var(--art-x,0%) var(--art-y,0%);image-rendering:pixelated;box-shadow:none}
+.eternal-preview .tile:is([data-terrain="void"],[data-terrain="field"],[data-terrain="wood"],[data-terrain="rock"]) .terrain-art{visibility:hidden}
+.eternal-preview [data-art-variant="0"]{--art-x:0%}.eternal-preview [data-art-variant="1"]{--art-x:33.333333%}.eternal-preview [data-art-variant="2"]{--art-x:66.666667%}.eternal-preview [data-art-variant="3"]{--art-x:100%}
+.eternal-preview [data-terrain="void"]{--art-y:0%}.eternal-preview [data-terrain="field"]{--art-y:33.333333%}.eternal-preview [data-terrain="wood"]{--art-y:66.666667%}.eternal-preview [data-terrain="rock"]{--art-y:100%}
+.eternal-preview .tile[data-terrain="void"]{filter:brightness(.72) saturate(.8)}
+.eternal-preview .route-base{filter:sepia(.55) saturate(.72) brightness(.93)}
+.eternal-preview .tile.formation-preview,.eternal-preview .tile.legal{filter:none;opacity:1}.eternal-preview .tile:hover{filter:brightness(1.25)}
+.eternal-preview .tile.illegal{opacity:.58}
+/* Card illustrations use the same new atlas as their terrain. Other cards remain unchanged. */
+
+.high-contrast .eternal-preview .tile:is([data-terrain="void"],[data-terrain="field"],[data-terrain="wood"],[data-terrain="rock"]){background-image:none}.high-contrast .eternal-preview .tile .terrain-art{visibility:visible}.high-contrast .hero{background:#12191f}
+@media(max-width:480px){.hero{min-height:205px}.eternal-preview{padding:1px}}
+
+/* Eternal Loop Preview 2: original raster stone roads, landmarks, and a reversible art mode. */
+.classic-art .hero{background:linear-gradient(90deg,#0b1117df,#0b111748),url('assets/art/camp-panorama.svg') center/cover;min-height:235px;border:1px solid var(--line)}
+.eternal-preview .route-base{filter:none;image-rendering:pixelated}
+.eternal-preview .tile .premium-road-landmark{transform:none;box-shadow:none;border-radius:0;inset:0}
+.eternal-preview .tile .premium-landmark{position:absolute;inset:0;object-fit:cover;box-shadow:none}
+.eternal-preview .tile .premium-road-landmark,.eternal-preview .tile .premium-landmark{image-rendering:pixelated;visibility:visible}
+.eternal-preview .tile.route-tile{background:#332821;box-shadow:none}
+.eternal-preview .tile.route-tile .unit{transform:scale(.72);filter:drop-shadow(1px 2px #000)}
+.art-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0}.art-tools button{font:11px monospace;padding:5px 8px}
+body:not(.classic-art) .hand .premium-card-art{width:64px;height:64px;border:1px solid #aa8055;box-shadow:0 2px 6px #0008}
+body:not(.classic-art) .hand .card:has(.premium-card-art){background:linear-gradient(160deg,#49362c,#1e1a1b);border-color:#9c7853}
+body:not(.classic-art) .hand .card.selected{outline:2px solid #f1cf8e}
+@media(max-width:480px){body:not(.classic-art) .hand .premium-card-art{width:46px;height:46px}.art-tools{flex-wrap:wrap}}
+.high-contrast .eternal-preview .tile .premium-landmark,.high-contrast .eternal-preview .tile .premium-road-landmark{filter:brightness(1.2)}
+
+/* Connected canals use the existing cardinal-neighbour mask, without changing simulation. */
+.eternal-preview .tile .premium-canal{position:absolute;inset:0;object-fit:cover;image-rendering:pixelated}
+.eternal-preview .tile[data-terrain="void"]{filter:brightness(.85) saturate(.82)}
+
+/* Compact expedition skin: visual hierarchy first, actual HTML controls preserved. */
+body.eternal-ui:not(.high-contrast){--bg:#141211;--line:#66533e;--panel:#211b18;--gold:#e4c28e;--muted:#c8b7a3;background:radial-gradient(ellipse at 42% 0%,#30271f,#141211 65%)}
+body.eternal-ui:not(.high-contrast) .panel{background:linear-gradient(145deg,#29221d,#191615);border:1px solid #6c573f;border-radius:2px;box-shadow:inset 0 0 0 1px #0e0d0b,0 3px 12px #0005}
+body.eternal-ui:not(.high-contrast) .resource,body.eternal-ui:not(.high-contrast) .statgrid span,body.eternal-ui:not(.high-contrast) .item,body.eternal-ui:not(.high-contrast) .formation-panel{background:#161411;border-color:#554433}
+body.eternal-ui:not(.high-contrast) button:not(.tile):not(.card):not(.primary){background:#2c231c;border-color:#846648}
+body.eternal-ui:not(.large-text) header{padding-top:8px;padding-bottom:8px}
+body.eternal-ui:not(.large-text) .brand img{width:42px;height:42px}
+body.eternal-ui:not(.large-text) .brand h1{font-size:clamp(21px,2.4vw,30px)}
+body.eternal-ui:not(.large-text) main{padding-top:10px;padding-bottom:10px}
+body.eternal-ui:not(.large-text) .stack{gap:8px}
+body.eternal-ui:not(.large-text) .panel{padding:10px}
+body.eternal-ui:not(.large-text) .toolbar{gap:5px;margin-bottom:6px}
+body.eternal-ui:not(.large-text) .toolbar h3{margin:0 6px 0 0}
+body.eternal-ui:not(.large-text) .toolbar button{font-size:12px;padding:5px 8px}
+body.eternal-ui:not(.large-text) .resource{font-size:12px;padding:5px 7px}
+body.eternal-ui:not(.large-text) .divider{margin:7px 0}
+body.eternal-ui:not(.large-text) .formation-panel{margin:5px 0;padding:5px 6px;gap:4px}
+body.eternal-ui:not(.large-text) .formation-entry{font-size:10px;padding:3px 5px}
+body.eternal-ui:not(.large-text) .art-tools{margin:3px 0}
+body.eternal-ui:not(.large-text) .hand .card{min-height:91px;padding:5px;gap:3px}
+body.eternal-ui:not(.large-text) .hand .premium-card-art{width:56px;height:56px}
+body.eternal-ui:not(.large-text) .statgrid{gap:4px}
+body.eternal-ui:not(.large-text) .statgrid span{padding:5px}
+body.eternal-ui:not(.large-text) .item{padding:6px}
+@media(min-width:901px) and (pointer:fine){body.eternal-ui:not(.large-text) .board{max-width:min(100%,clamp(440px,calc(133.333vh - 520px),850px))}body.eternal-ui:not(.large-text) .main-grid{grid-template-columns:minmax(0,1fr) 300px;gap:10px}}
+@media(max-width:480px){body.eternal-ui:not(.large-text) .hand .premium-card-art{width:44px;height:44px}body.eternal-ui:not(.large-text) .toolbar button{padding:5px 7px}}
+@media(pointer:coarse){body.eternal-ui:not(.large-text) .toolbar button{min-height:44px}}
+
+/* Art Preview 3: raster units, unchanged simulation. */
+.tile .unit.premium-unit{inset:8%;width:84%;height:84%;object-fit:contain;filter:drop-shadow(1px 1px 0 #09080a) drop-shadow(-1px 0 0 #09080a);transform:none;image-rendering:pixelated}
+.tile.hero-tile .unit.premium-unit{inset:4%;width:92%;height:92%;filter:drop-shadow(1px 1px 0 #09080a) drop-shadow(0 1px 0 #e7c68c)}
+.board.marching .unit.premium-unit{animation:none}
+.expedition-hero-head{display:flex;align-items:center;gap:8px}.expedition-hero-head h3{margin:0}.hero-portrait{width:64px;height:64px;flex-shrink:0;object-fit:contain;image-rendering:pixelated}
+.arena .illustrated-combat .combat-portrait{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;image-rendering:pixelated;transform:none;animation:none;filter:none}
+.combat-art-note{font-size:11px;color:var(--muted)}
+@media(max-width:480px){.hero-portrait{width:48px;height:48px}}
+
+/* Art Preview 4: enlarged original guardian illustrations; classical animated mode remains available. */
+.boss-arena:has(.illustrated-guardian) .arena{align-items:center;min-height:clamp(170px,24vw,300px)}
+.boss-arena .enemy-fighter .illustrated-guardian{width:clamp(125px,25vw,248px);max-width:100%;filter:drop-shadow(0 3px 2px #08080b) drop-shadow(0 0 6px var(--region-glow))}
+.boss-arena:has(.illustrated-guardian) .hero-fighter .combat-sprite{width:clamp(76px,12vw,128px)}
+.boss-arena:has(.illustrated-guardian) .enemy-fighter{flex:1.55}
+.boss-arena:has(.illustrated-guardian) .fighter{align-content:center}
+@media(max-width:480px){.boss-arena:has(.illustrated-guardian) .arena{min-height:135px}.boss-arena .enemy-fighter .illustrated-guardian{width:108px}.boss-arena:has(.illustrated-guardian) .hero-fighter .combat-sprite{width:60px}}
+
+/* Art Preview 5: complete illustrated card catalogue, readable at all viewports. */
+.deck .premium-card-art{width:42px;height:42px;object-fit:contain;flex-shrink:0;border:1px solid #796144;image-rendering:pixelated}.list-card .premium-card-art{width:64px;height:64px;object-fit:contain;flex-shrink:0;border:1px solid #796144;image-rendering:pixelated}.building-visual .premium-card-art{object-fit:contain;image-rendering:pixelated}.high-contrast .premium-card-art{border-color:white}
+@media(max-width:480px){.list-card .premium-card-art{width:48px;height:48px}.deck .premium-card-art{width:32px;height:32px}}
+
+/* Art Preview 6 — independent raster battle scenes, shared board with regional grading. */
+body.eternal-ui:not(.high-contrast) .battle.eternal-arena{background:#1b1918;border-color:var(--region-glow);padding:10px}
+.battle.eternal-arena .arena{position:relative;isolation:isolate;min-height:clamp(220px,32vw,360px);padding:clamp(12px,4vw,36px) 10px 12px;align-items:end;background-position:center 70%;background-size:cover;background-repeat:no-repeat;border:1px solid var(--region-glow);image-rendering:pixelated}
+.battle.eternal-arena.chapter-0 .arena{background-image:url('assets/art/masterpiece/backgrounds/arena-0.png')}
+.battle.eternal-arena.chapter-1 .arena{background-image:url('assets/art/masterpiece/backgrounds/arena-1.png')}
+.battle.eternal-arena.chapter-2 .arena{background-image:url('assets/art/masterpiece/backgrounds/arena-2.png')}
+.battle.eternal-arena.chapter-3 .arena{background-image:url('assets/art/masterpiece/backgrounds/arena-3.png')}
+.battle.eternal-arena .arena::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(180deg,#0b0b1510 0%,#08090d12 46%,#101013a0 78%,#0b0b13d0 100%)}
+.battle.eternal-arena .fighter{align-self:end;align-content:end;min-width:0}
+.battle.eternal-arena .fighter>b,.battle.eternal-arena .fighter>small,.battle.eternal-arena .meter-label,.battle.eternal-arena .versus{color:#fff3dd;text-shadow:1px 2px 2px #000,-1px -1px 1px #000}
+.battle.eternal-arena .fighter>div:not(.guardian-cue){background:#111117c9;padding:5px;border:1px solid #6f6256}
+.battle.eternal-arena .versus{align-self:center;background:#111117ab;padding:5px 7px;border:1px solid #6f6256}
+.battle.eternal-arena.boss-arena:has(.illustrated-guardian) .arena{min-height:clamp(300px,37vw,435px);align-items:end}
+.battle.eternal-arena.boss-arena:has(.illustrated-guardian) .fighter{align-content:end;align-self:end}
+.battle.eternal-arena .guardian-cue{background:#121419e8}
+.battle.eternal-arena .illustrated-combat{filter:drop-shadow(2px 3px 1px #060609d9)}
+/* Grade environmental layers only: sprites, selection outlines, controls, and text stay unchanged. */
+.eternal-preview.chapter-1{border-color:#64877b;background:#141e1d;--region-grade:hue-rotate(35deg) saturate(.72) brightness(.84)}
+.eternal-preview.chapter-2{border-color:#af9575;background:#2c2520;--region-grade:sepia(.4) saturate(.72) brightness(1.13)}
+.eternal-preview.chapter-3{border-color:#9076af;background:#1b1427;--region-grade:hue-rotate(235deg) saturate(.75) brightness(.8)}
+
+.eternal-preview:is(.chapter-1,.chapter-2,.chapter-3) .tile :is(.route-base,.premium-landmark,.premium-road-landmark,.premium-canal){filter:var(--region-grade)}
+.high-contrast .battle.eternal-arena .arena{background:#12191f!important;border-color:#fff}
+.high-contrast .eternal-preview .tile,.high-contrast .eternal-preview .tile :is(.route-base,.premium-landmark,.premium-road-landmark,.premium-canal){filter:none!important}
+@media(max-width:480px){.battle.eternal-arena .arena{min-height:180px;padding:12px 3px 5px;gap:4px}.battle.eternal-arena.boss-arena:has(.illustrated-guardian) .arena{min-height:225px}.battle.eternal-arena .fighter>div:not(.guardian-cue){padding:3px}.battle.eternal-arena .versus{padding:3px}.battle.eternal-arena .meter-label{font-size:10px}}
+
+.battle.eternal-arena .arena-cues{display:grid;gap:4px;margin-top:6px}.battle.eternal-arena .arena-cues .guardian-cue{padding:7px 10px}.battle.eternal-arena .arena{background-position:center 55%}
+
+/* Preview 7: authored four-pose raster pilot, triggered only by a resolved engine round. */
+.arena .pilot-combat{width:clamp(112px,17vw,208px);aspect-ratio:1;overflow:hidden;position:relative;max-width:100%}
+.arena .pilot-strip{position:absolute;inset:0 auto auto 0;width:400%;height:100%;max-width:none;object-fit:fill;display:block;margin:0;transform:translateX(0);filter:none;animation:none;image-rendering:pixelated}
+.battle.marching.pilot-round .hero-fighter .pilot-strip{animation:pilot-hero .62s steps(1,end) 1}
+.battle.marching.pilot-round .enemy-fighter:not(.fallen) .pilot-strip{animation:pilot-enemy .62s steps(1,end) 1}
+.battle.marching.pilot-round.speed-2 .pilot-strip{animation-duration:.31s!important}
+.battle.marching.pilot-round.speed-4 .pilot-strip{animation-duration:.155s!important}
+@keyframes pilot-hero{0%,100%{transform:translateX(0)}12%{transform:translateX(-25%)}32%{transform:translateX(-50%)}53%{transform:translateX(-75%)}76%{transform:translateX(0)}}
+@keyframes pilot-enemy{0%,100%{transform:translateX(0)}39%{transform:translateX(-25%)}58%{transform:translateX(-50%)}78%{transform:translateX(-75%)}}
+@media(max-width:480px){.arena .pilot-combat{width:clamp(68px,23vw,100px)}}
+@media(prefers-reduced-motion:reduce){.battle .pilot-strip{animation:none!important}}
+
+/* Preview 8: allow multi-enemy encounters to shrink on narrow screens. */
+.main-grid>.stack,.main-grid .panel,.arena .fighter,.arena .fighter>div{min-width:0}
+.arena .fighter>b{overflow-wrap:anywhere}
+.arena .meter-label{flex-wrap:wrap;gap:2px;overflow-wrap:anywhere}
+@media(max-width:900px){.main-grid,body.eternal-ui .main-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.arena .fighter>b{font-size:11px}.arena .fighter .combat-sprite{max-width:100%;min-width:0}.arena .meter-label{font-size:9px}.arena .versus{font-size:10px;flex-shrink:0}}
+
+/* Eternal animated guardian scale */
+.battle.eternal-arena.boss-arena:has(.pilot-guardian) .arena{min-height:clamp(300px,37vw,435px);align-items:end}.battle.eternal-arena.boss-arena:has(.pilot-guardian) .fighter{align-content:end;align-self:end}.boss-arena .enemy-fighter .pilot-guardian{width:clamp(140px,25vw,248px);max-width:100%}.boss-arena:has(.pilot-guardian) .hero-fighter .pilot-combat{width:clamp(90px,15vw,150px)}.boss-arena:has(.pilot-guardian) .enemy-fighter{flex:1.55}@media(max-width:480px){.battle.eternal-arena.boss-arena:has(.pilot-guardian) .arena{min-height:225px}.boss-arena .enemy-fighter .pilot-guardian{width:108px}.boss-arena:has(.pilot-guardian) .hero-fighter .pilot-combat{width:68px}}
+
+/* Art Preview 17: original regional ground/vegetation/rock art, independent of chromatic grading. */
+body:not(.high-contrast) .eternal-preview .tile:is([data-terrain="void"],[data-terrain="field"],[data-terrain="wood"],[data-terrain="rock"]){background-size:100% 100%;background-position:center;filter:none}
+body:not(.high-contrast) .eternal-preview.chapter-0 .tile[data-terrain="void"][data-art-variant="0"]{background-image:url("assets/art/masterpiece/tilesets/regional/0-void-0.png");}
+body:not(.high-contrast) .eternal-preview.chapter-0 .tile[data-terrain="void"][data-art-variant="1"]{background-image:url("assets/art/masterpiece/tilesets/regional/0-void-1.png");}
+body:not(.high-contrast) .eternal-preview.chapter-0 .tile[data-terrain="void"][data-art-variant="2"]{background-image:url("assets/art/masterpiece/tilesets/regional/0-void-2.png");}
+body:not(.high-contrast) .eternal-preview.chapter-0 .tile[data-terrain="void"][data-art-variant="3"]{background-image:url("assets/art/masterpiece/tilesets/regional/0-void-3.png");}
+body:not(.high-contrast) .eternal-preview.chapter-0 .tile[data-terrain="field"]{background-image:url("assets/art/masterpiece/tilesets/regional/0-field.png");}
+body:not(.high-contrast) .eternal-preview.chapter-0 .tile[data-terrain="wood"]{background-image:url("assets/art/masterpiece/tilesets/regional/0-wood.png");}
+body:not(.high-contrast) .eternal-preview.chapter-0 .tile[data-terrain="rock"]{background-image:url("assets/art/masterpiece/tilesets/regional/0-rock.png");}
+body:not(.high-contrast) .eternal-preview.chapter-1 .tile[data-terrain="void"][data-art-variant="0"]{background-image:url("assets/art/masterpiece/tilesets/regional/1-void-0.png");}
+body:not(.high-contrast) .eternal-preview.chapter-1 .tile[data-terrain="void"][data-art-variant="1"]{background-image:url("assets/art/masterpiece/tilesets/regional/1-void-1.png");}
+body:not(.high-contrast) .eternal-preview.chapter-1 .tile[data-terrain="void"][data-art-variant="2"]{background-image:url("assets/art/masterpiece/tilesets/regional/1-void-2.png");}
+body:not(.high-contrast) .eternal-preview.chapter-1 .tile[data-terrain="void"][data-art-variant="3"]{background-image:url("assets/art/masterpiece/tilesets/regional/1-void-3.png");}
+body:not(.high-contrast) .eternal-preview.chapter-1 .tile[data-terrain="field"]{background-image:url("assets/art/masterpiece/tilesets/regional/1-field.png");}
+body:not(.high-contrast) .eternal-preview.chapter-1 .tile[data-terrain="wood"]{background-image:url("assets/art/masterpiece/tilesets/regional/1-wood.png");}
+body:not(.high-contrast) .eternal-preview.chapter-1 .tile[data-terrain="rock"]{background-image:url("assets/art/masterpiece/tilesets/regional/1-rock.png");}
+body:not(.high-contrast) .eternal-preview.chapter-2 .tile[data-terrain="void"][data-art-variant="0"]{background-image:url("assets/art/masterpiece/tilesets/regional/2-void-0.png");}
+body:not(.high-contrast) .eternal-preview.chapter-2 .tile[data-terrain="void"][data-art-variant="1"]{background-image:url("assets/art/masterpiece/tilesets/regional/2-void-1.png");}
+body:not(.high-contrast) .eternal-preview.chapter-2 .tile[data-terrain="void"][data-art-variant="2"]{background-image:url("assets/art/masterpiece/tilesets/regional/2-void-2.png");}
+body:not(.high-contrast) .eternal-preview.chapter-2 .tile[data-terrain="void"][data-art-variant="3"]{background-image:url("assets/art/masterpiece/tilesets/regional/2-void-3.png");}
+body:not(.high-contrast) .eternal-preview.chapter-2 .tile[data-terrain="field"]{background-image:url("assets/art/masterpiece/tilesets/regional/2-field.png");}
+body:not(.high-contrast) .eternal-preview.chapter-2 .tile[data-terrain="wood"]{background-image:url("assets/art/masterpiece/tilesets/regional/2-wood.png");}
+body:not(.high-contrast) .eternal-preview.chapter-2 .tile[data-terrain="rock"]{background-image:url("assets/art/masterpiece/tilesets/regional/2-rock.png");}
+body:not(.high-contrast) .eternal-preview.chapter-3 .tile[data-terrain="void"][data-art-variant="0"]{background-image:url("assets/art/masterpiece/tilesets/regional/3-void-0.png");}
+body:not(.high-contrast) .eternal-preview.chapter-3 .tile[data-terrain="void"][data-art-variant="1"]{background-image:url("assets/art/masterpiece/tilesets/regional/3-void-1.png");}
+body:not(.high-contrast) .eternal-preview.chapter-3 .tile[data-terrain="void"][data-art-variant="2"]{background-image:url("assets/art/masterpiece/tilesets/regional/3-void-2.png");}
+body:not(.high-contrast) .eternal-preview.chapter-3 .tile[data-terrain="void"][data-art-variant="3"]{background-image:url("assets/art/masterpiece/tilesets/regional/3-void-3.png");}
+body:not(.high-contrast) .eternal-preview.chapter-3 .tile[data-terrain="field"]{background-image:url("assets/art/masterpiece/tilesets/regional/3-field.png");}
+body:not(.high-contrast) .eternal-preview.chapter-3 .tile[data-terrain="wood"]{background-image:url("assets/art/masterpiece/tilesets/regional/3-wood.png");}
+body:not(.high-contrast) .eternal-preview.chapter-3 .tile[data-terrain="rock"]{background-image:url("assets/art/masterpiece/tilesets/regional/3-rock.png");}
+body:not(.high-contrast) .eternal-preview .tile[data-terrain="void"]{background-color:#17191d}
+body:not(.high-contrast) .eternal-preview .tile.legal{outline:2px solid #e6ce85;outline-offset:-2px}
+body:not(.high-contrast) .eternal-preview .tile.formation-preview{outline:2px solid #fff0a1;outline-offset:-2px}
+body:not(.high-contrast) .eternal-preview .tile:hover{box-shadow:inset 0 0 0 2px #e6c785}
+
+/* Art Preview 18: region-specific architecture is already color-authored. */
+.eternal-preview .tile .regional-landmark{filter:none!important;image-rendering:pixelated}
+.high-contrast .eternal-preview .tile .regional-landmark{filter:brightness(1.2)!important}
+
+/* Art Preview 19: expedition HUD, scalable map and illustrated hand. */
+body.eternal-ui:not(.high-contrast){--ink:#f0e2c9;--gold:#e9c384;--muted:#c7b9a2;--line:#806345;background:radial-gradient(ellipse at 42% 0%,#362820 0%,#15120f 54%,#100e0d 100%)}
+body.eternal-ui:not(.high-contrast) header{background:linear-gradient(180deg,#30251d,#171310);border-bottom:3px double #8f6e45;box-shadow:0 3px 12px #0009}
+body.eternal-ui:not(.large-text) :is(header,main,footer){max-width:2200px;width:100%;padding-inline:clamp(10px,1.3vw,26px)}
+body.eternal-ui:not(.large-text) header{padding-block:7px;gap:8px}
+body.eternal-ui:not(.large-text) .expedition-layout{grid-template-columns:minmax(0,1fr) clamp(248px,21vw,350px);gap:12px;align-items:start}
+body.eternal-ui .expedition-stage,body.eternal-ui .expedition-sidebar{min-width:0}
+body.eternal-ui:not(.high-contrast) .expedition-layout .panel{border:3px double #8a6b45;background:linear-gradient(145deg,#282019,#171311);border-radius:1px;box-shadow:inset 0 0 0 2px #0e0b09,0 4px 12px #0008}
+body.eternal-ui:not(.large-text) .expedition-map{padding:9px}
+body.eternal-ui .cycle-hud{align-items:center;justify-content:flex-start;gap:6px;border-bottom:1px solid var(--line);padding-bottom:6px}
+body.eternal-ui .cycle-hud h3{font-size:clamp(15px,1.3vw,20px);color:var(--gold);line-height:1.15}
+body.eternal-ui .cycle-hud .region-label{margin-right:auto}
+body.eternal-ui .cycle-hud .resource{font-variant-numeric:tabular-nums}
+body.eternal-ui .expedition-controls{gap:5px;margin:6px 0;align-items:stretch}
+body.eternal-ui:not(.large-text) .expedition-controls button{min-height:32px;padding:5px 9px;font-weight:bold}
+body.eternal-ui:not(.high-contrast) .expedition-controls [data-action=toggle]{min-width:112px;background:linear-gradient(#a56d38,#674221);border-color:#e3b87b;color:#fff4da;text-shadow:0 1px #39230c}
+body.eternal-ui:not(.high-contrast) .expedition-controls [data-action=speed].active{background:#513b20;box-shadow:inset 0 0 0 1px #e6b570;color:#ffe4ad;border-color:#e6b570}
+body.eternal-ui:not(.high-contrast) .expedition-controls [data-action=retreat]{color:#ffb8a4;border-color:#8c4b40;background:#39201b}
+body.eternal-ui:not(.large-text) .expedition-map .board{max-width:min(100%,clamp(500px,calc((100vh - 260px) * 1.33333),1240px));margin:0 auto;border-width:4px;padding:3px}
+body.eternal-ui:not(.high-contrast) .expedition-map .board{border-color:#9c794b;box-shadow:0 0 0 1px #22190e,0 7px 22px #000a,inset 0 0 12px #000}
+body.eternal-ui .expedition-map .art-tools{margin:5px 0;justify-content:space-between}
+body.eternal-ui .expedition-map>.help{min-height:1.25em;margin:4px 0 0;font-size:12px}
+body.eternal-ui .expedition-hand .hand-title{justify-content:space-between;align-items:center;margin-bottom:7px}
+body.eternal-ui .expedition-hand h3{margin:0;letter-spacing:.05em}
+body.eternal-ui:not(.large-text) .expedition-hand .hand{grid-template-columns:repeat(auto-fit,minmax(min(88px,100%),1fr));gap:7px}
+body.eternal-ui:not(.large-text) .expedition-hand .card{min-height:112px;padding:4px;gap:2px;justify-content:flex-start;overflow:hidden}
+body.eternal-ui:not(.high-contrast) .expedition-hand .card{background:linear-gradient(180deg,#241e17,#17130f);border:2px solid #977546;box-shadow:inset 0 0 0 1px #332719,0 2px 6px #0008;border-radius:2px;color:#f4e3c2}
+body.eternal-ui:not(.large-text) .expedition-hand .premium-card-art{width:100%;height:clamp(55px,7.8vh,92px);object-fit:contain;display:block;background:#0e0d0b;border:1px solid #59462f;image-rendering:pixelated}
+body.eternal-ui .expedition-hand .card b{line-height:1.2;overflow-wrap:anywhere;width:100%;padding:3px 1px;text-align:center}
+body.eternal-ui .expedition-hand .card small{padding:2px 3px;letter-spacing:.035em;color:var(--muted)}
+body.eternal-ui:not(.high-contrast) .expedition-hand .card.selected{border-color:#ffe1a0;outline:2px solid #f4c778;outline-offset:-3px;box-shadow:0 0 10px #d69a4570,inset 0 0 0 1px #f4c778;background:#4b331d}
+body.eternal-ui .expedition-sidebar h3{letter-spacing:.035em;margin-top:0;margin-bottom:8px}
+body.eternal-ui:not(.large-text) .expedition-character .hero-portrait{width:clamp(76px,7vw,114px);height:clamp(76px,7vw,114px)}
+body.eternal-ui:not(.high-contrast) .expedition-character .hero-portrait{background:radial-gradient(ellipse,#4a3424,#17110f 73%);border:2px solid #80613d;box-shadow:inset 0 0 12px #080604}
+body.eternal-ui .expedition-character .expedition-hero-head h3{font-size:clamp(16px,1.35vw,22px);line-height:1.15;overflow-wrap:anywhere}
+body.eternal-ui .expedition-character .statgrid span{display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap;line-height:1.25;min-width:0}
+body.eternal-ui .expedition-character .statgrid b{float:none;font-variant-numeric:tabular-nums}
+body.eternal-ui:not(.large-text) .expedition-equipment .equipment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+body.eternal-ui .expedition-equipment .item{min-width:0;overflow-wrap:anywhere;align-content:start}
+body.eternal-ui .expedition-equipment .item:last-child{grid-column:1/-1}
+body.eternal-ui .expedition-log .log{max-height:160px;overflow:auto}
+@media(max-width:900px){body.eternal-ui:not(.large-text) .expedition-layout{grid-template-columns:minmax(0,1fr)}body.eternal-ui:not(.large-text) .expedition-map .board{max-width:min(100%,850px)}body.eternal-ui:not(.large-text) .expedition-hand .hand{grid-template-columns:repeat(auto-fit,minmax(min(100px,100%),1fr))}}
+@media(max-width:480px){body.eternal-ui:not(.large-text) .expedition-map{padding:5px}body.eternal-ui:not(.large-text) .expedition-controls button{min-height:38px;padding:6px}body.eternal-ui:not(.large-text) .expedition-hand .card{min-height:105px}body.eternal-ui:not(.large-text) .expedition-hand .premium-card-art{height:56px}body.eternal-ui .cycle-hud .region-label{margin-right:0}body.eternal-ui .expedition-seed{overflow-wrap:anywhere;max-width:100%}body.eternal-ui:not(.large-text) .expedition-map .board{border-width:3px;padding:1px}}
+@media(pointer:coarse){body.eternal-ui:not(.large-text) .expedition-controls button{min-height:44px}}
+/* Keep the action bar, map and first hand row in the same viewport where feasible. */
+body.eternal-ui:not(.large-text) .expedition-map .board{max-width:min(100%,clamp(500px,calc((100vh - 340px) * 1.33333),1240px))}
+body.eternal-ui:not(.large-text) .expedition-hand .premium-card-art{object-fit:cover;object-position:center;height:clamp(60px,8vh,104px)}
+body.eternal-ui .expedition-hand>.help{margin:4px 0 0;font-size:12px;line-height:1.35}
+@media(max-width:900px){body.eternal-ui:not(.large-text) .expedition-map .board{max-width:min(100%,850px)}}
+@media(max-width:480px){body.eternal-ui:not(.large-text) .expedition-hand .premium-card-art{height:56px}}
+/* Desktop command rail uses former empty map margins; mobile keeps normal document order. */
+body.eternal-ui .expedition-command,body.eternal-ui .expedition-world{min-width:0}
+@media(min-width:1100px){
+ body.eternal-ui:not(.large-text) .expedition-map{display:grid;grid-template-columns:clamp(170px,14vw,230px) minmax(0,1fr);gap:10px;align-items:start}
+ body.eternal-ui:not(.large-text) .expedition-command{padding:7px;min-height:100%;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-start;gap:8px}
+ body.eternal-ui:not(.large-text) .cycle-hud{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ body.eternal-ui:not(.large-text) .cycle-hud :is(h3,.region-label,.expedition-seed,.oath-label){grid-column:1/-1;margin:0;max-width:100%;overflow-wrap:anywhere}
+ body.eternal-ui:not(.large-text) .cycle-hud .resource{justify-content:space-between;font-size:11px}
+ body.eternal-ui:not(.large-text) .expedition-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ body.eternal-ui:not(.large-text) .expedition-controls :is([data-action=toggle],[data-action=potion],[data-action=schedule],[data-action=retreat]){grid-column:1/-1;min-width:0}
+ body.eternal-ui:not(.large-text) .expedition-controls [data-action=speed]{min-width:0;padding:5px 2px}
+ body.eternal-ui:not(.large-text) .expedition-pressure .meter-label{flex-wrap:wrap;gap:3px}
+ body.eternal-ui:not(.large-text) .expedition-map .board{max-width:min(100%,clamp(500px,calc((100vh - 230px) * 1.33333),1240px))}
+ body.eternal-ui:not(.large-text) .expedition-world .art-tools{margin:5px 0 0}
+}
+@media(min-width:1100px){body.eternal-ui:not(.large-text) .expedition-map .board{max-width:min(100%,clamp(500px,calc((100vh - 320px) * 1.33333),1240px))}}

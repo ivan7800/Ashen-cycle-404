@@ -3,6 +3,7 @@ import os
 from pathlib import Path
 ART=Path('qa-screenshots');ART.mkdir(exist_ok=True)
 BASE=os.getenv("ASHEN_BASE","http://127.0.0.1:8765/")
+BASE += ("&" if "?" in BASE else "?") + "art=classic"
 with sync_playwright() as pw:
  browser=pw.chromium.launch(headless=True)
  context=browser.new_context(viewport={'width':1366,'height':900},accept_downloads=True)
@@ -100,4 +101,43 @@ with sync_playwright() as pw:
  cp.locator('#gamepad-enabled').uncheck();press_pad(4);assert cp.locator('#gamepad-enabled').count()==1
  cc.close()
  print('Chromium desktop/mobile emulated: start, place, discard, run, navigation, reload, export, codex, offline, viewport: PASS');print('JS errors:',errors,'HTTP errors:',failed);assert not errors and not failed
+ browser.close()
+
+
+# Exercise Eternal mode separately, without relaxing the original classic assertions.
+ETERNAL_BASE=os.getenv("ASHEN_BASE","http://127.0.0.1:8765/")
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ ctx=browser.new_context(viewport={'width':1280,'height':800});page=ctx.new_page();errors=[];failed=[]
+ page.on('pageerror',lambda e: errors.append(str(e)));page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
+ page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]');page.locator('#seed').fill('42');page.locator('[data-action=start]').click()
+ assert page.locator('.tile').count()==108
+ assert page.locator('.eternal-preview').count()==1
+ assert page.locator('.expedition-layout').count()==1
+ assert page.locator('.premium-card-art').count()>0
+ assert page.locator('.route-base').first.get_attribute('src').endswith('.png')
+ assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
+ before=page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")
+ page.locator('[data-action=art-mode]').click();assert page.locator('.eternal-preview').count()==0
+ page.locator('[data-action=art-mode]').click();assert page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")==before
+ page.screenshot(path=str(ART/'eternal-1280x800.png'),full_page=True)
+ page.evaluate('navigator.serviceWorker.ready');page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ ctx.set_offline(True);page.reload();page.wait_for_selector('.board');assert page.locator('.premium-card-art').count()>0
+ assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
+ ctx.set_offline(False)
+ assert not errors and not failed,(errors,failed)
+ ctx.close()
+ for chapter in range(4):
+  fixture=browser.new_context(viewport={'width':1280,'height':800},service_workers='block',reduced_motion='reduce')
+  fp=fixture.new_page();fp.on('pageerror',lambda e:errors.append(str(e)));fp.goto(ETERNAL_BASE);fp.wait_for_selector('[data-action=start]')
+  fp.evaluate("""async chapter=>{const e=await import('./src/engine.js');const d=await import('./src/data.js');const p=e.freshProfile();p.unlocked=3;e.startRun(p,'sentinel',chapter,42);e.beginBattle(p,[d.chapters[chapter].boss]);localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}""",chapter)
+  fp.reload();fp.wait_for_selector('.boss-arena.chapter-'+str(chapter))
+  fp.locator('[data-action=pilot-art]').first.click()
+  assert fp.locator('.pilot-strip').count()==2
+  assert fp.locator('.guardian-cue').count()==1
+  assert fp.locator('.pilot-strip').evaluate_all("(imgs)=>Promise.all(imgs.map(i=>i.decode().then(()=>i.naturalWidth===768&&i.naturalHeight===192))).then(v=>v.every(Boolean))")
+  fp.screenshot(path=str(ART/('eternal-boss-'+str(chapter+1)+'.png')),full_page=True)
+  fixture.close()
+ assert not errors,errors
+ print('Eternal mode: actual PNG decode, reversible art, offline and four animated guardians PASS')
  browser.close()

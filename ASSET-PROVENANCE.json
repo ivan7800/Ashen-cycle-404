@@ -1,0 +1,2866 @@
+{
+  "baseCommit": "fb860b525347ab96cf83375ca28399814f6b0115",
+  "status": "Art Preview 18: 16 region-specific structures for hamlet, altar, tower and bastion; candidate local.",
+  "assets": {
+    "assets/art/masterpiece/backgrounds/camp.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "7dde1d6d71f765752ca02e688a3f0bef973b5cb007e2bc1b167619373d46e951",
+      "size": [
+        768,
+        349
+      ]
+    },
+    "assets/art/masterpiece/canals/0.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "9119fd393381c050c21fdd2fb62f5b4d23162a60bc1d725f577be41a662a6a27",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/1.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "d1ce37848dfd307b59cd90cbff6a3f21e44a9c96763277f606fce792cfd65fce",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/10.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "5eba36d4245dfdb08a9097a3996869456322115f8d6b9eb04faf9c80069cbcfa",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/11.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "1188bc4acee105e35262a9b20493f07b2be2620c9ae774103bca22473b21bea8",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/12.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "cbe80cd199902853ba3bb91ebd7ee3ecabd05790e0dc0cdea1bf3cb2eec8586f",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/13.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "67c1b2645878dada66c92587f8d15a64a74dfbfc9035b8154cf6e0042adfcc3f",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/14.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "39d0e037e51712fbac381b9b1f23373bdc9086961e3be9ffacc38bfcec66515e",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/15.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "9567c167d49666d8825d56f875693688cf3758ea427de186638364ab1836d6fe",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/2.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "664839e468be6ed3e31c715442ec6219a98d93c989bfd518bfbb1c1c943d849a",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/3.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "e93e46b48c93636fc7cde774f2d64055c24033cb8559f6a8425833b34426e658",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/4.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "57c1b001f5402d0a65974030c27b683c6b8d7fd6a248b02f07fe30b15d4bbf38",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/5.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "dc539b8b95679518e06c26be1c9f6888d43fac0eca78cb3b1debd747e272b984",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/6.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "16df76248cc1685ab9f1d1d0b1cad2aecc1c980f2e638d39a8a9f2d4a4314dcc",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/7.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "3d5311cf0a2c75ab9c557d61c823184afdf889aad01a08cbadad2f7eb6478ba2",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/8.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "0cbd0ef70dbb65da0289ec0f42d0a7b0a54212be07535755cbe93e2acbc9ab81",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/canals/9.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "e4706cabbccfd225b30f7fe48cd2c71f42dda8eb062e7d6fe70b69ebaef394f1",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/cards/altar.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "2de5108aed4620751126e1a969a3d3f43dd2e23e3612fe413820f7c4e6f8e998",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/beacon.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "af71e2359b2a2e82f30bfd3a3cb96a1c3256eabeb3ec757abf3cdf2d8bf73652",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/cairn.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "d76651aae115386854f98d73d99cd5c465dabc94fcb15595928f88b14472cf4a",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/canal.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "47e9c437246d9bbc5dc3044fc93d310bca9aad54cbb4a6bd5962982dc36697bc",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/crypt.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "41b0ef6fc57b71160849539dae006f2337f1fd0d8b8747911b01d7b519858334",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/field.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "5e5016a25ce09dab3e786bda3a7a3278951630c719d097dcef63a38d917cf1f8",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/cards/grove.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "db9c2827bef7244bebb2b62b838adc6b736cec9f7f79bfa81bef20d1b1ada719",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/hamlet.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "1e608f555f193671b09151fb67b0b1f8370ba2af8f28399257416cd170730389",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/market.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "1f731910706e77cbabdfa615e3a5e63ed1a7aad011e95ed254592d9304d817ef",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/mire.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "3eadeed6a9acb14451db9bbec7c6f826c2b5c02c502204976dce94c9af16bbf6",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/rock.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "46958e850c1aa36ae83006fbc2ad28d450dc096726d1b0a8c1ea7b4b6d04ef07",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/cards/ruins.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "3cb36e19b8baac38f0cb29fe9c0deb1f0b2f5678fa7ce1105aa91e9de3a3a8fb",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/thorn.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "d6dbb40d45f8da93c4a00fdf94b44107472c79203e534c60cbf2b6d86259417a",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/tower.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "8c8ee5c51be90ebf3561d68dd585c0e5ff7f47e4e7639959b256b8e78b59b568",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/ward.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "e48ad70a8fabdf8205736706094c4d0a9cd866ceb1faeb6137151d9412be6973",
+      "size": [
+        96,
+        96
+      ]
+    },
+    "assets/art/masterpiece/cards/wood.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "2406e022ce033f223c1dcb700ebbe98a5c419aa7a00a9c4acf9fefa07d95f633",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/altar-road.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "06f808d3582c40d3576091d9ae0a17372ce9d82bdbcbb3385782e455c0c48af2",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/altar.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "8204089a69aedab05e9fdb33e26194ba081d03e2f54736fc29781ad7ca803296",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/beacon.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "fa94d05576369c7318124b116baf72ea46ea5973bd8131e063babc2a3caadaed",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/cairn-road.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "6bc215e7ff9ec6a0eab847b485aa3d1ae146694d1e31dfe97b426524766febb6",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/cairn.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "f7c54899482ee05f571826a9a1929f99074e5ad28b027838df988a5d028799a3",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/camp-tile-road.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "ae7416d8641a53c6eb269602e5708cac80f7e8799baebf0695febecd2a459a03",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/crypt.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "9169e61c00542c94dcb075cb1dc44577b08efd91847d1500a41c4abe698fe479",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/grove-road.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "81c8e19a07dd3adea4c4e4ec8607cf65c21e495101feab92dc456b161c37a151",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/grove.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "85122473e16e05b9b33a73b4c5b6786af4a77afdb3812cd8dc898c2313f2f7cf",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/hamlet-road.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "c69932215ce9ef69a947071486b2dc118451f6f42a327b68c1b20d5d32da3caf",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/hamlet.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "bd4c7809bb5c7e116398b1641988c142d15e509f75587acb33cfde4849b478bb",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/market.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "c59514c12dc5137f3e3a7a43f5edb7c98155e62236d0c95093bad32a85c73e95",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/mire-road.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "8fcee649deb67a9721389059acca05a6eea8ea7c1170bb2fbcb83c5b6079fd87",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/mire.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "c329db1dfae6e6e635aae029e3d11b3f224c531aa58fa6e1402e158035288985",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/ruins-road.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "98dad609209f3c9c9d1a11ad7d941da405daed25822fc8173c383b8cc8fd897c",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/ruins.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "d6f8de69814b2f6eb6ef94d46bd307ae78a7b4707f4d1e3fb51a897169bec1bf",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/thorn.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "634ceebc83314b2b2084c1ea04105c097782ce1b3976b9c0b7f36b0fa42d4434",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/tower.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "4edeff8526e6c6e79d53a52cb76ee3f4f14c72a4d9f28c3628197adbb0e57d37",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/landmarks/ward.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "e68ae7054c0e5aaf7af222d265a216fe28fed1afa9b70323efdbb314ad2dfcc0",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/roads/es.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "7ab15fd50dc75d15ddddf577b3cf9970e4ad5c3cbc9f2de11cc432162a14f42e",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/roads/ew.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "f044a89a109169c943b29dd79ce941cac9e66ab9ae0f0e8f34893c262aa03f72",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/roads/ne.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "e6c6f8ba23cf068049af2fce4dbeb9288c872368fa97430a400fb137391d37f2",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/roads/ns.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "d31956aa8c43f3cee1858dc5d641249afdf1ac4fafa64c94d129d6e47d8b2ce8",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/roads/nw.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "ada5c19f646bd1caf989146bfce1f069226d45816d10f5a9553414cda16e4656",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/roads/sw.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "4d48835744bfd61d8717d6bf0562d737865b14ec4f99f6b04a4d4df52b37d869",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "assets/art/masterpiece/tilesets/ash-atlas.png": {
+      "source": "Original generated raster artwork; crop/resample, color grading or texture composition for roads/landmarks/canals; no copied game assets",
+      "sha256": "6c05cc7e0e4d990becc248ba6ca5e711f8a897f5070ad06fbcdb8eb674353551",
+      "size": [
+        256,
+        256
+      ]
+    },
+    "assets/art/masterpiece/units/map/sentinel.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        0,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "d0f6209b328105d2359fbe9e2aef118e630dab6fdf240dee4dc9ef4b92d75695",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/sentinel.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        0,
+        0
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "b1773159c1e648d803de0a9dc62d6f3b61a416289ceccaedf9962d2826ee050e",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/stalker.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        0,
+        1
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "e4e9f29a5065be7e18c7e4a98725ddb0f7d8620ac1ae6a79562f19d1e69a3599",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/stalker.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        0,
+        1
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "beb2ec750887c612490c41f0fb818bd3965280af499f27fa5a4387a8705d8600",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/medium.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        0,
+        2
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "9310ada53399e7db37a63c4c9b474a0719f8ec5efe02d6cc0b23420777e57819",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/medium.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        0,
+        2
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "e1c9d9067c9d74f5a3d6f6f22529a5a7f694288cdd6d5c5d0f3b26ddce0db83c",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/warden.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        0,
+        3
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "004e5e16c7a9e9da74664f99daa2d0916c6c4dc9bbc170eb47e45c35ef6e1155",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/warden.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        0,
+        3
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "47c6f263cd8da179002c27d79c0fce1953c8411bfc44ff8006b597ebe3d24a96",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/alchemist.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        1,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "2746f58142e515ed22d0e3294319e1b0fabd823c3835f24066fdac9b0aff9d7b",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/alchemist.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        1,
+        0
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "cd3bec326a2390acfb8e87d1c9e4aeb86110c9d358c1b0db3edcf7d85559cbf1",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/shade.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        1,
+        1
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "0eeecd5e501ec34bd852b21883fa3c630ea279465626f4301acdb61224f2287e",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/shade.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        1,
+        1
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "f7c0559e0fbeb2128a42ae463ec2fbf9652bca2ce30711685a56899d4cc2f62d",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/bone.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        1,
+        2
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "7a1b5793b0b09bc4ac06a5b6041e22b52088d3e178349d8a1e122067ba30b91e",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/bone.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        1,
+        2
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "a47029e80bdf741ec08acca6a6d1880f8327ec896fe3e9b6f7898e501cd0a8ee",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/larva.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        1,
+        3
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "6b031482877205cc011c34798017159e9247b570c1163f89330300b1b4e43932",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/larva.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        1,
+        3
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "46effc0bf68bd92f4815043db6a1b4490eca0811c2b5489c1960f353a4741209",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/beast.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        2,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "386302299711464015e5263221fe2ed9bf23cfed34c72196e91ce29a218bb1ac",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/beast.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        2,
+        0
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "877750bd16e71724ec90018a508d509677a0b6e1b5e471a0dbc2779230c0ec40",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/wraith.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        2,
+        1
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "93530cd30d7305ba2bbc7ffd1f5007149bb51dcbf065f7bd111d1d756f116749",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/wraith.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        2,
+        1
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "b3c11e72d051f34dd50b077df148ab7e2f42162dababb18bed94b63a0edb86c3",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/thornling.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        2,
+        2
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "c8050e9e7de32ea737dc9a5d8c8fdb95b51592dce49367866cd2903661fda8f5",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/thornling.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        2,
+        2
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "75fafc4fabf594d2ea91fefa5c4785f9027f813ecb98222c51ee59886918d2d1",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/leech.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        2,
+        3
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "62b73737c82ae6f14903326319ea75ea7770cbb20bac841feacdaa1be9661968",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/leech.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        2,
+        3
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "acf3772fbbdb3b006f9cb4489e2f692097a00ee59ca528212a46e6d7a3bb3fbe",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/wing.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        3,
+        0
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "020701c7c9da4daa8ef4afae79401ee15afdffd9d692745848d3a7d296cd765d",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/wing.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        3,
+        0
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "8bf5d94f49a8ea2c018d83e45381a542215f06fed88bf39ec7514e3bd18698f1",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/husk.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        3,
+        1
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "988bb3d6bd60c8ef41d9f8002e6f03254c68bace9371aad111f363700b4d383a",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/husk.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        3,
+        1
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "747daac45ced5efab7ba0f644b9818e377b31e61f182be78060fd8592dd7603a",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/cantor.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        3,
+        2
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "8cac1ab05e81bfa7ceb48a61d7c96c34837c8af6870e46896fe570f8ec24a7ff",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/cantor.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        3,
+        2
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "ef04538eb75ecd0f3ac983b4073e1d29400b762d9e7b826a53650fc51701f035",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/colossus.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        3,
+        3
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "3db86834e4a11ab7050014c7fd7a2724e34ce498f31223ddfd423e524540e957",
+      "anchor": [
+        24,
+        45
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/colossus.png": {
+      "source": "Generated original 4x4 RGBA sprite sheet; cropped largest connected silhouette, cleaned alpha, downsampled and aligned to common ground anchor",
+      "source_cell": [
+        3,
+        3
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "d078c8bc6a54f32ee59e7250998a96d421181262ec2d7d73e21df77c1fc0ad27",
+      "anchor": [
+        64,
+        125
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/keeper.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        0,
+        0,
+        640,
+        542
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "00ea7b4aa064b38ec2df3c85ec6e223301955c87192dc2d104bf24a08c6bc004",
+      "anchor": [
+        24,
+        44
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/keeper.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        0,
+        0,
+        640,
+        542
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "6c54f5919c184d4704970ede8d5d2fd5082a344fd057632f8ec12e9dd864e402",
+      "anchor": [
+        64,
+        124
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/guardian/keeper.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        0,
+        0,
+        640,
+        542
+      ],
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "ef9e3353ab5f944a02cb9dbb062a8473b475f3a79263ddf991d154b303a68821",
+      "anchor": [
+        96,
+        188
+      ],
+      "kind": "guardian",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/choir.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        640,
+        0,
+        1261,
+        542
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "61a526085d465111ca24b17d9c2a6152d6b0947f75f75b35eb7828dff9d4d834",
+      "anchor": [
+        24,
+        44
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/choir.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        640,
+        0,
+        1261,
+        542
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "c5f8af3b9cd37dd21808b8bb318a63571fb64957ce1b6d92457cf836047b20f7",
+      "anchor": [
+        64,
+        124
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/guardian/choir.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        640,
+        0,
+        1261,
+        542
+      ],
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "53f0e03d6be312a8bb74c71ecd87aaf80b3108799bddeda14e315d41b353e520",
+      "anchor": [
+        96,
+        188
+      ],
+      "kind": "guardian",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/judge.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        0,
+        542,
+        612,
+        1247
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "f85ac11ed8841060336038dc923c4959b8a3dc8b9c3a3358718a4e4c48e734b9",
+      "anchor": [
+        24,
+        44
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/judge.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        0,
+        542,
+        612,
+        1247
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "b35760bad09673d0d74f8a64bb3d4cf8dc31b2166ce8631839e137a49a8b8c82",
+      "anchor": [
+        64,
+        124
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/guardian/judge.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        0,
+        542,
+        612,
+        1247
+      ],
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "4e3d199a170725a732b68dfc80d56e7fa79e102a20c498891d8a29390f08f80a",
+      "anchor": [
+        96,
+        188
+      ],
+      "kind": "guardian",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/map/null.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        612,
+        542,
+        1261,
+        1247
+      ],
+      "size": [
+        48,
+        48
+      ],
+      "sha256": "079f8da1ff4442129664904390e6636e5538febbe2ddc6596561f6c2cdc14e9b",
+      "anchor": [
+        24,
+        44
+      ],
+      "kind": "map",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/portrait/null.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        612,
+        542,
+        1261,
+        1247
+      ],
+      "size": [
+        128,
+        128
+      ],
+      "sha256": "9764dc20fb5c5edf9d4a3f11753b875554603aba81ee03b3b60cda9cfa65e747",
+      "anchor": [
+        64,
+        124
+      ],
+      "kind": "portrait",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/units/guardian/null.png": {
+      "source": "Original generated RGBA guardian sheet; measured crop, alpha cleanup, downsample and bottom anchor; substantial detached fragments retained",
+      "source_box": [
+        612,
+        542,
+        1261,
+        1247
+      ],
+      "size": [
+        192,
+        192
+      ],
+      "sha256": "66089cf4344664e57c68cb8a474cbeb63fa7ca1f8b8da1bea77082418de9068c",
+      "anchor": [
+        96,
+        188
+      ],
+      "kind": "guardian",
+      "frames": 1,
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/nest.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        4,
+        4,
+        311,
+        309
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "de247ed2f5a072247be9225bc77ceffdd227c9f87ea3ac4d808730fe7726e492",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/nest.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        4,
+        4,
+        311,
+        309
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "49614e1539eea07cf07281dd78a2c9e3e89a07982dfa95d65648505d8e28fc69",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/library.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        319,
+        4,
+        627,
+        309
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c488717a006246f5fa413627e5fb22b3b0d3964e130dada3255f24bbb1ae0374",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/library.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        319,
+        4,
+        627,
+        309
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "60cf9ee14dd0ed40e208af26194fbb40d30b37b3b66c1a5310d77e8563285c1d",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/garden.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        634,
+        4,
+        942,
+        309
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c18bcdf23d3598a76d3c29d153eb64d8deb7373c6b346aa8a494913cbc5cd09f",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/garden.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        634,
+        4,
+        942,
+        309
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "883a2eb168958f912272c60e44cab1f8641ea3a47d78b18a35b500336d807504",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/furnace.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        949,
+        4,
+        1256,
+        309
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "9a7a12773c66560243d1a6a7299167c6312c2ef20d26752f065931069eb0b748",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/furnace.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        949,
+        4,
+        1256,
+        309
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "eb2f43e0f63ee25259d40a8a25051b710f2c8f5fa46b48b8063e6b0434ace83c",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/obelisk.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        4,
+        315,
+        311,
+        619
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "a8ba03820d23c1958cebffce1331761b790e0b1b7e0022bdd314626b2d81022c",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/obelisk.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        4,
+        315,
+        311,
+        619
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "49a1d14ab6a42bcb4f8e5ae274e67c1de5c2bea6fa938c97a822ee7f522ded65",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/well.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        319,
+        315,
+        627,
+        619
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c478901c2056ab791b6abd761772016cee5fe2ca153708c34fd9d5cea434c622",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/well.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        319,
+        315,
+        627,
+        619
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "3892fc7930cea44751567f7636c5af01706e73119cbd52b12663ace524db7783",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/well-road.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        319,
+        315,
+        627,
+        619
+      ],
+      "kind": "road-landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "bcad6e523d0bb590737b42016b8f8a0fe0b90d49d7c7b0afd52c1ce8d6b1343b",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/bastion.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        634,
+        315,
+        942,
+        619
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "2ee4454ec8f5a20f7caa2c7475bd61f859fddb8b7b35ca4944836b8e4fc6ef94",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/bastion.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        634,
+        315,
+        942,
+        619
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "c2ba8ff35cc89a5369f293e151d02b2392232dffdd85d30a9357802c805b45fa",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/orchard.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        949,
+        315,
+        1256,
+        619
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "e2c7ee1c48eace19d04dbfebb19f51b164ba717f6834c5c0293b6969e95fb2e9",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/orchard.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        949,
+        315,
+        1256,
+        619
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "8ef21140ce14ac471a84a71214adf75f560c747db222c6d32c25bc7874b407c1",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/rift.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        4,
+        625,
+        311,
+        930
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "77101152849ea0ff0f46db4bb51598ea59c07974918cf2c92bd5840faab50d1e",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/rift.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        4,
+        625,
+        311,
+        930
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "b5bc016e5f3224cd0ac9319adc2f24ff1ced054b7b59b8c4c572ce8460fc1f57",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/sundial.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        319,
+        625,
+        627,
+        930
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "679ba5c46d44e7634f80690ed86ab0d4913f223a5720c24132ed906736135290",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/sundial.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        319,
+        625,
+        627,
+        930
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "54167a5e0eec29bf6de72937f87ed16855434ca4ac495a04e5d5eeb8cbe8c3af",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/ossuary.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        634,
+        625,
+        942,
+        930
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "a2661cd4d81f35fb7d758274a24f3c40330e8b8157b28d7db71657096d3ac0b8",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/ossuary.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        634,
+        625,
+        942,
+        930
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "25ea49eadc8eea9f8a88bb5c38f917762d122d849cc4797f647aae72e6c6b76c",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/quarry.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        949,
+        625,
+        1256,
+        930
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "c50c2a44385d4512a662c1d27a233fa8d6e08e9297ce0a0e45b5f0be9b4fb0cf",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/quarry.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        949,
+        625,
+        1256,
+        930
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "16927e661ab29b1c51a3eb4db3813bc62ecb95710b28814a9b061fd1ce63f7ee",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/quarry-road.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        949,
+        625,
+        1256,
+        930
+      ],
+      "kind": "road-landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "80afea6a9bda9371d84ebb957e47053be18dc43af5c248d0cba7ce322afd0a2d",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/crossing.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        4,
+        936,
+        311,
+        1243
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "94109c43148f268e43de0ce5653adbe82a4e6436198c5c4f3315bcd7e1dd5c64",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/crossing.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        4,
+        936,
+        311,
+        1243
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "28dce21df6c83418e4dfeaadaf804c22fcb72eacd3b7c8056a8804874763d7a9",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/crossing-road.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        4,
+        936,
+        311,
+        1243
+      ],
+      "kind": "road-landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "11140601b50c3f33290a81a6642822f71da581b9a215263e4f4cc9b34543ef3c",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/desert.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        634,
+        936,
+        942,
+        1243
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "ec51c2e418013476493b6040d81bec85e2c0cd1f11f4ea39918e85fb494b04a8",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/landmarks/desert.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        634,
+        936,
+        942,
+        1243
+      ],
+      "kind": "landmark",
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "9af94474b7e9f0385697a22eb81a076edab75e5ab4b2191a423c5c7cca77927f",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/cards/erase.png": {
+      "source": "Original generated advanced landmark atlas, measured crop and pixel-size resampling",
+      "source_box": [
+        949,
+        936,
+        1256,
+        1243
+      ],
+      "kind": "card",
+      "size": [
+        96,
+        96
+      ],
+      "sha256": "48aef56ca37c409815766d0d6c5e9056184ab2fe15e0f5227085ac535b707660",
+      "review": "candidate"
+    },
+    "assets/art/masterpiece/backgrounds/arena-0.png": {
+      "source": "Original generated artwork, four-scene environment sheet; quadrant crop and nearest-neighbor normalization; not a UI mockup",
+      "source_sha256": "57b231c80828350714c23f041a00892e97a4a74d350699e88176706ce8068fea",
+      "sha256": "9800615a8727fea5d61beb5648a85bf3a13d42e40d4e45c4cc31cc8985ba8d3c",
+      "size": [
+        640,
+        360
+      ]
+    },
+    "assets/art/masterpiece/backgrounds/arena-1.png": {
+      "source": "Original generated artwork, four-scene environment sheet; quadrant crop and nearest-neighbor normalization; not a UI mockup",
+      "source_sha256": "57b231c80828350714c23f041a00892e97a4a74d350699e88176706ce8068fea",
+      "sha256": "f43890ede634d71c2f7db42b8e7038e7b76b4614525de6922ffb0c739868c602",
+      "size": [
+        640,
+        360
+      ]
+    },
+    "assets/art/masterpiece/backgrounds/arena-2.png": {
+      "source": "Original generated artwork, four-scene environment sheet; quadrant crop and nearest-neighbor normalization; not a UI mockup",
+      "source_sha256": "57b231c80828350714c23f041a00892e97a4a74d350699e88176706ce8068fea",
+      "sha256": "1509e8e3623c6b6be5450e9f4722c84d8d99eefae50189b806292dc8c3ec4291",
+      "size": [
+        640,
+        360
+      ]
+    },
+    "assets/art/masterpiece/backgrounds/arena-3.png": {
+      "source": "Original generated artwork, four-scene environment sheet; quadrant crop and nearest-neighbor normalization; not a UI mockup",
+      "source_sha256": "57b231c80828350714c23f041a00892e97a4a74d350699e88176706ce8068fea",
+      "sha256": "9b92a0cfa3e41927e69a28ef9acbd2d9c4b9cf86127824849278d66c4acd0140",
+      "size": [
+        640,
+        360
+      ]
+    },
+    "assets/art/masterpiece/units/animation/sentinel.png": {
+      "source": "Original generated eight-pose sprite sheet; cropped, cleaned, uniform scale and foot anchor; four distinct poses, no copied game assets",
+      "sha256": "87d4f5ad8bd735ea88517ebe833498254ca889a9d5ad9a1b2f70e860aa6c81b2",
+      "size": [
+        768,
+        192
+      ],
+      "frames": 4,
+      "frameSize": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "attack",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/bone.png": {
+      "source": "Original generated eight-pose sprite sheet; cropped, cleaned, uniform scale and foot anchor; four distinct poses, no copied game assets",
+      "sha256": "94a3a6d26c183a9d2470987572aa665d7fab879948eb188c7774561da3fc5681",
+      "size": [
+        768,
+        192
+      ],
+      "frames": 4,
+      "frameSize": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "attack",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/stalker.png": {
+      "source": "Original generated sprite sheet; baked checker background masked, individual poses cropped and scaled uniformly per character",
+      "source_sha256": "4bb1da33b456e8a2a90812a25d1787219b09a83b113888a695c868bc883eee47",
+      "sha256": "0b570c17275eeffaf35601c0364eba328dc3e3a9f5ef90e8900711bac6d3506e",
+      "size": [
+        768,
+        192
+      ],
+      "frames": 4,
+      "frameSize": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "attack",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/medium.png": {
+      "source": "Original generated sprite sheet; baked checker background masked, individual poses cropped and scaled uniformly per character",
+      "source_sha256": "4bb1da33b456e8a2a90812a25d1787219b09a83b113888a695c868bc883eee47",
+      "sha256": "a2eadd92e565e46f4a4d9617cd6fbf816fbedb9a08af36f02a810589b3c900c1",
+      "size": [
+        768,
+        192
+      ],
+      "frames": 4,
+      "frameSize": [
+        192,
+        192
+      ],
+      "anchor": [
+        78,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "attack",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/warden.png": {
+      "source": "Original generated transparent sprite sheet; isolated poses, cleaned alpha and uniform scaling per character",
+      "source_sha256": "b2ee444d3ce501372eac720ffe174ca186dcb47c98bf39169bd3165fd930de7d",
+      "sha256": "8f736b40aa4c2c72dbb2329509f9e3134cd7ffa7be96147bdb11597d49963b09",
+      "size": [
+        768,
+        192
+      ],
+      "frames": 4,
+      "frameSize": [
+        192,
+        192
+      ],
+      "anchor": [
+        72,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "attack",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/alchemist.png": {
+      "source": "Original generated transparent sprite sheet; isolated poses, cleaned alpha and uniform scaling per character",
+      "source_sha256": "b2ee444d3ce501372eac720ffe174ca186dcb47c98bf39169bd3165fd930de7d",
+      "sha256": "9f5007c371d5129fdef0457183356cd85bb568de667d66872fd8ee3bd6c78106",
+      "size": [
+        768,
+        192
+      ],
+      "frames": 4,
+      "frameSize": [
+        192,
+        192
+      ],
+      "anchor": [
+        72,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "attack",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/shade.png": {
+      "source": "Original generated raster sprite sheet; eight separate poses, alpha cleanup and uniform scaling; no copied game assets",
+      "sha256": "e5a8e31a0323b85ed2d020e67ce8666fd09ca0e8f91e15ea6a0c03cd479a6c25",
+      "size": [
+        768,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ],
+      "source_sha256": "c4032079d8a117d708b906a5fbb8197ce29743ade88273450f2e90d02b27502b"
+    },
+    "assets/art/masterpiece/units/animation/beast.png": {
+      "source": "Original generated raster sprite sheet; eight separate poses, alpha cleanup and uniform scaling; no copied game assets",
+      "sha256": "2da51082f16aceea7d22e3bd6ad8c11ea5e09bb031831e69f5ba9e0bcb1d8c76",
+      "size": [
+        768,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ],
+      "source_sha256": "c4032079d8a117d708b906a5fbb8197ce29743ade88273450f2e90d02b27502b"
+    },
+    "assets/art/masterpiece/units/animation/larva.png": {
+      "source": "Original generated sprite sheet; separated alpha components, uniform scale, bottom anchor",
+      "source_sha256": "6f8ca6fbf36d4dc9aa80df02b36b58609bf574393468db5000c932bfac9b6d00",
+      "sha256": "ab7b14a347fcab69f791a213ecc3701d3acef386c295cec81aba1d8234b848f3",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/wraith.png": {
+      "source": "Original generated sprite sheet; separated alpha components, uniform scale, bottom anchor",
+      "source_sha256": "6f8ca6fbf36d4dc9aa80df02b36b58609bf574393468db5000c932bfac9b6d00",
+      "sha256": "0ae7c12808d31d4a634a199944077f46f0a8863b13c8b7f3a49bbb0be1e5c497",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/thornling.png": {
+      "source": "Original generated sprite sheet; cropped alpha, common scale and foot anchor, Espina windup/action horizontally flipped to face hero",
+      "source_sha256": "7c9f60d319e5627bc66505f2a56946a61a984b7b3ac214ba81626bd5fc0c9dfc",
+      "sha256": "f1387fe1548cf63f2dcfc5c33404cb6a05260b8bedeeef5f8e3b9392b1228722",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/leech.png": {
+      "source": "Original generated sprite sheet; cropped alpha, common scale and foot anchor, Espina windup/action horizontally flipped to face hero",
+      "source_sha256": "7c9f60d319e5627bc66505f2a56946a61a984b7b3ac214ba81626bd5fc0c9dfc",
+      "sha256": "a8e5a41e7e5680d3bd15752965d14df0e87ef773a34c4114b4b3b551c316e34d",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/wing.png": {
+      "source": "Original generated sprite sheet; separated connected silhouettes, common row scale and foot anchor, left-facing attack",
+      "source_sha256": "83b18c944db5ba5316c48fbeddd6ca90e2e058465547d1ab7836ef961416f11f",
+      "sha256": "423384656c4296c3f4629ef7d523d9e5bebcd8a4a83b10ec04710b25d9b489ba",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/husk.png": {
+      "source": "Original generated sprite sheet; separated connected silhouettes, common row scale and foot anchor, left-facing attack",
+      "source_sha256": "83b18c944db5ba5316c48fbeddd6ca90e2e058465547d1ab7836ef961416f11f",
+      "sha256": "0cb9d5d2e9e5e55fa5fd438899c1a2c0159d91ce941ca129a883744d9ca95386",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/cantor.png": {
+      "source": "Original generated raster sprite sheet; cropped with per-row boundaries, alpha cleanup, common scale and bottom anchor; distinct left-facing poses",
+      "source_sha256": "b33656e89c237c27329bf8c4c1f50119a5d8022c1fa30666ada964071db35139",
+      "sha256": "c3906b44006042444fbcc3cb8f8b66a91f27a2def693c97052478a3b0481cea0",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/colossus.png": {
+      "source": "Original generated raster sprite sheet; cropped with per-row boundaries, alpha cleanup, common scale and bottom anchor; distinct left-facing poses",
+      "source_sha256": "b33656e89c237c27329bf8c4c1f50119a5d8022c1fa30666ada964071db35139",
+      "sha256": "4b69bf6df54d17991e9c860ef8429078301d2ca4c48dfec27ed8b6a13d5da981",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/keeper.png": {
+      "source": "Original generated raster sprite sheet; separated by alpha connected components, common scale and bottom anchor; distinct left-facing poses",
+      "source_sha256": "ff95583ea1ccad7ba565151c84242fe1fc544f62e97c3531c2e4a38e539c1c7f",
+      "sha256": "09099aa3533d462b034099ae276f37addff92ae4330c068bc24985f144e096af",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/choir.png": {
+      "source": "Original generated raster sprite sheet; separated by alpha connected components, common scale and bottom anchor; distinct left-facing poses",
+      "source_sha256": "ff95583ea1ccad7ba565151c84242fe1fc544f62e97c3531c2e4a38e539c1c7f",
+      "sha256": "980fd1c2bf863f158e4c73fc6eca4c4448605ffebbde91406ba3ca18f9cfb949",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/judge.png": {
+      "source": "Original generated sprite sheet; checkerboard removed using color segmentation and connected components; common scale, bottom anchor, distinct poses",
+      "source_sha256": "f2a40f11f8f999554353a7dff579a109dd45974682aa9c8b6ee7ca22e7ac4c55",
+      "sha256": "bbc536b9ae58a2dbe6fd87e1fa3fd3378fef29653ab2b8f89886085eb16557ad",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/units/animation/null.png": {
+      "source": "Original generated sprite sheet; checkerboard removed using color segmentation and connected components; common scale, bottom anchor, distinct poses",
+      "source_sha256": "f2a40f11f8f999554353a7dff579a109dd45974682aa9c8b6ee7ca22e7ac4c55",
+      "sha256": "f69af1371578e18a6fdba20d897d3814d36bdecf39075f16335ccdf936fc7181",
+      "size": [
+        768,
+        192
+      ],
+      "frameSize": [
+        192,
+        192
+      ],
+      "frames": 4,
+      "anchor": [
+        96,
+        174
+      ],
+      "poses": [
+        "idle",
+        "windup",
+        "action",
+        "recovery"
+      ]
+    },
+    "assets/art/masterpiece/tilesets/regional/0-void-0.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "205a568cc9787b3df1116abe520f689f0d66eb53811b032836a004ea1d3fb94c",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "void",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/0-void-1.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "354cca85000b85ce622530111100e6e5f770647c7f3fd79b9e52dce678af1572",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "void",
+      "variant": 1
+    },
+    "assets/art/masterpiece/tilesets/regional/0-void-2.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "07c457b81cf342c7f9dd4fd3efa590aeae78df3a188223a458cbc067b3ef028e",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "void",
+      "variant": 2
+    },
+    "assets/art/masterpiece/tilesets/regional/0-void-3.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "ed041edd4572074f8caa92da43916a301f765cb8e08d474ef84a3ab01b590e26",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "void",
+      "variant": 3
+    },
+    "assets/art/masterpiece/tilesets/regional/0-field.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "c75d1442496f543b7ae7cc963d0ab18ef5403a1c39ae2c10646558f075cdb9cd",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "field",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/0-wood.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "476b40e8747c3660c8cf28e0a3d7f9bb3d4c18a993e2c33dd3dd5a9f6e6ca21c",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "wood",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/0-rock.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "bb0af7db1e57c8c8f83a9e285bb67b9e70e420d669487029735254822ffbcba8",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "rock",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/1-void-0.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "d1b302384b721557f0f46f13ceb5f476e4041961a32de52e3c5fbda8aa5aebdc",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "void",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/1-void-1.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "88d4dc1fbd97fd1c2208a2e9a4092ebbe3d39882c88e9c8759aa7de57746a80b",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "void",
+      "variant": 1
+    },
+    "assets/art/masterpiece/tilesets/regional/1-void-2.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "323cc6f8a156da0271089550b41f130ca0cf2300a796cf4f71b8e52aa18cfa14",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "void",
+      "variant": 2
+    },
+    "assets/art/masterpiece/tilesets/regional/1-void-3.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "818be674519bd846771a5bf72137795645e916d543a4370fb8744beb57202c1f",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "void",
+      "variant": 3
+    },
+    "assets/art/masterpiece/tilesets/regional/1-field.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "d27462d209d2c9887224af3bd9dfcb6a84399639e76a2196fad0583b8b9bf8bb",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "field",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/1-wood.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "f85c0976e54e78100c8768542db12988a91e06a4786384319462a0d7e398ee4d",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "wood",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/1-rock.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "62b1923f18bde6b2d4868e1d64c7d90bc754419461632d6a9fff0f50b1a01339",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "rock",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/2-void-0.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "7fc5dfec707e9bd33b31427c752dbc6b27b0b70efe137aa3d1eddfb0713bb986",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "void",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/2-void-1.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "2b0b77f75a9b7bc8df090831c17086b2e23e3c457a478cde80551df5cedb7e30",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "void",
+      "variant": 1
+    },
+    "assets/art/masterpiece/tilesets/regional/2-void-2.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "ab48b106cf7a78cb1f70fab7319b1cf830f2f20284ce2fc013fca4c5a4c9e938",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "void",
+      "variant": 2
+    },
+    "assets/art/masterpiece/tilesets/regional/2-void-3.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "dd85125a329eb92775c8f19ffbb0392fa20c5d9a64fa3dc25aad99028b583d92",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "void",
+      "variant": 3
+    },
+    "assets/art/masterpiece/tilesets/regional/2-field.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "94599d221f08c2157cf8e9a1adc353914fb6993b7a2eda8b847916aabd582da4",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "field",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/2-wood.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "570991053db6e887b862c152cec157ef4bffa75c30d9a58258e3d58e094ef301",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "wood",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/2-rock.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "10c1d00e2f9660526c516d27ad5b29f30ae2d2d98216b15cabfedde94aeee3a0",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "rock",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/3-void-0.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "2d2f2edc9e7c7c9197b65fe6783bb1a6746daa421e7f74928a38580bfa702457",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "void",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/3-void-1.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "d974249bb8b62d076a457870d41a2fdc0a8b35b61b9caa07fdadefc963c17039",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "void",
+      "variant": 1
+    },
+    "assets/art/masterpiece/tilesets/regional/3-void-2.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "37ce1398ee1ca822c256715c77ce4393b879039fce5b464acd2e8bbda3426db7",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "void",
+      "variant": 2
+    },
+    "assets/art/masterpiece/tilesets/regional/3-void-3.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "c7cf5b7e21eefb345f3f8a7b2d77f7e6a562110fe9f335af238964904d016989",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "void",
+      "variant": 3
+    },
+    "assets/art/masterpiece/tilesets/regional/3-field.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "2cf99b6b5524a4dfc1d66e94a063e6c6804972a43f888c26232cf1d3eac2e434",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "field",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/3-wood.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "aa365d809a8edcf799f30d3a01bc1cedff4a6aa9058b8dcc940f7229f16b9280",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "wood",
+      "variant": 0
+    },
+    "assets/art/masterpiece/tilesets/regional/3-rock.png": {
+      "source": "Original generated four-region raster atlas; cropped, resized, reduced palette. Floor variations are crops of one regional source tile.",
+      "sha256": "725f02bbdfa5ad603fe03a865afa04dcba04c80b3219edd59c4759696747c001",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "rock",
+      "variant": 0
+    },
+    "assets/art/masterpiece/landmarks/regional/0-hamlet-road.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "5d7c9b1f5535124131ac5dd9bc27d30014fb7a349eae2f236a6c63efeedb2912",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "hamlet",
+      "road": true
+    },
+    "assets/art/masterpiece/landmarks/regional/0-altar-road.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "f158a7bce3dea92c5f08a56c2fbc1a20fade8b39dc3e26acff60c73684a44989",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "altar",
+      "road": true
+    },
+    "assets/art/masterpiece/landmarks/regional/0-tower.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "3c7226a50b0f98c8c19b3a0c5776b7425b3055dfaef8b8e44d7e58aaa5dd961d",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "tower",
+      "road": false
+    },
+    "assets/art/masterpiece/landmarks/regional/0-bastion.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "ccfecc40ae4d6cf391c1e5e8c4c0fd859917bd9a2c52cab60301e53925bbefd7",
+      "size": [
+        64,
+        64
+      ],
+      "region": 0,
+      "terrain": "bastion",
+      "road": false
+    },
+    "assets/art/masterpiece/landmarks/regional/1-hamlet-road.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "606148a1c88471044421f6f2bf74f8731d1250b4944b57e69ede02237ce7a139",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "hamlet",
+      "road": true
+    },
+    "assets/art/masterpiece/landmarks/regional/1-altar-road.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "5534c4b485236ee2a250afb20a02bb0de39a6de0a6e0dac3f4dfcfd8e7101e2d",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "altar",
+      "road": true
+    },
+    "assets/art/masterpiece/landmarks/regional/1-tower.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "27a0670934ad6ff4bb474c0726d899ce2e14a98a8253091fd78c773c4454d58d",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "tower",
+      "road": false
+    },
+    "assets/art/masterpiece/landmarks/regional/1-bastion.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "1b256781537fb7a3de71b23ffa805fc6e14240697f4ff3b3c8214195e9bb14a7",
+      "size": [
+        64,
+        64
+      ],
+      "region": 1,
+      "terrain": "bastion",
+      "road": false
+    },
+    "assets/art/masterpiece/landmarks/regional/2-hamlet-road.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "9e2636ad674c55e88f50933febbd5d8f6aa86d090ca4e9730100cc01229de007",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "hamlet",
+      "road": true
+    },
+    "assets/art/masterpiece/landmarks/regional/2-altar-road.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "d5962cb038e1b15c244419382172a962ad432a6ce9cefc1e13ed7c95fc99ad2a",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "altar",
+      "road": true
+    },
+    "assets/art/masterpiece/landmarks/regional/2-tower.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "21ae2a8e45f52fb7e28ae7a7fe51c492dcbe438f37efea22efb9295e72f71236",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "tower",
+      "road": false
+    },
+    "assets/art/masterpiece/landmarks/regional/2-bastion.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "d1566fa9acc108cbe54802ab0912b3ef3022f21ef969676f4f3c8a4f2d0c83b3",
+      "size": [
+        64,
+        64
+      ],
+      "region": 2,
+      "terrain": "bastion",
+      "road": false
+    },
+    "assets/art/masterpiece/landmarks/regional/3-hamlet-road.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "fb43a06454e0dc4468084eba434dc3d45793dd77a01097104285e8b011794333",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "hamlet",
+      "road": true
+    },
+    "assets/art/masterpiece/landmarks/regional/3-altar-road.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "7a154118b598af988c9719911755daec29340737222a1bc8080e90ff54adb88f",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "altar",
+      "road": true
+    },
+    "assets/art/masterpiece/landmarks/regional/3-tower.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "42725f25842337ce2604caaba71d271c0a575c05540e82912b33c47bf1e3c63a",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "tower",
+      "road": false
+    },
+    "assets/art/masterpiece/landmarks/regional/3-bastion.png": {
+      "source": "Original generated raster building sheet, isolated alpha crop, resampled and composed on regional ground if off-road",
+      "source_sha256": "968250fd51c77eb4f8886b06d53e787e0a10360a02b9c39c7d617228f03b568b",
+      "sha256": "50c6e289cf0916eff1bf324b98716197574c3eb79d4a720716d29d9684f550cf",
+      "size": [
+        64,
+        64
+      ],
+      "region": 3,
+      "terrain": "bastion",
+      "road": false
+    }
+  },
+  "limitations": [
+    "20 animated raster atlases; all playable classes, ordinary enemies and guardians have four poses.",
+    "Round-level animation, not per-hit, death or special-event synchronization.",
+    "Regional board shares assets with color grades, not exclusive tilesets.",
+    "Artistic acceptance, human playthrough and main publication pending."
+  ],
+  "source_sheet_sha256": "ca0fba78bd34d43709642aefa8d163acc28d6b36443aa4fa6aa3401d5a760eab",
+  "unit_source_sha256": "b0095cca6c3df634a7a26da6b1bbf7b31d43f30dbf969cc67b127a0ad444a77d",
+  "guardian_source_sha256": "eb5ef73600b402f761108948c0652ccb15bf8fcb18c059e1d0dc79a4c0789776",
+  "advanced_card_source_sha256": "5e39efdb987f1c220adab6b9622af4785f719e1cd74ddc3c18c5f09c25752cdf"
+}
