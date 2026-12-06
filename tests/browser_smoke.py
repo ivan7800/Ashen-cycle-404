@@ -260,3 +260,51 @@ with sync_playwright() as pw:
  assert not errors and not failed,(errors,failed)
  print('Reliquary: 10 decoded SVG icons, rarity, legendary, real equip/swap, salvage yield, keyboard, mobile, classic, persistence, offline PASS')
  browser.close()
+
+# Preview 22: mixed recipes are discoverable, previewed, applied and removed through real UI.
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ ctx=browser.new_context(viewport={'width':1280,'height':800})
+ page=ctx.new_page();errors=[];failed=[]
+ page.on('pageerror',lambda e:errors.append(str(e)))
+ page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
+ page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
+ site=page.evaluate("""async()=>{const {freshProfile,startRun,neighbors,canPlace,stats}=await import('./src/engine.js');const {W,H}=await import('./src/data.js');const p=freshProfile();startRun(p,'sentinel',0,42);const r=p.run;r.hand=['rock','wood','canal','erase'];for(let y=0;y<H;y++)for(let x=0;x<W;x++){if(!canPlace(r,'rock',x,y))continue;const adj=neighbors(x,y);for(const a of adj)for(const b of adj)if(a!==b&&canPlace(r,'wood',...a)&&canPlace(r,'canal',...b)){localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));return {anchor:[x,y],wood:a,canal:b,attack:stats(p).attack};}}throw Error('No legal site');}""")
+ page.reload();page.wait_for_selector('.board')
+ assert page.locator('.synergy-panel').count()==1
+ saved=page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")
+ page.locator('[data-action=synergy-guide]').click()
+ assert page.locator('.synergy-panel .synergy-recipe').count()==4
+ assert page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")==saved
+ page.locator('[data-action=synergy-guide]').click()
+ def at(xy):
+  return page.locator('.tile[data-x="'+str(xy[0])+'"][data-y="'+str(xy[1])+'"]')
+ for name in ['anchor','wood']:
+  page.locator('[data-action=card]').first.click()
+  assert at(site[name]).evaluate("(el)=>el.classList.contains('legal')")
+  at(site[name]).click()
+ page.locator('[data-action=card]').first.click()
+ assert page.locator('.synergy-panel [data-recipe=vein]').count()==1
+ assert at(site['canal']).get_attribute('data-synergy-preview')=='vein'
+ assert 'Activa Veta de rescoldo' in at(site['canal']).get_attribute('aria-label')
+ page.screenshot(path=str(ART/'synergy-preview.png'),full_page=True)
+ at(site['canal']).click()
+ assert at(site['anchor']).get_attribute('data-synergy')=='vein'
+ assert at(site['anchor']).get_attribute('data-synergy-active')=='true'
+ assert page.locator('.synergy-entry[data-active=true]').count()==1
+ assert page.evaluate("""async()=>{const {stats}=await import('./src/engine.js');return stats(JSON.parse(localStorage.getItem('ashen-cycle-404-v1'))).attack;}""")==site['attack']+1
+ page.reload();page.wait_for_selector('.synergy-entry[data-active=true]')
+ page.set_viewport_size({'width':390,'height':844})
+ assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+ page.screenshot(path=str(ART/'synergy-mobile.png'),full_page=True)
+ page.evaluate('navigator.serviceWorker.ready')
+ page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ ctx.set_offline(True);page.reload();page.wait_for_selector('.synergy-entry[data-active=true]')
+ page.locator('[data-action=card]').first.click()
+ assert at(site['wood']).evaluate("(el)=>el.classList.contains('synergy-loss-preview')")
+ at(site['wood']).click()
+ assert page.locator('.synergy-entry').count()==0
+ assert page.evaluate("""async()=>{const {stats}=await import('./src/engine.js');return stats(JSON.parse(localStorage.getItem('ashen-cycle-404-v1'))).attack;}""")==site['attack']
+ assert not errors and not failed,(errors,failed)
+ print('Synergies: recipe guide, legal placement preview, real attack, persistence, mobile, offline and dissolution PASS')
+ browser.close()
