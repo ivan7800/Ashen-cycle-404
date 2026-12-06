@@ -1,7 +1,7 @@
 /* Grimdark Definitive candidate: layout and interface only; original raster assets retained. */
 body:not(.high-contrast){--gold:#e5c28a;--ink:#f0e2cd;--muted:#c0b5a5;--line:#66533e;background:radial-gradient(ellipse at 42% 0,#30251d 0,transparent 58%),#0e1114}
 body:not(.high-contrast) header{background:linear-gradient(180deg,#30251d,#171515);border-bottom:1px solid #9a7951}
-body:not(.high-contrast) .panel{border:1px solid #92714d;border-radius:4px;background:linear-gradient(155deg,#29251f,#151719 72%);box-shadow:inset 0 0 0 2px #191412,0 5px 16px #0005}
+body:not(.high-contrast) .panel:not(.hero):not(.battle){border:1px solid #92714d;border-radius:4px;background:linear-gradient(155deg,#29251f,#151719 72%);box-shadow:inset 0 0 0 2px #191412,0 5px 16px #0005}
 body:not(.high-contrast) button:not(.tile):not(.settlement-plot):not(.card){background:linear-gradient(180deg,#443527,#25231f);border-color:#a0835b;color:#f3e5cd}
 body:not(.high-contrast) button.primary:not(.tile){background:linear-gradient(180deg,#a17a44,#624425);border-color:#e0bb83;color:#fff4db}
 body:not(.high-contrast) button.danger{border-color:#ae6c62;color:#f6b8aa}
