@@ -135,3 +135,6 @@ Pulido de los 74 SVG tácticos existentes: rampas discretas de luz y sombra en s
 
 ## RC6 — Living Board (candidata)
 19 SVG originales de suelo: 16 variantes regionales y tres bases de terreno. Se integran bajo las siluetas de RC5, sin cambiar cartas, reglas, guardados ni modos clásico/ambiental. Reflejos y humo CSS discretos, solo durante marcha y con movimiento permitido; alto contraste excluido. Caché RC6 y pruebas de precarga, integridad y decodificación. Aceptación visual y CI pendientes hasta comprobar resultados.
+
+## RC6.1 — Visual recovery
+Por valoración del titular, se restablece exactamente el CSS de RC5 y su lista de precarga. Los 19 SVG experimentales Living Board se conservan en el repositorio pero no se cargan ni se precachean. Se conserva la prueba dinámica de versión de caché, el motor, los 74 sprites originales, los modos gráficos y el guardado v1. No se integra RC7. Aceptación visual humana pendiente.
