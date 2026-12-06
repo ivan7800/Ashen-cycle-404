@@ -1,6 +1,31 @@
-# ASHEN CYCLE 404 · Eternal Loop Edition · v1.0.0-rc.6.1
+# ASHEN CYCLE 404 · Grimdark Definitive Edition · v1.0.0-rc.8
 
 Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
+
+
+## RC8 · candidato integrado
+
+Tablero ajustado al espacio real, mano inferior, gestión por pestañas, combate lateral, vista/restauración y preferencias persistentes. Se recupera el modo rasterizado grimdark como predeterminado; táctico y clásico siguen disponibles. Los 203 PNG existentes conservan sus bytes.
+
+Añade cuatro criaturas de Dark Awakening, cuatro recetas secretas con descubrimientos persistentes y dos modos opcionales: **Fractura**, con corrupción, seis climas deterministas, ofrendas, purificación y tres reliquias malditas; y **Ciclo sin fin**, tras completar la campaña, con guardianes cada tres vueltas. La dificultad de este último deja de crecer en la vuelta 50 y una salvaguarda liquida recursos en la vuelta 1000. Dos epílogos nuevos dependen de la corrupción al vencer al último guardián.
+
+Contenido real: **5 clases · 31 cartas · 15 enemigos ordinarios · 4 guardianes · 4 capítulos · 12 encuentros · 5 finales · 12 talentos · 5 legendarios · 3 reliquias malditas · 6 edificios · 15 temas originales · 4 formaciones y 8 recetas mixtas**. No equivale a todas las ampliaciones del encargo. No es 1.0 GOLD ni una certificación de calidad 9,5.
+
+Consulta [matriz de aceptación](docs/ACCEPTANCE-MATRIX.md), [guardados y recuperación](docs/SAVES.md), [QA](QA.md) y [candidato](RELEASE-CANDIDATE.md). En pantallas con poca altura, móvil horizontal y texto ampliado puede ser necesario desplazar contenido. El zoom manual desplaza solamente el mapa; los paneles secundarios tienen su propio espacio.
+
+```sh
+npm test
+python -m pip install playwright==1.51.0
+python -m playwright install --with-deps chromium firefox webkit
+python tools/browser-qa.py
+python tools/browser-qa.py --layout
+npm run audit:release
+```
+
+En Linux con acceso a hardware restringido, `--no-physical-gamepad` evita la consulta de udev; las pruebas de mando simulado siguen ejecutándose. `--allow-missing-webkit` solo sirve para registrar su ausencia local; **Quality exige los tres navegadores sin esa excepción**. Las 11.000 simulaciones no sustituyen playtesting humano.
+
+El resto de este README conserva el registro histórico de versiones y mecánicas; las cifras y decisiones de RC8 anteriores tienen prioridad.
+
 
 ## Jugar localmente
 

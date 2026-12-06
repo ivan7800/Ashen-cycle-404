@@ -1,0 +1,106 @@
+{
+  "total": 1000,
+  "elapsedMs": 17296,
+  "rows": [
+    {
+      "chapter": 4,
+      "policy": "prudente",
+      "oath": "normal",
+      "postCampaign": true,
+      "mode": "fracture",
+      "wins": 359,
+      "deaths": 141,
+      "retreats": 0,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 70,
+          "deaths": 30,
+          "retreats": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 88,
+          "deaths": 12,
+          "retreats": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 58,
+          "deaths": 42,
+          "retreats": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 74,
+          "deaths": 26,
+          "retreats": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 69,
+          "deaths": 31,
+          "retreats": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 230
+    },
+    {
+      "chapter": 4,
+      "policy": "prudente",
+      "oath": "normal",
+      "postCampaign": true,
+      "mode": "endless",
+      "wins": 0,
+      "deaths": 328,
+      "retreats": 172,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 0,
+          "deaths": 81,
+          "retreats": 19,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 0,
+          "deaths": 25,
+          "retreats": 75,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 0,
+          "deaths": 82,
+          "retreats": 18,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 0,
+          "deaths": 69,
+          "retreats": 31,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 0,
+          "deaths": 71,
+          "retreats": 29,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 264
+    }
+  ]
+}

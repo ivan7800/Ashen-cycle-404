@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0-rc.8",
+  "baselineRasterCount": 203,
+  "baselineRasterModified": false,
+  "assets": {
+    "assets/art/pilgrim.svg": {
+      "sha256": "9c6ea46dd2e6953be0d50566f5d007c96ae25826cd3945fa366dedd9240591f9",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/profane.svg": {
+      "sha256": "ce5728732614fb7b2d277d34e57bb8e58ff4792646cd1ddee098c098156f022c",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/ashwidow.svg": {
+      "sha256": "c3788f146b2d4b723e66f822c2f4e4168e7aebbb51691e4ebfa2fbff8b174364",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/rootmonk.svg": {
+      "sha256": "aff23a66eb485c8a7e2fcbd362f01f1fc6abe1f2cafc854d5041cb64c4490d90",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/tactical/unit-rootmonk.svg": {
+      "sha256": "8184bcb691af5f3de1cf7987b7e4cb82396557d594befa9ce7b7d8a49e94aa86",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/tactical/unit-ashwidow.svg": {
+      "sha256": "1d715887221e683fa71a35514d40ba8fc8a94e61385ab96c241e3aa810463a4d",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/tactical/unit-pilgrim.svg": {
+      "sha256": "94577127d6f90f68e0685fd3d6f7ec94630bb3eeb49a86496c43821fa1271680",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/tactical/unit-profane.svg": {
+      "sha256": "e0c27b7905498869561b472de1c22d1fdcf1b99ed3c2f6477e412272202ef977",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/anim/pilgrim.svg": {
+      "sha256": "2eb7b57268a803e5d9c80a4b9cb2b7a1c33967ab94cdd3edfd29f032bf33dcc5",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/anim/profane.svg": {
+      "sha256": "e2dab6f90938e613a7de2bedf1ce0922d2637de21abf2ba3429fcb45c8cd423c",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/anim/ashwidow.svg": {
+      "sha256": "b243d1558a1c9d9416f2c0f65a6cb0d537d2b51e4f49e738a2dec82be3ffa807",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    },
+    "assets/art/anim/rootmonk.svg": {
+      "sha256": "6436731bc116a590ab629c6b8018ab865e8698954c67237499c4da63cda5a3b6",
+      "source": "rc7-dark-awakening / 3319aa2145e940d8ac86a5ae9fa95a6fac3f89da",
+      "kind": "original project SVG; no new third-party dependencies"
+    }
+  }
+}

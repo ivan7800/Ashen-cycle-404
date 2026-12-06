@@ -1,3 +1,15 @@
+# Dirección artística actual · RC8
+
+El modo inicial recupera los recursos rasterizados Eternal/Masterpiece existentes. Se conservan sin modificación los 203 PNG registrados en ASSET-PROVENANCE.json; no se generan sustitutos geométricos para ellos. Los modos táctico y clásico continúan disponibles, con selección reversible.
+
+Paleta: carbón, hierro oxidado, bronce, piedra, musgo, luz de rescoldo y sombras frías. HUD y marcos usan la misma jerarquía. El héroe y las criaturas reciben contorno/contraste moderado para distinguirse del terreno sin reemplazar sus siluetas. El zoom es local al mapa.
+
+Los cuatro enemigos recuperados utilizan sus SVG y atlas de RC7. Se preserva su procedencia y hash en ASSET-DELTA.json. No se afirma que estos añadidos sean nuevos retratos rasterizados ni que se haya redibujado el catálogo completo. Los iconos de equipo siguen siendo los originales.
+
+Se inspeccionan capturas de escritorio, campamento, tablero avanzado y combates. Las pruebas técnicas verifican geometría y recursos; la valoración artística definitiva corresponde al titular. No se asigna automáticamente una nota de 9,5.
+
+## Registro histórico previo a RC8
+
 # ASHEN CYCLE 404 — Art Bible / recovery gate
 
 ## Status

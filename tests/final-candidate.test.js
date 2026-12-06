@@ -34,8 +34,8 @@ test('warden retaliation stops a wing from striking again after being killed',()
 });
 test('catalog IDs and narrative branches resolve, legacy save version stays at one',()=>{
  assert.equal(Object.keys(classes).length,5);assert.equal(Object.keys(cards).length,31);
- assert.equal(Object.keys(enemies).length,15);assert.equal(Object.values(enemies).filter(e=>e.boss).length,4);
- assert.equal(Object.keys(legendaries).length,5);assert.equal(Object.keys(encounters).length,12);assert.equal(Object.keys(endings).length,3);
+ assert.equal(Object.keys(enemies).length,19);assert.equal(Object.values(enemies).filter(e=>e.boss).length,4);
+ assert.equal(Object.keys(legendaries).length,5);assert.equal(Object.keys(encounters).length,12);assert.equal(Object.keys(endings).length,5);
  for(const ch of chapters)assert.ok(enemies[ch.boss].boss);
  for(const card of Object.values(cards))if(card.spawn)assert.ok(enemies[card.spawn]&&!enemies[card.spawn].boss);
  const p=freshProfile();startRun(p,'sentinel',0,42);assert.equal(p.version,1);assert.deepEqual(importSave(JSON.stringify(p)),p);
@@ -64,3 +64,5 @@ test('service worker serves current cached shell and assets, never a different c
  assert.equal(await request(self.registration.scope+'other.html'),undefined);
  assert.equal(await request(self.registration.scope,'navigate','POST'),undefined);assert.ok(calls.includes('./index.html'));
 });
+
+test('new service worker precache bypasses stale HTTP entries on every release install',async()=>{const code=readFileSync(new URL('../sw.js',import.meta.url),'utf8'),listeners={},requests=[];const self={addEventListener:(name,fn)=>listeners[name]=fn};const caches={open:async()=>({addAll:async values=>requests.push(...values)})};class Request{constructor(url,options){this.url=url;this.cache=options.cache;}}vm.runInNewContext(code,{self,caches,Request,URL});let pending;listeners.install({waitUntil:value=>pending=value});await pending;assert.ok(requests.length>450);assert.ok(requests.every(r=>r.cache==='reload'));assert.ok(requests.some(r=>r.url==='./index.html'));});

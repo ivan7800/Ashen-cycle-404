@@ -1,3 +1,30 @@
+# QA actual · Grimdark Definitive RC8
+
+- Base inspeccionada: `d2b309a49d6c332b864c7a2bd819aeac5c3f4b02`. PR #17/#19 abiertas al inspeccionar; cambios recuperados selectivamente. Copia de seguridad remota creada antes de editar.
+- 123 pruebas Node locales. Se conservan las regresiones anteriores; se actualizan únicamente las expectativas de catálogo/caché que aumentan con el contenido.
+- Suite HTTP Chromium: campamento, marchar, colocar, descartar, batalla, equipo, mandos simulados, audio Web Audio, foco, persistencia, PWA offline, cuatro guardianes y tres finales originales. Sin errores JS ni HTTP en los recorridos instrumentados.
+- Matriz local: Chromium y Firefox, ocho resoluciones × tres escalas CSS = 48 combinaciones. Mano de diez cartas, inventario de doce objetos, oclusión, geometría, pestañas, redimensionado, corrupción, reliquias, tres adversarios, cuatro guardianes y los dos nuevos epílogos. Las escalas equivalen al viewport CSS del zoom de navegador; no se ha pulsado Ctrl+plus en un navegador físico.
+- WebKit no puede arrancar localmente por bibliotecas antiguas ausentes. Quality instala sus dependencias en Ubuntu 24.04 y exige los tres navegadores: no se configura esa excepción en CI.
+- 10.000 expediciones deterministas: 7.457 victorias, 2.543 muertes, cero estados inválidos y cero timeouts; 80.900 ms en este entorno. Cinco clases, cuatro capítulos, distintas políticas y progresión sintética; no son 10.000 partidas humanas.
+- 1.000 expediciones adicionales: Fractura 359 victorias/141 muertes; ciclo sin fin 172 retiradas/328 muertes; cero inválidos/timeouts, 17.296 ms. La política del ciclo sin fin programa retirada a partir de la vuelta diez.
+- Medición sintética de 80 acciones de velocidad con render y guardado: Chromium mediana 13,8 ms / P95 24,3 ms; Firefox 18 / 21 ms. Mide el manejador completo en este entorno, no FPS, GPU física ni fluidez real a 144 Hz.
+- Guardado RC6.1 real de motor en combate importado y continuado sin migración; nueva copia previa a RC8, pruebas de contaminación de prototipos, datos inválidos, identificadores duplicados y límite del asignador.
+- Se preservan exactamente los 203 PNG del catálogo. Capturas inspeccionadas de tablero avanzado y guardián; la recuperación rasterizada no constituye aprobación artística del propietario.
+
+Evidencia: [matriz](docs/ACCEPTANCE-MATRIX.md), [datos](docs/qa/), [informe JSON](QA-REPORT.json). Las ejecuciones remotas generan además el artefacto `visual-qa`; consultar el resultado del commit publicado antes de afirmar CI o Pages correctos.
+
+Quedan: aceptación artística, escucha humana, partida completa, mandos/Steam Deck físicos, GPU integrada/8 GB, accesibilidad manual y ampliaciones de contenido de la matriz. RC8 no es GOLD.
+
+La primera ejecución remota `47700881680` superó Node y todo el smoke Chromium, pero WebKit detectó desbordamiento tras redimensionar a 1280×720. Se corrige observando también el tamaño real de mano, controles, inspector y panel de vista mediante ResizeObserver; la prueba espera como máximo tres segundos de asentamiento y conserva las aserciones de geometría/oclusión. No se fusiona esa ejecución fallida.
+
+La prueba adicional de actualización real desde un shell RC6.1 detectó respuestas HTTP antiguas durante la instalación de una caché nueva. La precarga usa ahora Request con cache:reload para descargar cada recurso de la nueva versión. Se añade una regresión que verifica ese requisito para todas las entradas, sin activar forzosamente el worker mientras haya pestañas antiguas.
+
+Verificación posterior: `tests/browser_upgrade.py` pasa con shell RC6.1 real, actualización en espera con pestaña antigua, activación RC8 tras cerrar esa pestaña, guardado idéntico byte a byte y recarga offline. Quality obtiene el commit RC6.1 y repite este recorrido.
+
+La segunda ejecución remota `47701514853` encontró que Playwright wait_for_function necesita evaluación dinámica que WebKit rechaza con la CSP del juego. La espera de asentamiento se cambia a comprobaciones repetidas con evaluate, manteniendo el límite temporal y todas las aserciones; no se permite unsafe-eval ni se desactiva la CSP.
+
+## Registro histórico previo a RC8
+
 # Registro de QA · v1.0.0-rc.1
 
 ## Release Candidate 1

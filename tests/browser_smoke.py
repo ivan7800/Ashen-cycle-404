@@ -26,7 +26,7 @@ with sync_playwright() as pw:
  assert page.locator('.hero-tile img.unit').get_attribute('src').endswith('/sentinel.svg')
  assert page.evaluate('''() => Promise.all(Array.from(document.images, i => i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))''')
  assert page.locator('.encounter [data-action=encounter]').count()==2
- page.locator('.encounter [data-action=encounter]').first.click();assert page.locator('.encounter').count()==0
+ page.locator('.encounter-drawer summary').click();page.locator('.encounter [data-action=encounter]').first.click();assert page.locator('.encounter').count()==0
  assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).chronicle.lantern")==0
  page.screenshot(path=str(ART/'expedition-desktop.png'),full_page=True)
  page.locator('[data-action=card]').first.click();page.locator('.tile.legal').first.click();assert page.locator('.card').count()==4
@@ -41,9 +41,9 @@ with sync_playwright() as pw:
  page.locator('[data-view=settings]').click()
  with page.expect_download() as dl:page.locator('[data-action=export]').click()
  assert dl.value.suggested_filename=='ashen-cycle-save.json'
- page.locator('[data-view=codex]').click();assert page.locator('.list-card').count()==46
+ page.locator('[data-view=codex]').click();assert page.locator('.list-card').count()==50
  assert page.get_by_role('heading',name='Diario de recuerdos · 1/12').count()==1
- page.locator('[data-view=run]').click();page.wait_for_function("navigator.serviceWorker.controller !== null",timeout=10000)
+ page.locator('[data-view=run]').click();page.wait_for_function("() => (navigator.serviceWorker.controller !== null)",timeout=10000)
  context.set_offline(True);page.reload();page.wait_for_selector('.board');context.set_offline(False)
  mobile=browser.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True);mobile.on('pageerror',lambda e:errors.append(str(e)));mobile.goto(BASE);mobile.locator('[data-action=start]').click();assert mobile.locator('.tile').count()==108;assert mobile.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
  mobile.screenshot(path=str(ART/'expedition-mobile.png'),full_page=True)
@@ -75,7 +75,7 @@ with sync_playwright() as pw:
  ac=browser.new_context(service_workers='block');ap=ac.new_page();ap.on('pageerror',lambda e:errors.append(str(e)))
  ap.add_init_script('''(() => {const C=window.AudioContext;if(C){window.__audioContexts=[];window.AudioContext=class extends C{constructor(...a){super(...a);window.__audioContexts.push(this);}};}})();''')
  ap.goto(BASE);ap.locator('[data-view=settings]').click();ap.locator('#music').check();ap.locator('#sound').check()
- ap.wait_for_function("window.__audioContexts?.some(c=>c.state==='running')")
+ ap.wait_for_function("() => (window.__audioContexts?.some(c=>c.state==='running'))")
  for selector,steps in [('#music-volume',8),('#effects-volume',16),('#volume',10)]:
   slider=ap.locator(selector);slider.focus();slider.press('Home')
   for _ in range(steps):slider.press('ArrowRight')
@@ -116,13 +116,15 @@ with sync_playwright() as pw:
  assert page.locator('.eternal-preview').count()==1
  assert page.locator('.expedition-layout').count()==1
  assert page.locator('.premium-card-art').count()>0
+ assert page.locator('.route-base').first.get_attribute('src').endswith('.png')
+ page.locator('[data-action=map-clarity]').click()
  assert page.locator('.route-base').first.get_attribute('src').startswith('assets/art/tactical/road-')
  assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
  before=page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")
  page.locator('[data-action=art-mode]').click();assert page.locator('.eternal-preview').count()==0
  page.locator('[data-action=art-mode]').click();assert page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")==before
  page.screenshot(path=str(ART/'eternal-1280x800.png'),full_page=True)
- page.evaluate('navigator.serviceWorker.ready');page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ page.evaluate('navigator.serviceWorker.ready');page.wait_for_function('() => (!!navigator.serviceWorker.controller)',timeout=60000)
  ctx.set_offline(True);page.reload();page.wait_for_selector('.board');assert page.locator('.premium-card-art').count()>0
  assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
  ctx.set_offline(False)
@@ -200,7 +202,7 @@ with sync_playwright() as pw:
  assert page.locator('.settlement-detail [data-action=build]').is_disabled()
  assert page.locator('.settlement-status').inner_text()=='Finaliza la expedición antes de construir.'
  page.evaluate('navigator.serviceWorker.ready')
- page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ page.wait_for_function('() => (!!navigator.serviceWorker.controller)',timeout=60000)
  ctx.set_offline(True);page.reload();page.locator('[data-view=camp]').click()
  assert page.locator('.settlement-plot').count()==6
  assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
@@ -242,7 +244,7 @@ with sync_playwright() as pw:
  assert '5 piedra' in boots.locator('[data-action=salvage]').inner_text()
  boots.locator('[data-action=salvage]').click()
  assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.resources.stone")==stone+5
- page.reload();page.wait_for_selector('.equipped-slot[data-slot=weapon]')
+ page.reload();page.locator('[data-action=manage-tab][data-id=equipment]').click();page.wait_for_selector('.equipped-slot[data-slot=weapon]')
  assert page.locator('.equipped-slot[data-slot=weapon] .equipment-icon').get_attribute('src').endswith('legendary-weapon.svg')
  assert page.locator('.loot-item').count()==5
  saved=page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")
@@ -255,8 +257,8 @@ with sync_playwright() as pw:
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
  page.screenshot(path=str(ART/'reliquary-mobile.png'),full_page=True)
  page.evaluate('navigator.serviceWorker.ready')
- page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
- ctx.set_offline(True);page.reload();page.wait_for_selector('.equipped-slot[data-slot=weapon]')
+ page.wait_for_function('() => (!!navigator.serviceWorker.controller)',timeout=60000)
+ ctx.set_offline(True);page.reload();page.locator('[data-action=manage-tab][data-id=equipment]').click();page.wait_for_selector('.equipped-slot[data-slot=weapon]')
  assert page.locator('.equipped-slot[data-slot=weapon] .equipment-icon').evaluate('(img)=>img.decode().then(()=>img.naturalWidth===96)')
  assert not errors and not failed,(errors,failed)
  print('Reliquary: 10 decoded SVG icons, rarity, legendary, real equip/swap, salvage yield, keyboard, mobile, classic, persistence, offline PASS')
@@ -274,10 +276,10 @@ with sync_playwright() as pw:
  page.reload();page.wait_for_selector('.board')
  assert page.locator('.synergy-panel').count()==1
  saved=page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")
- page.locator('[data-action=synergy-guide]').click()
- assert page.locator('.synergy-panel .synergy-recipe').count()==4
+ page.locator('[data-action=manage-tab][data-id=landscape]').click();page.locator('[data-action=synergy-guide]').click()
+ assert page.locator('.synergy-panel .synergy-recipe').count()==8
  assert page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")==saved
- page.locator('[data-action=synergy-guide]').click()
+ page.locator('[data-action=manage-tab][data-id=landscape]').click();page.locator('[data-action=synergy-guide]').click()
  def at(xy):
   return page.locator('.tile[data-x="'+str(xy[0])+'"][data-y="'+str(xy[1])+'"]')
  for name in ['anchor','wood']:
@@ -299,7 +301,7 @@ with sync_playwright() as pw:
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
  page.screenshot(path=str(ART/'synergy-mobile.png'),full_page=True)
  page.evaluate('navigator.serviceWorker.ready')
- page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ page.wait_for_function('() => (!!navigator.serviceWorker.controller)',timeout=60000)
  ctx.set_offline(True);page.reload();page.wait_for_selector('.synergy-entry[data-active=true]')
  page.locator('[data-action=card]').first.click()
  assert at(site['wood']).evaluate("(el)=>el.classList.contains('synergy-loss-preview')")
@@ -333,7 +335,7 @@ with sync_playwright() as pw:
  assert 'Sendero de brasas' in page.locator('.now-playing').inner_text()
  page.locator('[data-view=settings]').click();page.locator('#music').uncheck();page.locator('#sound').uncheck()
  page.evaluate('navigator.serviceWorker.ready')
- page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ page.wait_for_function('() => (!!navigator.serviceWorker.controller)',timeout=60000)
  ctx.set_offline(True);page.reload();page.locator('[data-view=settings]').click();page.locator('.score-catalog summary').click()
  assert page.locator('.score-groups p').count()==15
  assert not page.locator('#music').is_checked()
@@ -350,7 +352,7 @@ with sync_playwright() as pw:
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
  page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
- assert '1.0.0-rc.6.1' in page.title()
+ assert '1.0.0-rc.8' in page.title()
  page.locator('#seed').fill('4294967295')
  page.locator('.settlement-plot[data-id=archive]').click()
  assert page.locator('#seed').input_value()=='4294967295'
@@ -361,9 +363,9 @@ with sync_playwright() as pw:
  page.locator('[data-action=start]').click()
  assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.seed")==4294967295
  page.evaluate('navigator.serviceWorker.ready')
- page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ page.wait_for_function('() => (!!navigator.serviceWorker.controller)',timeout=60000)
  ctx.set_offline(True);page.reload();page.wait_for_selector('.board')
- assert '1.0.0-rc.6.1' in page.title()
+ assert '1.0.0-rc.8' in page.title()
  assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.seed")==4294967295
  ctx.close()
  for kind,name in [('memory','La memoria del fuego'),('power','El círculo bajo custodia'),('balance','El mañana sin mapa')]:
@@ -394,6 +396,7 @@ with sync_playwright() as pw:
  page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
  # Fill a valid board using real placement rules and retain its saved state.
  page.evaluate("""async()=>{const {freshProfile,startRun,canPlace,place}=await import('./src/engine.js');const {W,H}=await import('./src/data.js');const {valid}=await import('./src/storage.js');const p=freshProfile();startRun(p,'sentinel',0,42);for(const id of ['field','field','wood','wood','rock','rock','canal','hamlet','cairn','beacon','tower','crypt','altar']){let done=false;for(let y=0;y<H&&!done;y++)for(let x=0;x<W&&!done;x++)if(canPlace(p.run,id,x,y)){p.run.hand=[id];done=place(p,0,x,y);}}p.run.hand=['field','wood','rock','canal','hamlet','beacon'];if(!valid(p))throw Error('Invalid map fixture');localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}""")
+ page.evaluate("localStorage.setItem('ashen-cycle-map-clarity','clear')")
  page.reload();page.wait_for_selector('.clarity-board')
  assert page.locator('.tile').count()==108
  assert page.locator('.map-hero-mark').count()==1
@@ -431,15 +434,17 @@ with sync_playwright() as pw:
   page.set_viewport_size({'width':width,'height':height})
   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
   page.screenshot(path=str(ART/('clarity-'+str(width)+'.png')),full_page=False)
+ page.locator('.view-options').evaluate('(e)=>e.open=true')
  page.locator('[data-action=map-zoom]').click()
  assert page.locator('.map-scroll').evaluate('(el)=>el.scrollWidth>el.clientWidth')
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
  page.locator('.map-scroll').evaluate('(el)=>el.scrollLeft=150')
  page.locator('[data-action=card]').first.click()
  assert page.locator('.map-scroll').evaluate('(el)=>el.scrollLeft')>=140
+ page.locator('.view-options').evaluate('(e)=>e.open=true')
  page.locator('[data-action=map-zoom]').click()
  page.evaluate('navigator.serviceWorker.ready')
- page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ page.wait_for_function('() => (!!navigator.serviceWorker.controller)',timeout=60000)
  ctx.set_offline(True);page.reload();page.wait_for_selector('.clarity-board')
  assert page.locator('.map-hero-mark').count()==1
  assert not errors and not failed,(errors,failed)
@@ -452,8 +457,28 @@ with sync_playwright() as pw:
  page=browser.new_page(viewport={'width':1280,'height':900})
  page.goto(ETERNAL_BASE)
  result=page.evaluate("""async()=>{const {cards,classes,enemies}=await import('./src/data.js');const ids=[...Object.keys(cards).map(id=>'tile-'+id),'tile-camp-tile',...Object.keys(classes).concat(Object.keys(enemies)).map(id=>'unit-'+id),...['ne','ns','nw','es','ew','sw'].map(id=>'road-'+id),...Array.from({length:16},(_,i)=>'canal-'+i)];const imgs=await Promise.all(ids.map(async id=>{const img=new Image();img.src='assets/art/tactical/'+id+'.svg';await img.decode();return [id,img];}));const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=900;const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;c.fillStyle='#182328';c.fillRect(0,0,1080,900);c.fillStyle='#f0e5d1';c.font='bold 20px monospace';c.fillText('PIXEL FORGE / 74 sprites / original 32-unit grid',15,27);imgs.forEach(([id,img],i)=>{const x=(i%10)*108,y=40+Math.floor(i/10)*105;c.fillStyle='#354047';c.fillRect(x+4,y+2,100,100);c.drawImage(img,x+22,y+3,64,64);c.fillStyle='#f0e5d1';c.font='11px monospace';c.fillText(id.replace('unit-','').replace('tile-',''),x+8,y+84);});return {count:imgs.length,valid:imgs.every(([id,img])=>img.naturalWidth===64&&img.naturalHeight===64),png:canvas.toDataURL('image/png').split(',')[1]};}""")
- assert result['count']==74 and result['valid']
+ assert result['count']==78 and result['valid']
  import base64
  (ART/'pixel-forge-contact-sheet.png').write_bytes(base64.b64decode(result['png']))
- print('Pixel Forge: 74 independent SVG decodes at 64px, map/hand integration, previous modes and offline PASS')
+ print('Pixel Forge: 78 independent SVG decodes at 64px, map/hand integration, previous modes and offline PASS')
+ browser.close()
+
+# Definitive layout: test actual viewport, not only horizontal overflow.
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ ctx=browser.new_context(viewport={'width':1366,'height':768},reduced_motion='reduce')
+ page=ctx.new_page();page.goto(ETERNAL_BASE);page.locator('#seed').fill('42');page.locator('[data-action=start]').click()
+ assert page.locator('.route-base').first.get_attribute('src').endswith('.png')
+ for w,h in [(2560,1440),(1920,1080),(1600,900),(1440,900),(1366,768),(1280,800),(1280,720),(1024,768)]:
+  page.set_viewport_size({'width':w,'height':h});page.evaluate('()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))');page.evaluate('window.scrollTo(0,0)')
+  boxes=page.evaluate("""()=>Object.fromEntries(['.board','.expedition-controls','.hand','.expedition-character'].map(s=>{const r=document.querySelector(s).getBoundingClientRect();return [s,{left:r.left,top:r.top,right:r.right,bottom:r.bottom}]}))""")
+  assert all(b['top']>=0 and b['left']>=0 and b['bottom']<=h+1 and b['right']<=w+1 for b in boxes.values()),(w,h,boxes)
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+  page.screenshot(path=str(ART/('definitive-'+str(w)+'x'+str(h)+'.png')),full_page=False)
+ for w,h in [(390,844),(844,390)]:
+  page.set_viewport_size({'width':w,'height':h});assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+  page.screenshot(path=str(ART/('definitive-'+str(w)+'x'+str(h)+'.png')),full_page=True)
+ page.set_viewport_size({'width':1280,'height':800});page.locator('[data-action=card]').first.click();page.locator('.tile.legal').first.click();assert page.locator('.card').count()==4
+ page.locator('[data-action=map-clarity]').click();assert page.locator('.clarity-board').count()==1
+ page.locator('[data-action=layout-reset]').click();assert page.locator('.clarity-board').count()==0
  browser.close()

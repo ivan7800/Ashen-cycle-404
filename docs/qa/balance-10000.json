@@ -1,0 +1,1727 @@
+{
+  "total": 10000,
+  "invalid": 0,
+  "elapsedMs": 80900,
+  "rows": [
+    {
+      "chapter": 1,
+      "policy": "prudente",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 250,
+      "deaths": 0,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 102
+    },
+    {
+      "chapter": 1,
+      "policy": "agresiva",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 247,
+      "deaths": 3,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 47,
+          "deaths": 3,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 59
+    },
+    {
+      "chapter": 1,
+      "policy": "novata",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 248,
+      "deaths": 2,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 48,
+          "deaths": 2,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 61
+    },
+    {
+      "chapter": 1,
+      "policy": "sin_equipo",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 205,
+      "deaths": 45,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 34,
+          "deaths": 16,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 21,
+          "deaths": 29,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 116
+    },
+    {
+      "chapter": 1,
+      "policy": "prudente",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 250,
+      "deaths": 0,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 100
+    },
+    {
+      "chapter": 1,
+      "policy": "prudente",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 247,
+      "deaths": 3,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 48,
+          "deaths": 2,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 116
+    },
+    {
+      "chapter": 1,
+      "policy": "agresiva",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 250,
+      "deaths": 0,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 55
+    },
+    {
+      "chapter": 1,
+      "policy": "agresiva",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 244,
+      "deaths": 6,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 44,
+          "deaths": 6,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 72
+    },
+    {
+      "chapter": 1,
+      "policy": "novata",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 250,
+      "deaths": 0,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 56
+    },
+    {
+      "chapter": 1,
+      "policy": "novata",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 232,
+      "deaths": 18,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 46,
+          "deaths": 4,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 38,
+          "deaths": 12,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 74
+    },
+    {
+      "chapter": 2,
+      "policy": "prudente",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 247,
+      "deaths": 3,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 48,
+          "deaths": 2,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 137
+    },
+    {
+      "chapter": 2,
+      "policy": "agresiva",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 239,
+      "deaths": 11,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 45,
+          "deaths": 5,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 48,
+          "deaths": 2,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 47,
+          "deaths": 3,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 72
+    },
+    {
+      "chapter": 2,
+      "policy": "novata",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 178,
+      "deaths": 72,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 31,
+          "deaths": 19,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 41,
+          "deaths": 9,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 28,
+          "deaths": 22,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 43,
+          "deaths": 7,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 35,
+          "deaths": 15,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 75
+    },
+    {
+      "chapter": 2,
+      "policy": "sin_equipo",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 13,
+      "deaths": 237,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 10,
+          "deaths": 40,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 3,
+          "deaths": 47,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 145
+    },
+    {
+      "chapter": 2,
+      "policy": "prudente",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 250,
+      "deaths": 0,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 131
+    },
+    {
+      "chapter": 2,
+      "policy": "prudente",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 219,
+      "deaths": 31,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 42,
+          "deaths": 8,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 39,
+          "deaths": 11,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 44,
+          "deaths": 6,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 45,
+          "deaths": 5,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 144
+    },
+    {
+      "chapter": 2,
+      "policy": "agresiva",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 250,
+      "deaths": 0,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 70
+    },
+    {
+      "chapter": 2,
+      "policy": "agresiva",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 169,
+      "deaths": 81,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 30,
+          "deaths": 20,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 42,
+          "deaths": 8,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 24,
+          "deaths": 26,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 32,
+          "deaths": 18,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 41,
+          "deaths": 9,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 79
+    },
+    {
+      "chapter": 2,
+      "policy": "novata",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 220,
+      "deaths": 30,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 46,
+          "deaths": 4,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 45,
+          "deaths": 5,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 38,
+          "deaths": 12,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 42,
+          "deaths": 8,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 71
+    },
+    {
+      "chapter": 2,
+      "policy": "novata",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 66,
+      "deaths": 184,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 11,
+          "deaths": 39,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 15,
+          "deaths": 35,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 7,
+          "deaths": 43,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 16,
+          "deaths": 34,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 17,
+          "deaths": 33,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 80
+    },
+    {
+      "chapter": 3,
+      "policy": "prudente",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 247,
+      "deaths": 3,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 48,
+          "deaths": 2,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 179
+    },
+    {
+      "chapter": 3,
+      "policy": "agresiva",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 247,
+      "deaths": 3,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 48,
+          "deaths": 2,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 111
+    },
+    {
+      "chapter": 3,
+      "policy": "novata",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 234,
+      "deaths": 16,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 41,
+          "deaths": 9,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 44,
+          "deaths": 6,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 118
+    },
+    {
+      "chapter": 3,
+      "policy": "sin_equipo",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 8,
+      "deaths": 242,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 8,
+          "deaths": 42,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 189
+    },
+    {
+      "chapter": 3,
+      "policy": "prudente",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 247,
+      "deaths": 3,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 48,
+          "deaths": 2,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 179
+    },
+    {
+      "chapter": 3,
+      "policy": "prudente",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 145,
+      "deaths": 105,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 24,
+          "deaths": 26,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 42,
+          "deaths": 8,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 24,
+          "deaths": 26,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 25,
+          "deaths": 25,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 30,
+          "deaths": 20,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 192
+    },
+    {
+      "chapter": 3,
+      "policy": "agresiva",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 247,
+      "deaths": 3,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 48,
+          "deaths": 2,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 111
+    },
+    {
+      "chapter": 3,
+      "policy": "agresiva",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 157,
+      "deaths": 93,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 29,
+          "deaths": 21,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 47,
+          "deaths": 3,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 25,
+          "deaths": 25,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 28,
+          "deaths": 22,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 28,
+          "deaths": 22,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 125
+    },
+    {
+      "chapter": 3,
+      "policy": "novata",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 234,
+      "deaths": 16,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 41,
+          "deaths": 9,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 44,
+          "deaths": 6,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 118
+    },
+    {
+      "chapter": 3,
+      "policy": "novata",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 67,
+      "deaths": 183,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 9,
+          "deaths": 41,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 16,
+          "deaths": 34,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 7,
+          "deaths": 43,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 19,
+          "deaths": 31,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 16,
+          "deaths": 34,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 130
+    },
+    {
+      "chapter": 4,
+      "policy": "prudente",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 217,
+      "deaths": 33,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 43,
+          "deaths": 7,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 35,
+          "deaths": 15,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 45,
+          "deaths": 5,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 45,
+          "deaths": 5,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 231
+    },
+    {
+      "chapter": 4,
+      "policy": "agresiva",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 222,
+      "deaths": 28,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 40,
+          "deaths": 10,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 43,
+          "deaths": 7,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 47,
+          "deaths": 3,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 42,
+          "deaths": 8,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 135
+    },
+    {
+      "chapter": 4,
+      "policy": "novata",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 105,
+      "deaths": 145,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 13,
+          "deaths": 37,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 30,
+          "deaths": 20,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 14,
+          "deaths": 36,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 29,
+          "deaths": 21,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 19,
+          "deaths": 31,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 133
+    },
+    {
+      "chapter": 4,
+      "policy": "sin_equipo",
+      "oath": "normal",
+      "postCampaign": false,
+      "wins": 0,
+      "deaths": 250,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 235
+    },
+    {
+      "chapter": 4,
+      "policy": "prudente",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 217,
+      "deaths": 33,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 43,
+          "deaths": 7,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 49,
+          "deaths": 1,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 35,
+          "deaths": 15,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 45,
+          "deaths": 5,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 45,
+          "deaths": 5,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 231
+    },
+    {
+      "chapter": 4,
+      "policy": "prudente",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 117,
+      "deaths": 133,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 17,
+          "deaths": 33,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 41,
+          "deaths": 9,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 20,
+          "deaths": 30,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 24,
+          "deaths": 26,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 15,
+          "deaths": 35,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 237
+    },
+    {
+      "chapter": 4,
+      "policy": "agresiva",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 222,
+      "deaths": 28,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 40,
+          "deaths": 10,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 50,
+          "deaths": 0,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 43,
+          "deaths": 7,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 47,
+          "deaths": 3,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 42,
+          "deaths": 8,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 135
+    },
+    {
+      "chapter": 4,
+      "policy": "agresiva",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 127,
+      "deaths": 123,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 13,
+          "deaths": 37,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 43,
+          "deaths": 7,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 17,
+          "deaths": 33,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 30,
+          "deaths": 20,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 24,
+          "deaths": 26,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 145
+    },
+    {
+      "chapter": 4,
+      "policy": "novata",
+      "oath": "normal",
+      "postCampaign": true,
+      "wins": 105,
+      "deaths": 145,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 13,
+          "deaths": 37,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 30,
+          "deaths": 20,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 14,
+          "deaths": 36,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 29,
+          "deaths": 21,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 19,
+          "deaths": 31,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 133
+    },
+    {
+      "chapter": 4,
+      "policy": "novata",
+      "oath": "ash",
+      "postCampaign": true,
+      "wins": 18,
+      "deaths": 232,
+      "timeouts": 0,
+      "invalid": 0,
+      "byClass": {
+        "sentinel": {
+          "wins": 4,
+          "deaths": 46,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "stalker": {
+          "wins": 7,
+          "deaths": 43,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "medium": {
+          "wins": 0,
+          "deaths": 50,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "warden": {
+          "wins": 5,
+          "deaths": 45,
+          "timeouts": 0,
+          "invalid": 0
+        },
+        "alchemist": {
+          "wins": 2,
+          "deaths": 48,
+          "timeouts": 0,
+          "invalid": 0
+        }
+      },
+      "meanSteps": 138
+    }
+  ]
+}
