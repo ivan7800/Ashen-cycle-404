@@ -116,6 +116,8 @@ with sync_playwright() as pw:
  assert page.locator('.eternal-preview').count()==1
  assert page.locator('.expedition-layout').count()==1
  assert page.locator('.premium-card-art').count()>0
+ assert page.locator('.route-base').first.get_attribute('src').endswith('.png')
+ page.locator('[data-action=map-clarity]').click()
  assert page.locator('.route-base').first.get_attribute('src').startswith('assets/art/tactical/road-')
  assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
  before=page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")
@@ -350,7 +352,7 @@ with sync_playwright() as pw:
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
  page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
- assert '1.0.0-rc.6.1' in page.title()
+ assert '1.0.0-rc.8' in page.title()
  page.locator('#seed').fill('4294967295')
  page.locator('.settlement-plot[data-id=archive]').click()
  assert page.locator('#seed').input_value()=='4294967295'
@@ -363,7 +365,7 @@ with sync_playwright() as pw:
  page.evaluate('navigator.serviceWorker.ready')
  page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
  ctx.set_offline(True);page.reload();page.wait_for_selector('.board')
- assert '1.0.0-rc.6.1' in page.title()
+ assert '1.0.0-rc.8' in page.title()
  assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.seed")==4294967295
  ctx.close()
  for kind,name in [('memory','La memoria del fuego'),('power','El círculo bajo custodia'),('balance','El mañana sin mapa')]:
@@ -394,6 +396,7 @@ with sync_playwright() as pw:
  page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
  # Fill a valid board using real placement rules and retain its saved state.
  page.evaluate("""async()=>{const {freshProfile,startRun,canPlace,place}=await import('./src/engine.js');const {W,H}=await import('./src/data.js');const {valid}=await import('./src/storage.js');const p=freshProfile();startRun(p,'sentinel',0,42);for(const id of ['field','field','wood','wood','rock','rock','canal','hamlet','cairn','beacon','tower','crypt','altar']){let done=false;for(let y=0;y<H&&!done;y++)for(let x=0;x<W&&!done;x++)if(canPlace(p.run,id,x,y)){p.run.hand=[id];done=place(p,0,x,y);}}p.run.hand=['field','wood','rock','canal','hamlet','beacon'];if(!valid(p))throw Error('Invalid map fixture');localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}""")
+ page.evaluate("localStorage.setItem('ashen-cycle-map-clarity','clear')")
  page.reload();page.wait_for_selector('.clarity-board')
  assert page.locator('.tile').count()==108
  assert page.locator('.map-hero-mark').count()==1
@@ -456,4 +459,24 @@ with sync_playwright() as pw:
  import base64
  (ART/'pixel-forge-contact-sheet.png').write_bytes(base64.b64decode(result['png']))
  print('Pixel Forge: 74 independent SVG decodes at 64px, map/hand integration, previous modes and offline PASS')
+ browser.close()
+
+# Definitive layout: test actual viewport, not only horizontal overflow.
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ ctx=browser.new_context(viewport={'width':1366,'height':768},reduced_motion='reduce')
+ page=ctx.new_page();page.goto(ETERNAL_BASE);page.locator('#seed').fill('42');page.locator('[data-action=start]').click()
+ assert page.locator('.route-base').first.get_attribute('src').endswith('.png')
+ for w,h in [(2560,1440),(1920,1080),(1600,900),(1440,900),(1366,768),(1280,800),(1280,720),(1024,768)]:
+  page.set_viewport_size({'width':w,'height':h});page.evaluate('window.scrollTo(0,0)')
+  boxes=page.evaluate("""()=>Object.fromEntries(['.board','.expedition-controls','.hand','.expedition-character'].map(s=>{const r=document.querySelector(s).getBoundingClientRect();return [s,{left:r.left,top:r.top,right:r.right,bottom:r.bottom}]}))""")
+  assert all(b['top']>=0 and b['left']>=0 and b['bottom']<=h+1 and b['right']<=w+1 for b in boxes.values()),(w,h,boxes)
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+  page.screenshot(path=str(ART/('definitive-'+str(w)+'x'+str(h)+'.png')),full_page=False)
+ for w,h in [(390,844),(844,390)]:
+  page.set_viewport_size({'width':w,'height':h});assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+  page.screenshot(path=str(ART/('definitive-'+str(w)+'x'+str(h)+'.png')),full_page=True)
+ page.set_viewport_size({'width':1280,'height':800});page.locator('[data-action=card]').first.click();page.locator('.tile.legal').first.click();assert page.locator('.card').count()==4
+ page.locator('[data-action=map-clarity]').click();assert page.locator('.clarity-board').count()==1
+ page.locator('[data-action=layout-reset]').click();assert page.locator('.clarity-board').count()==0
  browser.close()
