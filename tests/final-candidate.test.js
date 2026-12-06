@@ -34,8 +34,8 @@ test('warden retaliation stops a wing from striking again after being killed',()
 });
 test('catalog IDs and narrative branches resolve, legacy save version stays at one',()=>{
  assert.equal(Object.keys(classes).length,5);assert.equal(Object.keys(cards).length,31);
- assert.equal(Object.keys(enemies).length,15);assert.equal(Object.values(enemies).filter(e=>e.boss).length,4);
- assert.equal(Object.keys(legendaries).length,5);assert.equal(Object.keys(encounters).length,12);assert.equal(Object.keys(endings).length,3);
+ assert.equal(Object.keys(enemies).length,19);assert.equal(Object.values(enemies).filter(e=>e.boss).length,4);
+ assert.equal(Object.keys(legendaries).length,5);assert.equal(Object.keys(encounters).length,12);assert.equal(Object.keys(endings).length,5);
  for(const ch of chapters)assert.ok(enemies[ch.boss].boss);
  for(const card of Object.values(cards))if(card.spawn)assert.ok(enemies[card.spawn]&&!enemies[card.spawn].boss);
  const p=freshProfile();startRun(p,'sentinel',0,42);assert.equal(p.version,1);assert.deepEqual(importSave(JSON.stringify(p)),p);

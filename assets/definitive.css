@@ -1,0 +1,251 @@
+/* Grimdark Definitive candidate: layout and interface only; original raster assets retained. */
+body:not(.high-contrast){--gold:#e5c28a;--ink:#f0e2cd;--muted:#c0b5a5;--line:#66533e;background:radial-gradient(ellipse at 42% 0,#30251d 0,transparent 58%),#0e1114}
+body:not(.high-contrast) header{background:linear-gradient(180deg,#30251d,#171515);border-bottom:1px solid #9a7951}
+body:not(.high-contrast) .panel:not(.hero):not(.battle){border:1px solid #92714d;border-radius:4px;background:linear-gradient(155deg,#29251f,#151719 72%);box-shadow:inset 0 0 0 2px #191412,0 5px 16px #0005}
+body:not(.high-contrast) button:not(.tile):not(.settlement-plot):not(.card){background:linear-gradient(180deg,#443527,#25231f);border-color:#a0835b;color:#f3e5cd}
+body:not(.high-contrast) button.primary:not(.tile){background:linear-gradient(180deg,#a17a44,#624425);border-color:#e0bb83;color:#fff4db}
+body:not(.high-contrast) button.danger{border-color:#ae6c62;color:#f6b8aa}
+body:not(.high-contrast) button.active,body:not(.high-contrast) button[aria-pressed=true]:not(.tile):not(.settlement-plot){border-color:#eed19c;box-shadow:inset 0 0 0 1px #be9b66;color:#fff3d8}
+body:not(.high-contrast) button:focus-visible{outline:2px solid #ffe3a7;outline-offset:2px}
+body:not(.high-contrast) .hero{border-color:#b18b5d}
+body.expedition-active .expedition-controls button{white-space:nowrap}
+body.expedition-active .expedition-sidebar,body.expedition-active .expedition-stage{min-width:0}
+body.expedition-active .art-tools{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+body.expedition-active .art-tools button{font-size:11px;padding:4px 7px;min-height:26px}
+body.expedition-active .art-caption{display:none}
+body.expedition-active .now-playing{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.expedition-active .card-context{min-height:1.35em}
+body.expedition-active .expedition-landscape .formation-panel{margin:4px 0}
+body.expedition-active .expedition-sidebar .synergy-recipes{grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr))}
+@media(min-width:1000px) and (min-height:620px){
+ body.expedition-active:not(.large-text) header{max-width:none;padding:6px 16px;min-height:52px;gap:8px;flex-wrap:nowrap}
+ body.expedition-active:not(.large-text) .brand img{width:36px;height:36px}
+ body.expedition-active:not(.large-text) .brand h1{font-size:21px;letter-spacing:1.8px}
+ body.expedition-active:not(.large-text) .brand small{font-size:9px;letter-spacing:1.3px}
+ body.expedition-active:not(.large-text) header nav{gap:4px;flex-wrap:nowrap}
+ body.expedition-active:not(.large-text) header nav button{padding:5px 9px;font-size:13px}
+ body.expedition-active:not(.large-text) main{max-width:none;padding:8px 12px}
+ body.expedition-active:not(.large-text) footer{display:none}
+ body.expedition-active:not(.large-text) .expedition-layout,body.expedition-active.eternal-ui:not(.large-text) .expedition-layout{grid-template-columns:minmax(0,1fr) clamp(265px,27vw,420px);gap:10px;align-items:start}
+ body.expedition-active:not(.large-text) .expedition-stage{gap:6px}
+ body.expedition-active:not(.large-text) .expedition-map,body.expedition-active.eternal-ui:not(.large-text) .expedition-map{display:block;padding:6px}
+ body.expedition-active:not(.large-text) .expedition-command,body.expedition-active.eternal-ui:not(.large-text) .expedition-command{display:grid;grid-template-columns:1fr;gap:3px;padding:0 0 4px;min-height:0;border:0}
+ body.expedition-active:not(.large-text) .cycle-hud,body.expedition-active.eternal-ui:not(.large-text) .cycle-hud{display:flex;align-items:center;justify-content:flex-start;gap:5px;flex-wrap:wrap;padding:0 0 3px}
+ body.expedition-active .cycle-hud h3{margin:0;font-size:15px}
+ body.expedition-active .cycle-hud .resource{font-size:11px;padding:3px 5px}
+ body.expedition-active:not(.large-text) .expedition-controls,body.expedition-active.eternal-ui:not(.large-text) .expedition-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:4px;margin:2px 0}
+ body.expedition-active:not(.large-text) .expedition-controls button,body.expedition-active.eternal-ui:not(.large-text) .expedition-controls button{flex:0 0 auto;min-height:29px;font-size:12px;padding:4px 7px;grid-column:auto}
+ body.expedition-active .expedition-command>.divider{display:none}
+ body.expedition-active .expedition-command .meter-label{font-size:11px}
+ body.expedition-active .expedition-command progress{height:5px}
+ body.expedition-active:not(.large-text) .expedition-map .board,body.expedition-active.eternal-ui:not(.large-text) .expedition-map .board{width:min(100%,1240px,max(240px,calc((100dvh - 360px) * 1.33333)));max-width:100%;margin:0 auto;min-width:0;border-width:3px;padding:2px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-map .map-scroll.map-zoomed .board{min-width:850px;max-width:none;width:100%;margin:0}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-map .art-tools,body.expedition-active .art-tools{margin:3px 0;justify-content:center;flex-wrap:wrap}
+ body.expedition-active .map-legend{font-size:10px;gap:3px;margin:2px 0}
+ body.expedition-active .map-inspector{font-size:11px;max-height:2.9em;overflow:auto}
+ body.expedition-active:not(.large-text) .expedition-hand{padding:6px}
+ body.expedition-active .hand-title{margin:0 0 4px}
+ body.expedition-active .hand-title button{font-size:12px;padding:4px 8px}
+ body.expedition-active:not(.large-text) .expedition-hand .hand,body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .hand{display:flex;overflow-x:auto;gap:4px;scrollbar-width:thin;padding:2px;max-width:100%;overscroll-behavior-x:contain}
+ body.expedition-active:not(.large-text) .expedition-hand .card,body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .card{min-height:77px;flex:0 0 clamp(80px,8vw,112px);padding:3px;gap:1px}
+ body.expedition-active:not(.large-text) .expedition-hand .card img,body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .premium-card-art{height:42px;width:100%;object-fit:contain;display:block}
+ body.expedition-active .expedition-hand .card b{font-size:11px;line-height:1.15;padding:1px}
+ body.expedition-active .expedition-hand .card small{font-size:9px;padding:0}
+ body.expedition-active .card-context{font:12px/1.3 system-ui,sans-serif;max-height:2.7em;overflow:auto;margin:3px 0 0}
+ body.expedition-active:not(.large-text) .expedition-sidebar{max-height:calc(100dvh - 70px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;gap:6px;padding:0 3px 4px 0}
+ body.expedition-active:not(.large-text) .expedition-sidebar>.panel{padding:8px}
+ body.expedition-active .expedition-sidebar .hero-portrait{width:42px;height:42px}
+ body.expedition-active .expedition-sidebar .statgrid{gap:3px;font-size:12px}
+ body.expedition-active .expedition-sidebar .arena{min-height:80px;gap:4px;padding:3px}
+ body.expedition-active .expedition-sidebar .combat-sprite{width:clamp(50px,7vw,100px)}
+ body.expedition-active .expedition-sidebar .boss-arena .enemy-fighter .combat-sprite{width:clamp(60px,8vw,112px)}
+ body.expedition-active .expedition-sidebar .arena .fighter>b{font-size:12px}
+ body.expedition-active .expedition-sidebar .battle-events{max-height:76px;overflow:auto}
+ body.expedition-active .expedition-sidebar .battle .row{gap:3px}
+ body.expedition-active .expedition-sidebar .battle .row button{font-size:10px;padding:3px 5px}
+}
+@media(max-width:999px), (max-height:619px){
+ body.expedition-active .expedition-layout,body.expedition-active.eternal-ui:not(.large-text) .expedition-layout{grid-template-columns:minmax(0,1fr)}
+ body.expedition-active .expedition-map,body.expedition-active.eternal-ui:not(.large-text) .expedition-map{display:block}
+ body.expedition-active .expedition-map .board,body.expedition-active.eternal-ui:not(.large-text) .expedition-map .board{width:min(100%,850px);max-width:100%;min-width:0}
+ body.expedition-active.eternal-ui .expedition-map .map-scroll.map-zoomed .board{min-width:850px;max-width:none;width:100%}
+ body.expedition-active .expedition-hand .hand{display:flex;overflow-x:auto;gap:5px;max-width:100%;padding:2px}
+ body.expedition-active .expedition-hand .card{flex:0 0 96px}
+ body.expedition-active .expedition-sidebar{max-height:none;overflow:visible}
+}
+@media(prefers-reduced-motion:no-preference){body:not(.low-motion) button:not(.tile){transition:background .15s,border-color .15s,box-shadow .15s}}
+
+/* Measured fit: the board gets the remaining height after real controls and hand. */
+[hidden]{display:none!important}
+.management-tabs{display:flex;flex-wrap:wrap;gap:4px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+.management-tabs button{font:13px/1.2 system-ui,sans-serif;min-height:32px;padding:5px 8px}
+.management-tabs [aria-selected=true]{border-color:#f1d59d;color:#fff4d8;background:#5b432d!important}
+.management-page{border:0!important;box-shadow:none!important;margin:0;padding:8px 0!important;background:transparent!important;min-height:0;overflow:auto;overscroll-behavior:contain}
+.management-page .scroll{max-height:none;overflow:visible}
+.management-page .equipment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.management-page .equipment-title b{font-size:13px}
+.encounter-drawer{border:1px solid var(--line);padding:7px;background:#1a1815}
+.encounter-drawer summary{cursor:pointer;font-size:13px;color:var(--gold)}
+.field-vitals{display:none}
+.weather-hud{font:12px/1.4 system-ui,sans-serif;color:var(--muted)}
+body.expedition-active .map-inspector{margin:3px 0 0;min-height:19px}
+body.expedition-active .expedition-map .board,body.expedition-active.eternal-ui:not(.large-text) .expedition-map .board{width:min(100%,var(--board-fit,600px));max-width:100%;min-width:0;margin-inline:auto;aspect-ratio:4/3}
+body.expedition-active .expedition-hand .hand,body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .hand{display:flex;overflow-x:auto;gap:5px;padding:3px;scrollbar-width:thin}
+body.expedition-active .expedition-hand .card,body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .card{min-height:93px;flex:0 0 104px;padding:4px;gap:2px}
+body.expedition-active .expedition-hand .card img,body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .premium-card-art{height:52px;width:100%;object-fit:contain;display:block}
+body.expedition-active .expedition-hand .card b{font:600 12px/1.1 system-ui,sans-serif;white-space:normal}
+body.expedition-active .expedition-hand .card small{font:10px/1.1 system-ui,sans-serif}
+body.expedition-active .expedition-controls button{min-height:32px!important;font:13px/1.2 system-ui,sans-serif!important;padding:5px 8px!important}
+body.expedition-active .art-tools button{min-height:30px;font:12px/1.2 system-ui,sans-serif;padding:4px 7px}
+body.expedition-active .card-context{font:13px/1.3 system-ui,sans-serif}
+body.expedition-active .expedition-landscape .formation-panel{max-height:none}
+body.expedition-active .map-legend{font:11px/1.2 system-ui,sans-serif;min-height:14px}
+body.expedition-active .expedition-sidebar .hero-portrait{height:36px;width:36px}
+body.expedition-active .expedition-sidebar .statgrid{font:12px/1.25 system-ui,sans-serif}
+body.expedition-active .expedition-character .divider{margin:5px 0}
+body.expedition-active .expedition-character .help{margin:4px 0}
+body.expedition-active .expedition-character h3{margin:0;font-size:15px}
+body.expedition-active .expedition-sidebar .battle .row button{font:11px/1.2 system-ui,sans-serif;min-height:26px}
+body.expedition-active .expedition-sidebar .arena .fighter>b{font:600 12px/1.2 system-ui,sans-serif}
+body.expedition-active .expedition-sidebar .battle h3{font-size:15px;margin:0}
+body.expedition-active .expedition-sidebar .arena{min-height:75px}
+body.expedition-active .expedition-sidebar .battle-events{max-height:48px;min-height:22px;overflow:auto;padding-top:4px}
+body.expedition-active .expedition-sidebar .arena-cues{padding:3px;font-size:12px}
+body.expedition-active .expedition-sidebar .guardian-cue{padding:4px}
+body.expedition-active .expedition-sidebar .guardian-cue strong{font-size:12px}
+@media(min-width:620px) and (min-height:480px){
+ body.expedition-active header{padding:5px 12px;min-height:50px;flex-wrap:nowrap;gap:8px}
+ body.expedition-active .brand h1{font-size:21px}
+ body.expedition-active .brand small{font-size:10px}
+ body.expedition-active .brand img{width:36px;height:36px}
+ body.expedition-active main{max-width:none;padding:7px 10px}
+ body.expedition-active footer{display:none}
+ body.expedition-active .expedition-layout,body.expedition-active.eternal-ui:not(.large-text) .expedition-layout{grid-template-columns:minmax(0,1fr) clamp(285px,28vw,420px);gap:9px;align-items:start}
+ body.expedition-active .expedition-stage{gap:7px}
+ body.expedition-active .expedition-map,body.expedition-active.eternal-ui:not(.large-text) .expedition-map{display:block;padding:6px;min-height:0}
+ body.expedition-active .expedition-command,body.expedition-active.eternal-ui:not(.large-text) .expedition-command{display:block;padding:0 0 4px;min-height:0;border:0}
+ body.expedition-active .cycle-hud,body.expedition-active.eternal-ui:not(.large-text) .cycle-hud{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:0;padding:0}
+ body.expedition-active .cycle-hud h3{font-size:15px;margin:0}
+ body.expedition-active .cycle-hud .resource{font-size:11px;padding:3px 5px}
+ body.expedition-active .expedition-controls,body.expedition-active.eternal-ui:not(.large-text) .expedition-controls{display:flex;flex-wrap:wrap;gap:4px;margin:3px 0}
+ body.expedition-active .expedition-controls button{flex:0 0 auto;grid-column:auto}
+ body.expedition-active .expedition-command>.divider{display:none}
+ body.expedition-active .expedition-command .meter-label{font-size:12px}
+ body.expedition-active .expedition-command progress{height:6px}
+ body.expedition-active .expedition-hand{padding:6px}
+ body.expedition-active .hand-title{margin:0 0 3px}
+ body.expedition-active .hand-title h3{margin:0;font-size:15px}
+ body.expedition-active .hand-title button{min-height:30px;font:12px/1.2 system-ui,sans-serif;padding:4px 8px}
+ body.expedition-active .expedition-sidebar{height:calc(100dvh - 65px);max-height:calc(100dvh - 65px);display:flex;flex-direction:column;overflow:visible;gap:6px;padding:0;min-height:0}
+ body.expedition-active .expedition-sidebar>.panel{padding:7px;flex:none}
+ body.expedition-active .expedition-sidebar>.management{flex:1;min-height:80px;overflow:auto}
+ body.expedition-active .expedition-character .resource{font:11px/1.2 system-ui,sans-serif;padding:3px}
+ body.expedition-active .expedition-map .map-scroll.map-zoomed .board{width:850px;min-width:850px;max-width:none}
+ body.expedition-active .map-scroll.map-zoomed{max-height:calc(var(--board-fit,600px) * .75);overflow:auto}
+ body.expedition-active.large-text .expedition-sidebar{overflow:auto}
+}
+@media(max-width:619px),(max-height:479px){
+ body.expedition-active header{padding:5px 8px;gap:5px}
+ body.expedition-active .brand img{width:28px;height:28px}
+ body.expedition-active .brand h1{font-size:18px;margin:0}
+ body.expedition-active .brand small{display:none}
+ body.expedition-active nav{gap:4px}
+ body.expedition-active nav button{min-height:32px;font-size:12px;padding:5px 7px}
+ body.expedition-active main{padding:6px}
+ body.expedition-active .expedition-layout,body.expedition-active.eternal-ui:not(.large-text) .expedition-layout{grid-template-columns:minmax(0,1fr);gap:7px}
+ body.expedition-active .expedition-map,body.expedition-active.eternal-ui:not(.large-text) .expedition-map{display:block;padding:5px}
+ body.expedition-active .expedition-command,body.expedition-active.eternal-ui:not(.large-text) .expedition-command{display:block;padding:0;border:0;min-height:0}
+ body.expedition-active .expedition-command>.divider{display:none}
+ body.expedition-active .cycle-hud{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+ body.expedition-active .cycle-hud h3{font-size:14px;margin:0}
+ body.expedition-active .expedition-seed,body.expedition-active .region-label{display:none}
+ body.expedition-active .expedition-controls{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}
+ body.expedition-active .expedition-controls button{flex:0 0 auto;grid-column:auto}
+ body.expedition-active .field-vitals{display:flex;align-items:center;gap:5px;font:11px/1.3 system-ui,sans-serif}
+ body.expedition-active .field-vitals>div{flex:1}
+ body.expedition-active .field-vitals .meter-label{font-size:12px}
+ body.expedition-active .expedition-hand{padding:5px}
+ body.expedition-active .hand-title{margin:0 0 2px}
+ body.expedition-active .hand-title h3{font-size:15px;margin:0}
+ body.expedition-active .card-context{margin:3px 0;max-height:2.7em;overflow:auto}
+ body.expedition-active .expedition-stage{gap:5px}
+ body.expedition-active .expedition-sidebar{max-height:none;height:auto;overflow:visible}
+ body.expedition-active .expedition-map .map-scroll.map-zoomed .board{width:850px;min-width:850px;max-width:none}
+ body.expedition-active .map-scroll.map-zoomed{max-height:55dvh;overflow:auto}
+ body.expedition-active footer{display:none}
+}
+/* Atmospheric effects are overlays; neither terrain art nor gameplay timing is replaced. */
+body:not(.low-motion):not(.high-contrast) .board:not(.clarity-board).weather-fog::after{background:linear-gradient(125deg,transparent 15%,#bdc9c315 48%,transparent 80%);pointer-events:none}
+body:not(.high-contrast) .board.corruption-3{border-color:#a380be;box-shadow:0 0 18px #9865b128}
+@media(prefers-reduced-motion:no-preference){body:not(.low-motion) .management-tabs button:hover{box-shadow:inset 0 -2px #e6bb76}}
+body.expedition-active.eternal-ui:not(.large-text) .expedition-character .hero-portrait{height:44px;width:44px}
+body.expedition-active.eternal-ui .expedition-character .expedition-hero-head h3{font-size:15px}
+body.expedition-active .art-tools{justify-content:center!important;margin:3px 0!important;gap:4px}
+body.expedition-active .now-playing,body.expedition-active .atmosphere-legend{display:none}
+body.expedition-active .board:not(.clarity-board) .hero-tile .unit{filter:brightness(1.3) drop-shadow(1px 0 #f6d58d) drop-shadow(-1px 0 #f6d58d);z-index:4}
+body.expedition-active .board:not(.clarity-board) .tile[data-occupied=true] .unit{filter:brightness(1.2) drop-shadow(0 1px #e0b0b0);z-index:3}
+body.expedition-active .board:not(.clarity-board) .map-hero-mark{font-size:10px;z-index:5}
+body.expedition-active .board:not(.clarity-board) .map-enemy-mark{font-size:9px;z-index:5}
+body.expedition-active .expedition-sidebar .equipment-icon{max-width:40px;max-height:40px}
+@media(max-width:619px),(max-height:479px){
+ body.expedition-active .cycle-hud .region-label{display:none}
+ body.expedition-active .hand-title button{font:12px/1.2 system-ui,sans-serif;min-height:28px;padding:4px 6px}
+ body.expedition-active .expedition-hand .card,body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .card{min-height:93px}
+}
+@media(min-width:620px) and (min-height:480px){
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-stage{gap:6px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-hand{padding:5px}
+ body.expedition-active.eternal-ui:not(.large-text) .hand-title{margin:0 0 2px}
+ body.expedition-active.eternal-ui:not(.large-text) .hand-title h3{margin:0;font-size:15px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .card{min-height:90px;flex:0 0 104px;padding:3px;gap:1px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .card img{height:48px}
+ body.expedition-active.eternal-ui:not(.large-text) .card-context{margin:3px 0 0;font:13px/1.3 system-ui,sans-serif;max-height:2.6em}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .hero-portrait{height:40px;width:40px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .expedition-hero-head h3{font-size:14px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .statgrid{font:12px/1.2 system-ui,sans-serif;gap:3px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .resource{font:11px/1.1 system-ui,sans-serif;padding:3px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .combat-sprite,body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .boss-arena .enemy-fighter .combat-sprite{width:64px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .arena{min-height:72px;padding:3px;gap:4px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .battle .row{gap:3px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .battle .row button{font:11px/1.2 system-ui,sans-serif;min-height:24px;padding:3px}
+}
+.view-options{margin:3px 0}
+.view-options summary{font:12px/1.25 system-ui,sans-serif;cursor:pointer;min-height:20px;color:var(--gold);text-align:center}
+.view-options[open] summary{font-size:11px;min-height:16px}
+.view-options:focus-within{outline:1px solid var(--gold);outline-offset:1px}
+.retreat-actions{position:relative}
+.retreat-actions summary{cursor:pointer;min-height:32px;padding:6px 9px;border:1px solid #a0835b;border-radius:3px;font:13px/1.2 system-ui,sans-serif;background:#31271f;color:#f3e5cd}
+.retreat-actions>div{position:absolute;top:100%;right:0;z-index:20;padding:7px;display:grid;gap:6px;border:1px solid var(--gold);background:#191714;box-shadow:0 6px 18px #000b}
+@media(min-width:620px) and (max-height:650px){
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .card{min-height:78px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .card .premium-card-art{height:36px}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-hand .card small{display:none}
+ body.expedition-active .expedition-hand .card b{font-size:12px;min-height:26px}
+ body.expedition-active .expedition-hand .hand{padding:2px}
+ body.expedition-active .weather-hud{font-size:11px}
+}
+
+@media(min-width:620px) and (max-width:999px){body.expedition-active .cycle-hud .region-label,body.expedition-active .cycle-hud .expedition-seed{display:none}}
+@media(min-width:620px) and (max-width:999px){
+ body.expedition-active.eternal-ui:not(.large-text) header{min-height:44px;padding:4px 8px;gap:4px;flex-wrap:nowrap}
+ body.expedition-active.eternal-ui:not(.large-text) .brand{gap:5px}
+ body.expedition-active.eternal-ui:not(.large-text) .brand small{display:none}
+ body.expedition-active.eternal-ui:not(.large-text) .brand h1{font-size:16px;letter-spacing:1px;white-space:nowrap}
+ body.expedition-active.eternal-ui:not(.large-text) .brand img{width:26px;height:26px}
+ body.expedition-active.eternal-ui:not(.large-text) header nav{gap:3px;flex-wrap:nowrap}
+ body.expedition-active.eternal-ui:not(.large-text) header nav button{min-height:30px;font:12px/1.2 system-ui,sans-serif;padding:4px 6px}
+}
+@media(min-width:620px) and (max-height:650px){
+ body.expedition-active .expedition-character .meters>div:nth-child(2),body.expedition-active .expedition-character .statgrid span:nth-child(n+3),body.expedition-active .expedition-character .row,body.expedition-active .expedition-character .divider{display:none}
+ body.expedition-active .expedition-character .statgrid span{padding:4px}
+ body.expedition-active .expedition-character .meters{margin:5px 0;gap:4px}
+ body.expedition-active .expedition-sidebar .battle .row button{max-width:48%;font-size:10px}
+}
+@media(min-width:620px){
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .combat-sprite,body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .boss-arena .enemy-fighter .combat-sprite{width:64px;height:64px;max-width:100%}
+ body.expedition-active.eternal-ui:not(.large-text) .expedition-sidebar .arena .fighter .combat-sprite img{height:100%}
+}
+.combat-display summary{cursor:pointer;font:11px/1.3 system-ui,sans-serif;color:var(--gold)}
+.combat-display>div{display:flex;flex-wrap:wrap;gap:3px;padding:4px 0}
+body.expedition-active .battle>.row>small{font-size:11px}
+body.expedition-active.eternal-ui .battle.eternal-arena .arena-cues .guardian-cue{padding:4px 6px}

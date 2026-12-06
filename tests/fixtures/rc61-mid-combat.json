@@ -1,0 +1,333 @@
+{
+  "version": 1,
+  "bank": {
+    "wood": 6,
+    "stone": 5,
+    "food": 4,
+    "essence": 0
+  },
+  "buildings": {
+    "archive": 1,
+    "forge": 1
+  },
+  "unlocked": 0,
+  "wins": [],
+  "history": [],
+  "seen": [
+    "bone"
+  ],
+  "stats": {
+    "runs": 1,
+    "kills": 0,
+    "bosses": 0
+  },
+  "deck": [
+    "cairn",
+    "mire",
+    "hamlet",
+    "grove",
+    "crossing",
+    "altar",
+    "ruins",
+    "thorn",
+    "crypt",
+    "beacon",
+    "ward",
+    "market",
+    "nest",
+    "tower",
+    "field",
+    "rock",
+    "wood",
+    "canal",
+    "desert",
+    "erase"
+  ],
+  "settings": {
+    "sound": false,
+    "music": false,
+    "volume": 0.45,
+    "speed": 1,
+    "autoPause": true
+  },
+  "run": {
+    "seed": 42,
+    "rng": 1703683461,
+    "classId": "medium",
+    "chapter": 0,
+    "deck": [
+      "cairn",
+      "mire",
+      "hamlet",
+      "grove",
+      "crossing",
+      "altar",
+      "ruins",
+      "thorn",
+      "crypt",
+      "beacon",
+      "ward",
+      "market",
+      "nest",
+      "tower",
+      "field",
+      "rock",
+      "wood",
+      "canal",
+      "desert",
+      "erase"
+    ],
+    "path": [
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "tiles": {
+      "0,0": "rock"
+    },
+    "mobs": {
+      "4": [
+        "shade"
+      ],
+      "11": [
+        "shade"
+      ],
+      "18": [
+        "shade"
+      ],
+      "25": [
+        "shade"
+      ],
+      "32": [
+        "shade"
+      ],
+      "39": [
+        "shade"
+      ]
+    },
+    "pos": 0,
+    "lap": 1,
+    "day": 1,
+    "steps": 0,
+    "hp": 95,
+    "potions": 2,
+    "poison": 0,
+    "hand": [],
+    "inventory": [],
+    "equipment": {
+      "boots": {
+        "id": 1,
+        "slot": "boots",
+        "rarity": 1,
+        "level": 1,
+        "stats": {
+          "evade": 0.054,
+          "armor": 2
+        }
+      }
+    },
+    "resources": {
+      "wood": 0,
+      "stone": 1,
+      "food": 0,
+      "essence": 0
+    },
+    "xp": 0,
+    "level": 1,
+    "traits": [],
+    "choices": [],
+    "pressure": 1,
+    "bossReady": false,
+    "battle": {
+      "enemies": [
+        {
+          "id": "bone",
+          "hp": 26,
+          "max": 26,
+          "atk": 8,
+          "armor": 2
+        }
+      ],
+      "round": 0,
+      "echo": 21,
+      "events": [],
+      "boss": false
+    },
+    "paused": true,
+    "retreat": false,
+    "kills": 0,
+    "log": [
+      {
+        "text": "La campana ha sonado sin campanero. Alrededor del fuego solo queda un camino.",
+        "type": "info"
+      },
+      {
+        "text": "Construido: Peñasco",
+        "type": "info"
+      },
+      {
+        "text": "Encuentro: Huesudo",
+        "type": "combat"
+      }
+    ],
+    "nextId": 2,
+    "finished": false
+  }
+}

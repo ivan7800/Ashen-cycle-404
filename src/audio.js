@@ -72,10 +72,11 @@ export function scoreStep(scene,index){
 export const effects={
  place:[[55,'triangle',.17,0],[79,'sine',.22,.07]], potion:[[60,'sine',.16,0],[67,'sine',.19,.06],[76,'sine',.24,.12]],
  pause:[[45,'triangle',.12,0]], equip:[[66,'triangle',.09,0],[73,'sine',.15,.06]], salvage:[[40,'triangle',.12,0]], trait:[[64,'sine',.18,0],[71,'triangle',.21,.08],[76,'sine',.25,.16]],
+ curse:[[49,'triangle',.24,0],[37,'sine',.32,.06]], roots:[[55,'sine',.18,0],[62,'triangle',.24,.08]],
  hit:[[43,'triangle',.10,0]], hurt:[[35,'sawtooth',.09,0]], critical:[[79,'triangle',.12,0],[86,'sine',.16,.045]], poison:[[54,'sawtooth',.14,0]], echo:[[64,'sine',.22,0],[71,'sine',.23,.05]],
  encounter:[[36,'triangle',.25,0],[43,'triangle',.25,.10]], boss:[[28,'triangle',.40,0],[35,'sine',.44,.15]], win:[[60,'triangle',.14,0],[64,'triangle',.14,.11],[67,'triangle',.22,.22]], death:[[45,'sine',.40,0],[40,'triangle',.36,.18]], step:[[32,'triangle',.055,0]]
 };
-export function roundEffect(events){if(events.some(x=>/Crítico/.test(x)))return 'critical';if(events.some(x=>/Herida/.test(x)))return 'hurt';if(events.some(x=>/veneno/i.test(x)))return 'poison';if(events.some(x=>/Eco|Alquimia/.test(x)))return 'echo';return 'hit';}
+export function roundEffect(events){if(events.some(x=>/Crítico/.test(x)))return 'critical';if(events.some(x=>/Maldición/.test(x)))return 'curse';if(events.some(x=>/Raíces:/.test(x)))return 'roots';if(events.some(x=>/Herida/.test(x)))return 'hurt';if(events.some(x=>/veneno/i.test(x)))return 'poison';if(events.some(x=>/Eco|Alquimia/.test(x)))return 'echo';return 'hit';}
 export class AshAudio{
  constructor(makeContext=()=>new (globalThis.AudioContext||globalThis.webkitAudioContext)()){
   this.makeContext=makeContext;this.ctx=null;this.timer=null;this.scene='camp';this.index=0;this.next=0;

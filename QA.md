@@ -1,3 +1,22 @@
+# QA actual · Grimdark Definitive RC8
+
+- Base inspeccionada: `d2b309a49d6c332b864c7a2bd819aeac5c3f4b02`. PR #17/#19 abiertas al inspeccionar; cambios recuperados selectivamente. Copia de seguridad remota creada antes de editar.
+- 121 pruebas Node locales. Se conservan las regresiones anteriores; se actualizan únicamente las expectativas de catálogo/caché que aumentan con el contenido.
+- Suite HTTP Chromium: campamento, marchar, colocar, descartar, batalla, equipo, mandos simulados, audio Web Audio, foco, persistencia, PWA offline, cuatro guardianes y tres finales originales. Sin errores JS ni HTTP en los recorridos instrumentados.
+- Matriz local: Chromium y Firefox, ocho resoluciones × tres escalas CSS = 48 combinaciones. Mano de diez cartas, inventario de doce objetos, oclusión, geometría, pestañas, redimensionado, corrupción, reliquias, tres adversarios, cuatro guardianes y los dos nuevos epílogos. Las escalas equivalen al viewport CSS del zoom de navegador; no se ha pulsado Ctrl+plus en un navegador físico.
+- WebKit no puede arrancar localmente por bibliotecas antiguas ausentes. Quality instala sus dependencias en Ubuntu 24.04 y exige los tres navegadores: no se configura esa excepción en CI.
+- 10.000 expediciones deterministas: 7.457 victorias, 2.543 muertes, cero estados inválidos y cero timeouts; 80.900 ms en este entorno. Cinco clases, cuatro capítulos, distintas políticas y progresión sintética; no son 10.000 partidas humanas.
+- 1.000 expediciones adicionales: Fractura 359 victorias/141 muertes; ciclo sin fin 172 retiradas/328 muertes; cero inválidos/timeouts, 17.296 ms. La política del ciclo sin fin programa retirada a partir de la vuelta diez.
+- Medición sintética de 80 acciones de velocidad con render y guardado: Chromium mediana 13,8 ms / P95 24,3 ms; Firefox 18 / 21 ms. Mide el manejador completo en este entorno, no FPS, GPU física ni fluidez real a 144 Hz.
+- Guardado RC6.1 real de motor en combate importado y continuado sin migración; nueva copia previa a RC8, pruebas de contaminación de prototipos, datos inválidos, identificadores duplicados y límite del asignador.
+- Se preservan exactamente los 203 PNG del catálogo. Capturas inspeccionadas de tablero avanzado y guardián; la recuperación rasterizada no constituye aprobación artística del propietario.
+
+Evidencia: [matriz](docs/ACCEPTANCE-MATRIX.md), [datos](docs/qa/), [informe JSON](QA-REPORT.json). Las ejecuciones remotas generan además el artefacto `visual-qa`; consultar el resultado del commit publicado antes de afirmar CI o Pages correctos.
+
+Quedan: aceptación artística, escucha humana, partida completa, mandos/Steam Deck físicos, GPU integrada/8 GB, accesibilidad manual y ampliaciones de contenido de la matriz. RC8 no es GOLD.
+
+## Registro histórico previo a RC8
+
 # Registro de QA · v1.0.0-rc.1
 
 ## Release Candidate 1

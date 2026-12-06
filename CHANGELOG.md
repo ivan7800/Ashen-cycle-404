@@ -1,3 +1,16 @@
+# RC8 · Grimdark Definitive Edition
+
+- Integra selectivamente la distribución de #19 y las cuatro criaturas de #17, conservando el CSS RC5 y todos los recursos anteriores.
+- Añade ajuste de mapa por medidas reales, gestión por pestañas, HUD compacto, inspector en modo grimdark, zoom/pantalla completa y preferencias separadas del progreso.
+- Fractura opcional: corrupción con grados y recompensas, ofrendas, purificación, seis climas deterministas, tres reliquias de coste/beneficio y dos epílogos adicionales.
+- Ciclo sin fin desbloqueado tras campaña: guardianes cada tres vueltas, dificultad acotada y salvaguarda de duración.
+- Cuatro recetas secretas y descubrimientos persistentes; se mantienen las cuatro anteriores y las cuatro formaciones.
+- Conserva formato de guardado v1, añade copia previa a RC8, rechaza propiedades peligrosas y objetos duplicados; el generador de botín evita colisiones de identificadores.
+- Quality exige Node, smoke HTTP, geometría e interacción en Chromium/Firefox/WebKit y 11.000 simulaciones reproducibles antes de Pages.
+- No se añaden las dos clases ni los dos capítulos propuestos; ver matriz completa. La aceptación artística y física siguen pendientes.
+
+---
+
 # Changelog
 
 ## 1.0.0-rc.1 — Release Candidate

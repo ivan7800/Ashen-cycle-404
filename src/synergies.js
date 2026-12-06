@@ -7,7 +7,12 @@ export const recipes=Object.freeze({
  vein:Object.freeze({name:'Veta de rescoldo',anchor:'rock',supports:Object.freeze(['wood','canal']),description:'+1 ataque global por veta activa.',attack:1}),
  refuge:Object.freeze({name:'Refugio fértil',anchor:'hamlet',supports:Object.freeze(['field','wood']),description:'+2 víveres adicionales al atravesar el refugio.',travel:Object.freeze({food:2})}),
  sanctuary:Object.freeze({name:'Santuario del alba',anchor:'altar',supports:Object.freeze(['rock','canal']),description:'+6 vida adicional al atravesar el altar (hasta la vida máxima).',travel:Object.freeze({heal:6})}),
- trade:Object.freeze({name:'Puesto de caravanas',anchor:'crossing',supports:Object.freeze(['rock','wood']),description:'+1 madera y +1 piedra adicionales al atravesar el puesto.',travel:Object.freeze({wood:1,stone:1})})
+ trade:Object.freeze({name:'Puesto de caravanas',anchor:'crossing',supports:Object.freeze(['rock','wood']),description:'+1 madera y +1 piedra adicionales al atravesar el puesto.',travel:Object.freeze({wood:1,stone:1})}),
+ vigil:Object.freeze({name:'Vigilia del agua',anchor:'well',supports:Object.freeze(['field','canal']),description:'+4 vida al cruzar el pozo.',secret:true,hint:'El agua del alba florece donde encuentra su cauce.',travel:Object.freeze({heal:4})}),
+ graves:Object.freeze({name:'El bosque de los nombres',anchor:'cairn',supports:Object.freeze(['wood','rock']),description:'+1 esencia al cruzar el túmulo, que sigue generando huesudos.',secret:true,hint:'La piedra y la madera custodian a los que no regresan.',travel:Object.freeze({essence:1})}),
+ lens:Object.freeze({name:'El ojo sumergido',anchor:'ruins',supports:Object.freeze(['obelisk','canal']),description:'+2 esencia al cruzar las ruinas, que conservan sus apariciones.',secret:true,hint:'Una aguja refleja el cielo en las aguas junto a una ciudad rota.',travel:Object.freeze({essence:2})}),
+ marsh:Object.freeze({name:'Cosecha del ahogado',anchor:'mire',supports:Object.freeze(['orchard','wood']),description:'+2 víveres al cruzar la ciénaga; sus riesgos y penalización de curación permanecen.',secret:true,hint:'Un huerto y un bosque pueden alimentar incluso a la tierra enferma.',travel:Object.freeze({food:2})})
+
 });
 const dirs=[[0,-1],[1,0],[0,1],[-1,0]];
 const inside=(x,y)=>Number.isInteger(x)&&Number.isInteger(y)&&x>=0&&x<W&&y>=0&&y<H;

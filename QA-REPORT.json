@@ -1,187 +1,68 @@
 {
-  "edition": "Eternal Loop Art Preview 19",
-  "base": "Art Preview 18",
-  "assets": 203,
-  "cache_paths": 361,
-  "animated_units": 20,
-  "total_raster_animation_frames": 80,
-  "unchanged_source_modules": [
-    "audio.js",
-    "boss-cue.js",
-    "chronicle.js",
-    "controls.js",
-    "data.js",
-    "engine.js",
-    "equipment-preview.js",
-    "storage.js",
-    "terrain.js"
-  ],
-  "modified_ui_only": true,
-  "hud_changes": [
-    "Desktop command rail",
-    "Larger central map and simultaneous first hand row at 1280x800 (six-card fixture)",
-    "Illustrated cards and selected-state ARIA",
-    "Character portrait and compact equipment grid",
-    "Responsive and high-contrast/large-text checks",
-    "Updated stale settings/version labels"
-  ],
-  "browser": {
-    "fixture": {
-      "built": {
-        "wood": [
-          [
-            4,
-            3
-          ],
-          [
-            4,
-            2
-          ],
-          [
-            3,
-            3
-          ],
-          [
-            5,
-            3
-          ],
-          [
-            4,
-            4
-          ],
-          [
-            3,
-            2
-          ]
-        ],
-        "rock": [
-          [
-            8,
-            5
-          ],
-          [
-            8,
-            4
-          ],
-          [
-            7,
-            5
-          ],
-          [
-            7,
-            4
-          ],
-          [
-            8,
-            3
-          ]
-        ],
-        "field": [
-          [
-            6,
-            2
-          ],
-          [
-            5,
-            2
-          ],
-          [
-            7,
-            2
-          ],
-          [
-            6,
-            3
-          ]
-        ],
-        "canal": [
-          [
-            4,
-            6
-          ],
-          [
-            4,
-            5
-          ],
-          [
-            3,
-            6
-          ]
-        ]
-      },
-      "formations": [
-        {
-          "id": "wood",
-          "cells": [
-            "3,2",
-            "4,2",
-            "3,3",
-            "4,3",
-            "5,3",
-            "4,4"
-          ]
-        },
-        {
-          "id": "field",
-          "cells": [
-            "5,2",
-            "6,2",
-            "7,2",
-            "6,3"
-          ]
-        },
-        {
-          "id": "rock",
-          "cells": [
-            "8,3",
-            "7,4",
-            "8,4",
-            "7,5",
-            "8,5"
-          ]
-        },
-        {
-          "id": "canal",
-          "cells": [
-            "4,5",
-            "3,6",
-            "4,6"
-          ]
-        }
-      ],
-      "valid": true
+  "release": "1.0.0-rc.8",
+  "label": "Grimdark Definitive Edition — candidate, not GOLD",
+  "baselineCommit": "d2b309a49d6c332b864c7a2bd819aeac5c3f4b02",
+  "nodeTests": {
+    "passed": 121,
+    "result": "local; see QA.md"
+  },
+  "layout": {
+    "localBrowsers": [
+      "Chromium 134 / Playwright 1.51",
+      "Firefox 135 / Playwright 1.51"
+    ],
+    "matrixCases": 48,
+    "zoomMethod": "CSS viewport equivalence for 100/125/150 percent, not physical Ctrl-plus",
+    "webkitLocal": "Unavailable: legacy shared libraries missing. Required in CI with --with-deps on ubuntu-24.04.",
+    "hardwareGamepad": "Local udev disabled; standard simulated gamepad tests retained"
+  },
+  "campaignAudit": {
+    "runs": 10000,
+    "wins": 7457,
+    "deaths": 2543,
+    "timeouts": 0,
+    "invalid": 0,
+    "elapsedMs": 80900,
+    "file": "docs/qa/balance-10000.json"
+  },
+  "worldAudit": {
+    "runs": 1000,
+    "fracture": {
+      "wins": 359,
+      "deaths": 141
     },
-    "art_toggle": "passed; save state unchanged",
-    "1280x800": "rendered; no horizontal overflow",
-    "1920x1080": "rendered; no horizontal overflow",
-    "2560x1440": "rendered; no horizontal overflow",
-    "390x844": "rendered; no horizontal overflow",
-    "hud_preview19": "4 viewport screenshots; minimum 500px map at 1280x800; card selection and aria-pressed; mobile large text and high contrast no overflow",
-    "card_ui": "31 cards in camp deck and codex; 10 advanced cards decoded in every chapter; all 14 advanced landmarks placed and validated; visual toggle does not mutate profile",
-    "unit_ui": "5 class previews, 15 unlocked enemies in codex, normal combat portraits, all 4 guardian illustrations at 192px, original cues, desktop/mobile layout and unchanged save on both combat toggles passed",
-    "regional_board": "4/4 regional boards; correct per-tile computed backgrounds for void/field/wood/rock; no chromatic filter on wood; 16 regional structures verified by exact decoded asset in live UI; shared routes/canals and other landmarks; mobile layout and reversible classic mode; valid unchanged profile",
-    "pilot_animation": "two decoded 768x192 atlases, mode switch preserves save, real timer-driven rounds at 1x/2x/4x, paused idle, classic mode, mobile layout and reduced-motion idle checked",
-    "extended_animation": "Acechador, Medium, Custodio and Alquimista: decode, actual timed round, paused idle, mode toggle without save mutation, mobile layout; original pilot regression also passed",
-    "enemy_animation": "Sombra and Fauces decoded, real round animation, three animated enemies, mode switches preserve save, pause, mobile and reduced motion checked",
-    "enemy_animation_11": "Larva and Espectro decoded, real round animation, three animated enemies, pause, mode toggle without save mutation, mobile layout and reduced motion checked",
-    "enemy_animation_12": "Espina and Sanguijuela decoded, real round animation, three animated enemies, pause, mode toggle without save mutation, mobile layout and reduced motion checked",
-    "enemy_animation_13": "Alado and Desollador decoded, real round animation, three animated enemies, pause, mode toggle without save mutation, mobile layout and reduced motion checked",
-    "enemy_animation_14": "Cantor and Coloso decoded, real round animation, three animated enemies, pause, mode toggle without save mutation, mobile layout and reduced motion checked",
-    "guardian_animation_16": "All four guardians decoded; actual timed rounds, original cue, pause, mode toggle without save mutation, mobile layout and reduced motion checked",
-    "page_errors": [],
-    "mode": "Chromium in-memory render, real modules/UI and assets; HTTP/SW not tested in this harness"
+    "endless": {
+      "retreats": 172,
+      "deaths": 328
+    },
+    "timeouts": 0,
+    "invalid": 0,
+    "elapsedMs": 17296,
+    "file": "docs/qa/world-balance-1000.json"
   },
-  "http_pwa": {
-    "http_status": 200,
-    "offline": "not validated",
-    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:45551/\nCall log:\n  - navigating to \"http://127.0.0.1:45551/\", waiting until \"load\"\n"
-  },
-  "publication": "local candidate only; main unchanged",
+  "renderBenchmark": [
+    {
+      "engine": "chromium",
+      "benchmark": "80 speed actions including render and local save",
+      "medianMs": 13.800000000046566,
+      "p95Ms": 24.300000000046566
+    },
+    {
+      "engine": "firefox",
+      "benchmark": "80 speed actions including render and local save",
+      "medianMs": 18,
+      "p95Ms": 21
+    }
+  ],
+  "saveSchema": 1,
+  "rasterAssetsPreserved": 203,
+  "acceptanceMatrix": "docs/ACCEPTANCE-MATRIX.md",
+  "publication": "Quality required before merge. Main and Pages must be verified against the actual resulting commit.",
   "limitations": [
-    "No new art assets",
-    "Not all ten-card hands guaranteed visible without scrolling",
-    "No physical device or human playthrough",
-    "PWA blocked by browser policy",
-    "Further visual acceptance pending"
+    "Human artistic acceptance and full playthrough pending",
+    "Physical controllers, GPU and modest laptop not tested",
+    "Mobile landscape of low height and large-text mode can require page scrolling",
+    "Content goals remain partial; see acceptance matrix",
+    "No physical-device FPS claim"
   ]
 }

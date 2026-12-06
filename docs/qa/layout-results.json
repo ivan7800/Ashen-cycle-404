@@ -1,0 +1,2467 @@
+[
+  {
+    "engine": "chromium",
+    "physical": [
+      2560,
+      1440
+    ],
+    "zoom": 1,
+    "css": [
+      2560,
+      1440
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 408.5,
+        "y": 174.796875,
+        "right": 1722.5,
+        "bottom": 1160.296875,
+        "width": 1314,
+        "height": 985.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 2112,
+        "bottom": 131,
+        "width": 2093,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 1289.6875,
+        "right": 2113,
+        "bottom": 1395.0625,
+        "width": 2095,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 2128,
+        "y": 66,
+        "right": 2545,
+        "bottom": 342.234375,
+        "width": 417,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1920,
+      1080
+    ],
+    "zoom": 1,
+    "css": [
+      1920,
+      1080
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 328.5,
+        "y": 174.796875,
+        "right": 1162.5,
+        "bottom": 800.296875,
+        "width": 834,
+        "height": 625.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 1472,
+        "bottom": 131,
+        "width": 1453,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 929.6875,
+        "right": 1473,
+        "bottom": 1035.0625,
+        "width": 1455,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1488,
+        "y": 66,
+        "right": 1905,
+        "bottom": 342.234375,
+        "width": 417,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1600,
+      900
+    ],
+    "zoom": 1,
+    "css": [
+      1600,
+      900
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 288.5,
+        "y": 174.796875,
+        "right": 882.5,
+        "bottom": 620.296875,
+        "width": 594,
+        "height": 445.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 1152,
+        "bottom": 131,
+        "width": 1133,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 749.6875,
+        "right": 1153,
+        "bottom": 855.0625,
+        "width": 1135,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1168,
+        "y": 66,
+        "right": 1585,
+        "bottom": 342.234375,
+        "width": 417,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1440,
+      900
+    ],
+    "zoom": 1,
+    "css": [
+      1440,
+      900
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 216.90625,
+        "y": 174.796875,
+        "right": 810.90625,
+        "bottom": 620.296875,
+        "width": 594,
+        "height": 445.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 1008.8125,
+        "bottom": 131,
+        "width": 989.8125,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 749.6875,
+        "right": 1009.8125,
+        "bottom": 855.0625,
+        "width": 991.8125,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1024.8125,
+        "y": 66,
+        "right": 1425,
+        "bottom": 342.234375,
+        "width": 400.1875,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1366,
+      768
+    ],
+    "zoom": 1,
+    "css": [
+      1366,
+      768
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 278.265625,
+        "y": 174.796875,
+        "right": 696.265625,
+        "bottom": 488.296875,
+        "width": 418,
+        "height": 313.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 955.53125,
+        "bottom": 131,
+        "width": 936.53125,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 617.6875,
+        "right": 956.53125,
+        "bottom": 723.0625,
+        "width": 938.53125,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 971.53125,
+        "y": 66,
+        "right": 1351,
+        "bottom": 342.234375,
+        "width": 379.46875,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1280,
+      800
+    ],
+    "zoom": 1,
+    "css": [
+      1280,
+      800
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 225.796875,
+        "y": 174.796875,
+        "right": 686.796875,
+        "bottom": 520.546875,
+        "width": 461,
+        "height": 345.75,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 893.609375,
+        "bottom": 131,
+        "width": 874.609375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 649.9375,
+        "right": 894.609375,
+        "bottom": 755.3125,
+        "width": 876.609375,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 909.609375,
+        "y": 66,
+        "right": 1265,
+        "bottom": 342.234375,
+        "width": 355.390625,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1280,
+      720
+    ],
+    "zoom": 1,
+    "css": [
+      1280,
+      720
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 279.296875,
+        "y": 174.796875,
+        "right": 633.296875,
+        "bottom": 440.296875,
+        "width": 354,
+        "height": 265.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 893.609375,
+        "bottom": 131,
+        "width": 874.609375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 569.6875,
+        "right": 894.609375,
+        "bottom": 675.0625,
+        "width": 876.609375,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 909.609375,
+        "y": 66,
+        "right": 1265,
+        "bottom": 342.234375,
+        "width": 355.390625,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1024,
+      768
+    ],
+    "zoom": 1,
+    "css": [
+      1024,
+      768
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 155.140625,
+        "y": 174.796875,
+        "right": 573.140625,
+        "bottom": 488.296875,
+        "width": 418,
+        "height": 313.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 709.28125,
+        "bottom": 131,
+        "width": 690.28125,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 617.6875,
+        "right": 710.28125,
+        "bottom": 723.0625,
+        "width": 692.28125,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 725.28125,
+        "y": 66,
+        "right": 1009,
+        "bottom": 342.234375,
+        "width": 283.71875,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      2560,
+      1440
+    ],
+    "zoom": 1.25,
+    "css": [
+      2048,
+      1152
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 344.5,
+        "y": 174.796875,
+        "right": 1274.5,
+        "bottom": 872.296875,
+        "width": 930,
+        "height": 697.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 1600,
+        "bottom": 131,
+        "width": 1581,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 1001.6875,
+        "right": 1601,
+        "bottom": 1107.0625,
+        "width": 1583,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1616,
+        "y": 66,
+        "right": 2033,
+        "bottom": 342.234375,
+        "width": 417,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1920,
+      1080
+    ],
+    "zoom": 1.25,
+    "css": [
+      1536,
+      864
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 280.5,
+        "y": 174.796875,
+        "right": 826.5,
+        "bottom": 584.296875,
+        "width": 546,
+        "height": 409.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 1088,
+        "bottom": 131,
+        "width": 1069,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 713.6875,
+        "right": 1089,
+        "bottom": 819.0625,
+        "width": 1071,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1104,
+        "y": 66,
+        "right": 1521,
+        "bottom": 342.234375,
+        "width": 417,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1600,
+      900
+    ],
+    "zoom": 1.25,
+    "css": [
+      1280,
+      720
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 279.296875,
+        "y": 174.796875,
+        "right": 633.296875,
+        "bottom": 440.296875,
+        "width": 354,
+        "height": 265.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 893.609375,
+        "bottom": 131,
+        "width": 874.609375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 569.6875,
+        "right": 894.609375,
+        "bottom": 675.0625,
+        "width": 876.609375,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 909.609375,
+        "y": 66,
+        "right": 1265,
+        "bottom": 342.234375,
+        "width": 355.390625,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1440,
+      900
+    ],
+    "zoom": 1.25,
+    "css": [
+      1152,
+      720
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 233.21875,
+        "y": 174.796875,
+        "right": 587.21875,
+        "bottom": 440.296875,
+        "width": 354,
+        "height": 265.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 801.453125,
+        "bottom": 131,
+        "width": 782.453125,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 569.6875,
+        "right": 802.453125,
+        "bottom": 675.0625,
+        "width": 784.453125,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 817.453125,
+        "y": 66,
+        "right": 1137,
+        "bottom": 342.234375,
+        "width": 319.546875,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1366,
+      768
+    ],
+    "zoom": 1.25,
+    "css": [
+      1092,
+      614
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 255.625,
+        "y": 182.390625,
+        "right": 521.625,
+        "bottom": 381.890625,
+        "width": 266,
+        "height": 199.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 21.1875,
+        "y": 108,
+        "right": 756.0625,
+        "bottom": 140,
+        "width": 734.875,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 20.1875,
+        "y": 483.6875,
+        "right": 757.0625,
+        "bottom": 569.0625,
+        "width": 736.875,
+        "height": 85.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 772.0625,
+        "y": 75,
+        "right": 1077.8125,
+        "bottom": 218.140625,
+        "width": 305.75,
+        "height": 143.140625,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1280,
+      800
+    ],
+    "zoom": 1.25,
+    "css": [
+      1024,
+      640
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 206.140625,
+        "y": 173.390625,
+        "right": 522.140625,
+        "bottom": 410.390625,
+        "width": 316,
+        "height": 237,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 709.28125,
+        "bottom": 131,
+        "width": 690.28125,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 510.78125,
+        "right": 710.28125,
+        "bottom": 594.78125,
+        "width": 692.28125,
+        "height": 84,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 725.28125,
+        "y": 66,
+        "right": 1009,
+        "bottom": 211.140625,
+        "width": 283.71875,
+        "height": 145.140625,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1280,
+      720
+    ],
+    "zoom": 1.25,
+    "css": [
+      1024,
+      576
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 255.140625,
+        "y": 180.390625,
+        "right": 473.140625,
+        "bottom": 343.890625,
+        "width": 218,
+        "height": 163.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 20.296875,
+        "y": 106,
+        "right": 707.984375,
+        "bottom": 138,
+        "width": 687.6875,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 19.296875,
+        "y": 445.6875,
+        "right": 708.984375,
+        "bottom": 531.0625,
+        "width": 689.6875,
+        "height": 85.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 723.984375,
+        "y": 73,
+        "right": 1010.703125,
+        "bottom": 216.140625,
+        "width": 286.71875,
+        "height": 143.140625,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1024,
+      768
+    ],
+    "zoom": 1.25,
+    "css": [
+      819,
+      614
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 114,
+        "y": 159.390625,
+        "right": 411,
+        "bottom": 382.140625,
+        "width": 297,
+        "height": 222.75,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 17.640625,
+        "y": 85,
+        "right": 507.359375,
+        "bottom": 117,
+        "width": 489.71875,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 16.640625,
+        "y": 483.9375,
+        "right": 508.359375,
+        "bottom": 569.3125,
+        "width": 491.71875,
+        "height": 85.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 523.359375,
+        "y": 54,
+        "right": 808.359375,
+        "bottom": 197.140625,
+        "width": 285,
+        "height": 143.140625,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      2560,
+      1440
+    ],
+    "zoom": 1.5,
+    "css": [
+      1706,
+      960
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 301.5,
+        "y": 174.796875,
+        "right": 975.5,
+        "bottom": 680.296875,
+        "width": 674,
+        "height": 505.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 1258,
+        "bottom": 131,
+        "width": 1239,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 809.6875,
+        "right": 1259,
+        "bottom": 915.0625,
+        "width": 1241,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1274,
+        "y": 66,
+        "right": 1691,
+        "bottom": 342.234375,
+        "width": 417,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1920,
+      1080
+    ],
+    "zoom": 1.5,
+    "css": [
+      1280,
+      720
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 279.296875,
+        "y": 174.796875,
+        "right": 633.296875,
+        "bottom": 440.296875,
+        "width": 354,
+        "height": 265.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 99,
+        "right": 893.609375,
+        "bottom": 131,
+        "width": 874.609375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 569.6875,
+        "right": 894.609375,
+        "bottom": 675.0625,
+        "width": 876.609375,
+        "height": 105.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 909.609375,
+        "y": 66,
+        "right": 1265,
+        "bottom": 342.234375,
+        "width": 355.390625,
+        "height": 276.234375,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1600,
+      900
+    ],
+    "zoom": 1.5,
+    "css": [
+      1066,
+      600
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 255.765625,
+        "y": 182.390625,
+        "right": 502.765625,
+        "bottom": 367.640625,
+        "width": 247,
+        "height": 185.25,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 20.84375,
+        "y": 108,
+        "right": 737.6875,
+        "bottom": 140,
+        "width": 716.84375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 19.84375,
+        "y": 469.4375,
+        "right": 738.6875,
+        "bottom": 554.8125,
+        "width": 718.84375,
+        "height": 85.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 753.6875,
+        "y": 75,
+        "right": 1052.15625,
+        "bottom": 218.140625,
+        "width": 298.46875,
+        "height": 143.140625,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1440,
+      900
+    ],
+    "zoom": 1.5,
+    "css": [
+      960,
+      600
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 194,
+        "y": 159.390625,
+        "right": 472,
+        "bottom": 367.890625,
+        "width": 278,
+        "height": 208.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19.46875,
+        "y": 85,
+        "right": 646.53125,
+        "bottom": 117,
+        "width": 627.0625,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18.46875,
+        "y": 469.6875,
+        "right": 647.53125,
+        "bottom": 555.0625,
+        "width": 629.0625,
+        "height": 85.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 662.53125,
+        "y": 54,
+        "right": 947.53125,
+        "bottom": 197.140625,
+        "width": 285,
+        "height": 143.140625,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1366,
+      768
+    ],
+    "zoom": 1.5,
+    "css": [
+      910,
+      512
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 227.5,
+        "y": 159.390625,
+        "right": 388.5,
+        "bottom": 280.140625,
+        "width": 161,
+        "height": 120.75,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 18.828125,
+        "y": 85,
+        "right": 597.171875,
+        "bottom": 117,
+        "width": 578.34375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 17.828125,
+        "y": 381.9375,
+        "right": 598.171875,
+        "bottom": 467.3125,
+        "width": 580.34375,
+        "height": 85.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 613.171875,
+        "y": 54,
+        "right": 898.171875,
+        "bottom": 197.140625,
+        "width": 285,
+        "height": 143.140625,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1280,
+      800
+    ],
+    "zoom": 1.5,
+    "css": [
+      853,
+      533
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 185,
+        "y": 159.390625,
+        "right": 374,
+        "bottom": 301.140625,
+        "width": 189,
+        "height": 141.75,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 18.078125,
+        "y": 85,
+        "right": 540.921875,
+        "bottom": 117,
+        "width": 522.84375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 17.078125,
+        "y": 402.9375,
+        "right": 541.921875,
+        "bottom": 488.3125,
+        "width": 524.84375,
+        "height": 85.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 556.921875,
+        "y": 54,
+        "right": 841.921875,
+        "bottom": 197.140625,
+        "width": 285,
+        "height": 143.140625,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1280,
+      720
+    ],
+    "zoom": 1.5,
+    "css": [
+      853,
+      480
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 207.5,
+        "y": 159.390625,
+        "right": 351.5,
+        "bottom": 267.390625,
+        "width": 144,
+        "height": 108,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 18.078125,
+        "y": 85,
+        "right": 540.921875,
+        "bottom": 117,
+        "width": 522.84375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 17.078125,
+        "y": 369.1875,
+        "right": 541.921875,
+        "bottom": 454.5625,
+        "width": 524.84375,
+        "height": 85.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 556.921875,
+        "y": 54,
+        "right": 841.921875,
+        "bottom": 197.140625,
+        "width": 285,
+        "height": 143.140625,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "physical": [
+      1024,
+      768
+    ],
+    "zoom": 1.5,
+    "css": [
+      682,
+      512
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 122,
+        "y": 195.390625,
+        "right": 266,
+        "bottom": 303.390625,
+        "width": 144,
+        "height": 108,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 17,
+        "y": 85,
+        "right": 371,
+        "bottom": 153,
+        "width": 354,
+        "height": 68,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 16,
+        "y": 405.1875,
+        "right": 372,
+        "bottom": 490.5625,
+        "width": 356,
+        "height": 85.375,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 387,
+        "y": 54,
+        "right": 672,
+        "bottom": 197.140625,
+        "width": 285,
+        "height": 143.140625,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "chromium",
+    "benchmark": "80 speed actions including render and local save",
+    "medianMs": 13.800000000046566,
+    "p95Ms": 24.300000000046566
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      2560,
+      1440
+    ],
+    "zoom": 1,
+    "css": [
+      2560,
+      1440
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 410.5,
+        "y": 177.8000030517578,
+        "right": 1720.5,
+        "bottom": 1160.3000030517578,
+        "width": 1310,
+        "height": 982.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 2112,
+        "bottom": 133,
+        "width": 2093,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 1289.699951171875,
+        "right": 2113,
+        "bottom": 1395.0999603271484,
+        "width": 2095,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 2128,
+        "y": 66,
+        "right": 2545,
+        "bottom": 344.25,
+        "width": 417,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1920,
+      1080
+    ],
+    "zoom": 1,
+    "css": [
+      1920,
+      1080
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 330.5,
+        "y": 177.8000030517578,
+        "right": 1160.5,
+        "bottom": 800.3000030517578,
+        "width": 830,
+        "height": 622.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 1472,
+        "bottom": 133,
+        "width": 1453,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 929.7000122070312,
+        "right": 1473,
+        "bottom": 1035.1000213623047,
+        "width": 1455,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1488,
+        "y": 66,
+        "right": 1905,
+        "bottom": 344.25,
+        "width": 417,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1600,
+      900
+    ],
+    "zoom": 1,
+    "css": [
+      1600,
+      900
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 290.5,
+        "y": 177.8000030517578,
+        "right": 880.5,
+        "bottom": 620.3000030517578,
+        "width": 590,
+        "height": 442.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 1152,
+        "bottom": 133,
+        "width": 1133,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 749.7000122070312,
+        "right": 1153,
+        "bottom": 855.1000213623047,
+        "width": 1135,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1168,
+        "y": 66,
+        "right": 1585,
+        "bottom": 344.25,
+        "width": 417,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1440,
+      900
+    ],
+    "zoom": 1,
+    "css": [
+      1440,
+      900
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 218.89999389648438,
+        "y": 177.8000030517578,
+        "right": 808.8999938964844,
+        "bottom": 620.3000030517578,
+        "width": 590,
+        "height": 442.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 1008.7999877929688,
+        "bottom": 133,
+        "width": 989.7999877929688,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 749.7000122070312,
+        "right": 1009.7999877929688,
+        "bottom": 855.1000213623047,
+        "width": 991.7999877929688,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1024.800048828125,
+        "y": 66,
+        "right": 1425.0000610351562,
+        "bottom": 344.25,
+        "width": 400.20001220703125,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1366,
+      768
+    ],
+    "zoom": 1,
+    "css": [
+      1366,
+      768
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 280.26666259765625,
+        "y": 177.8000030517578,
+        "right": 694.2666625976562,
+        "bottom": 488.3000030517578,
+        "width": 414,
+        "height": 310.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 955.5333251953125,
+        "bottom": 133,
+        "width": 936.5333251953125,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 617.7000122070312,
+        "right": 956.5333251953125,
+        "bottom": 723.1000213623047,
+        "width": 938.5333251953125,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 971.5333251953125,
+        "y": 66,
+        "right": 1351,
+        "bottom": 344.25,
+        "width": 379.4666748046875,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1280,
+      800
+    ],
+    "zoom": 1,
+    "css": [
+      1280,
+      800
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 227.8000030517578,
+        "y": 177.8000030517578,
+        "right": 684.8000030517578,
+        "bottom": 520.5500030517578,
+        "width": 457,
+        "height": 342.75,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 893.5999755859375,
+        "bottom": 133,
+        "width": 874.5999755859375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 649.9500122070312,
+        "right": 894.5999755859375,
+        "bottom": 755.3500213623047,
+        "width": 876.5999755859375,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 909.5999755859375,
+        "y": 66,
+        "right": 1264.9999694824219,
+        "bottom": 344.25,
+        "width": 355.3999938964844,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1280,
+      720
+    ],
+    "zoom": 1,
+    "css": [
+      1280,
+      720
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 281.29998779296875,
+        "y": 177.8000030517578,
+        "right": 631.2999877929688,
+        "bottom": 440.3000030517578,
+        "width": 350,
+        "height": 262.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 893.5999755859375,
+        "bottom": 133,
+        "width": 874.5999755859375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 569.7000122070312,
+        "right": 894.5999755859375,
+        "bottom": 675.1000213623047,
+        "width": 876.5999755859375,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 909.5999755859375,
+        "y": 66,
+        "right": 1264.9999694824219,
+        "bottom": 344.25,
+        "width": 355.3999938964844,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1024,
+      768
+    ],
+    "zoom": 1,
+    "css": [
+      1024,
+      768
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 157.13333129882812,
+        "y": 177.8000030517578,
+        "right": 571.1333312988281,
+        "bottom": 488.3000030517578,
+        "width": 414,
+        "height": 310.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 709.2833251953125,
+        "bottom": 133,
+        "width": 690.2833251953125,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 617.7000122070312,
+        "right": 710.2833251953125,
+        "bottom": 723.1000213623047,
+        "width": 692.2833251953125,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 725.2833251953125,
+        "y": 66,
+        "right": 1009,
+        "bottom": 344.25,
+        "width": 283.7166748046875,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      2560,
+      1440
+    ],
+    "zoom": 1.25,
+    "css": [
+      2048,
+      1152
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 346.5,
+        "y": 177.8000030517578,
+        "right": 1272.5,
+        "bottom": 872.3000030517578,
+        "width": 926,
+        "height": 694.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 1600,
+        "bottom": 133,
+        "width": 1581,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 1001.7000122070312,
+        "right": 1601,
+        "bottom": 1107.1000213623047,
+        "width": 1583,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1616,
+        "y": 66,
+        "right": 2033,
+        "bottom": 344.25,
+        "width": 417,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1920,
+      1080
+    ],
+    "zoom": 1.25,
+    "css": [
+      1536,
+      864
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 282.5,
+        "y": 177.8000030517578,
+        "right": 824.5,
+        "bottom": 584.3000030517578,
+        "width": 542,
+        "height": 406.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 1088,
+        "bottom": 133,
+        "width": 1069,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 713.7000122070312,
+        "right": 1089,
+        "bottom": 819.1000213623047,
+        "width": 1071,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1104,
+        "y": 66,
+        "right": 1521,
+        "bottom": 344.25,
+        "width": 417,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1600,
+      900
+    ],
+    "zoom": 1.25,
+    "css": [
+      1280,
+      720
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 281.29998779296875,
+        "y": 177.8000030517578,
+        "right": 631.2999877929688,
+        "bottom": 440.3000030517578,
+        "width": 350,
+        "height": 262.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 893.5999755859375,
+        "bottom": 133,
+        "width": 874.5999755859375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 569.7000122070312,
+        "right": 894.5999755859375,
+        "bottom": 675.1000213623047,
+        "width": 876.5999755859375,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 909.5999755859375,
+        "y": 66,
+        "right": 1264.9999694824219,
+        "bottom": 344.25,
+        "width": 355.3999938964844,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1440,
+      900
+    ],
+    "zoom": 1.25,
+    "css": [
+      1152,
+      720
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 235.21665954589844,
+        "y": 177.8000030517578,
+        "right": 585.2166595458984,
+        "bottom": 440.3000030517578,
+        "width": 350,
+        "height": 262.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 801.4500122070312,
+        "bottom": 133,
+        "width": 782.4500122070312,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 569.7000122070312,
+        "right": 802.4500122070312,
+        "bottom": 675.1000213623047,
+        "width": 784.4500122070312,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 817.4500122070312,
+        "y": 66,
+        "right": 1137,
+        "bottom": 344.25,
+        "width": 319.54998779296875,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1366,
+      768
+    ],
+    "zoom": 1.25,
+    "css": [
+      1092,
+      614
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 258.1166687011719,
+        "y": 186.39999389648438,
+        "right": 519.1166687011719,
+        "bottom": 382.1499938964844,
+        "width": 261,
+        "height": 195.75,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 21.183334350585938,
+        "y": 111,
+        "right": 756.0666351318359,
+        "bottom": 143,
+        "width": 734.88330078125,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 20.183334350585938,
+        "y": 483.95001220703125,
+        "right": 757.0666351318359,
+        "bottom": 569.3500213623047,
+        "width": 736.88330078125,
+        "height": 85.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 772.066650390625,
+        "y": 76,
+        "right": 1077.816650390625,
+        "bottom": 220.14999389648438,
+        "width": 305.75,
+        "height": 144.14999389648438,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1280,
+      800
+    ],
+    "zoom": 1.25,
+    "css": [
+      1024,
+      640
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 208.13333129882812,
+        "y": 176.39999389648438,
+        "right": 520.1333312988281,
+        "bottom": 410.3999938964844,
+        "width": 312,
+        "height": 234,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 709.2833251953125,
+        "bottom": 133,
+        "width": 690.2833251953125,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 510.79998779296875,
+        "right": 710.2833251953125,
+        "bottom": 594.7999877929688,
+        "width": 692.2833251953125,
+        "height": 84,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 725.2833251953125,
+        "y": 66,
+        "right": 1009,
+        "bottom": 212.14999389648438,
+        "width": 283.7166748046875,
+        "height": 146.14999389648438,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1280,
+      720
+    ],
+    "zoom": 1.25,
+    "css": [
+      1024,
+      576
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 257.6333312988281,
+        "y": 184.39999389648438,
+        "right": 470.6333312988281,
+        "bottom": 344.1499938964844,
+        "width": 213,
+        "height": 159.75,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 20.300003051757812,
+        "y": 109,
+        "right": 707.9833526611328,
+        "bottom": 141,
+        "width": 687.683349609375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 19.300003051757812,
+        "y": 445.95001220703125,
+        "right": 708.9833526611328,
+        "bottom": 531.3500213623047,
+        "width": 689.683349609375,
+        "height": 85.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 723.9833374023438,
+        "y": 74,
+        "right": 1010.7000122070312,
+        "bottom": 218.14999389648438,
+        "width": 286.7166748046875,
+        "height": 144.14999389648438,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1024,
+      768
+    ],
+    "zoom": 1.25,
+    "css": [
+      819,
+      614
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 116,
+        "y": 162.39999389648438,
+        "right": 409,
+        "bottom": 382.1499938964844,
+        "width": 293,
+        "height": 219.75,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 17.633331298828125,
+        "y": 87,
+        "right": 507.3666687011719,
+        "bottom": 119,
+        "width": 489.73333740234375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 16.633331298828125,
+        "y": 483.95001220703125,
+        "right": 508.3666687011719,
+        "bottom": 569.3500213623047,
+        "width": 491.73333740234375,
+        "height": 85.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 523.36669921875,
+        "y": 54,
+        "right": 808.36669921875,
+        "bottom": 198.14999389648438,
+        "width": 285,
+        "height": 144.14999389648438,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      2560,
+      1440
+    ],
+    "zoom": 1.5,
+    "css": [
+      1706,
+      960
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 303.5,
+        "y": 177.8000030517578,
+        "right": 973.5,
+        "bottom": 680.3000030517578,
+        "width": 670,
+        "height": 502.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 1258,
+        "bottom": 133,
+        "width": 1239,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 809.7000122070312,
+        "right": 1259,
+        "bottom": 915.1000213623047,
+        "width": 1241,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 1274,
+        "y": 66,
+        "right": 1691,
+        "bottom": 344.25,
+        "width": 417,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1920,
+      1080
+    ],
+    "zoom": 1.5,
+    "css": [
+      1280,
+      720
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 281.29998779296875,
+        "y": 177.8000030517578,
+        "right": 631.2999877929688,
+        "bottom": 440.3000030517578,
+        "width": 350,
+        "height": 262.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19,
+        "y": 101,
+        "right": 893.5999755859375,
+        "bottom": 133,
+        "width": 874.5999755859375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18,
+        "y": 569.7000122070312,
+        "right": 894.5999755859375,
+        "bottom": 675.1000213623047,
+        "width": 876.5999755859375,
+        "height": 105.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 909.5999755859375,
+        "y": 66,
+        "right": 1264.9999694824219,
+        "bottom": 344.25,
+        "width": 355.3999938964844,
+        "height": 278.25,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1600,
+      900
+    ],
+    "zoom": 1.5,
+    "css": [
+      1066,
+      600
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 257.76666259765625,
+        "y": 185.39999389648438,
+        "right": 500.76666259765625,
+        "bottom": 367.6499938964844,
+        "width": 243,
+        "height": 182.25,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 20.850006103515625,
+        "y": 110,
+        "right": 737.6833190917969,
+        "bottom": 142,
+        "width": 716.8333129882812,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 19.850006103515625,
+        "y": 469.45001220703125,
+        "right": 738.6833190917969,
+        "bottom": 554.8500213623047,
+        "width": 718.8333129882812,
+        "height": 85.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 753.683349609375,
+        "y": 75,
+        "right": 1052.1500244140625,
+        "bottom": 219.14999389648438,
+        "width": 298.4666748046875,
+        "height": 144.14999389648438,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1440,
+      900
+    ],
+    "zoom": 1.5,
+    "css": [
+      960,
+      600
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 196,
+        "y": 162.39999389648438,
+        "right": 470,
+        "bottom": 367.8999938964844,
+        "width": 274,
+        "height": 205.5,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 19.466659545898438,
+        "y": 87,
+        "right": 646.5333099365234,
+        "bottom": 119,
+        "width": 627.066650390625,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 18.466659545898438,
+        "y": 469.70001220703125,
+        "right": 647.5333099365234,
+        "bottom": 555.1000213623047,
+        "width": 629.066650390625,
+        "height": 85.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 662.5333251953125,
+        "y": 54,
+        "right": 947.5333251953125,
+        "bottom": 198.14999389648438,
+        "width": 285,
+        "height": 144.14999389648438,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1366,
+      768
+    ],
+    "zoom": 1.5,
+    "css": [
+      910,
+      512
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 229.5,
+        "y": 162.39999389648438,
+        "right": 386.5,
+        "bottom": 280.1499938964844,
+        "width": 157,
+        "height": 117.75,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 18.816665649414062,
+        "y": 87,
+        "right": 597.1833648681641,
+        "bottom": 119,
+        "width": 578.36669921875,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 17.816665649414062,
+        "y": 381.95001220703125,
+        "right": 598.1833648681641,
+        "bottom": 467.3500213623047,
+        "width": 580.36669921875,
+        "height": 85.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 613.183349609375,
+        "y": 54,
+        "right": 898.183349609375,
+        "bottom": 198.14999389648438,
+        "width": 285,
+        "height": 144.14999389648438,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1280,
+      800
+    ],
+    "zoom": 1.5,
+    "css": [
+      853,
+      533
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 187,
+        "y": 162.39999389648438,
+        "right": 372,
+        "bottom": 301.1499938964844,
+        "width": 185,
+        "height": 138.75,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 18.083328247070312,
+        "y": 87,
+        "right": 540.9167022705078,
+        "bottom": 119,
+        "width": 522.8333740234375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 17.083328247070312,
+        "y": 402.95001220703125,
+        "right": 541.9167022705078,
+        "bottom": 488.3500213623047,
+        "width": 524.8333740234375,
+        "height": 85.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 556.9166870117188,
+        "y": 54,
+        "right": 841.9166870117188,
+        "bottom": 198.14999389648438,
+        "width": 285,
+        "height": 144.14999389648438,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1280,
+      720
+    ],
+    "zoom": 1.5,
+    "css": [
+      853,
+      480
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 207.5,
+        "y": 162.39999389648438,
+        "right": 351.5,
+        "bottom": 270.3999938964844,
+        "width": 144,
+        "height": 108,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 18.083328247070312,
+        "y": 87,
+        "right": 540.9167022705078,
+        "bottom": 119,
+        "width": 522.8333740234375,
+        "height": 32,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 17.083328247070312,
+        "y": 372.20001220703125,
+        "right": 541.9167022705078,
+        "bottom": 457.6000213623047,
+        "width": 524.8333740234375,
+        "height": 85.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 556.9166870117188,
+        "y": 54,
+        "right": 841.9166870117188,
+        "bottom": 198.14999389648438,
+        "width": 285,
+        "height": 144.14999389648438,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "physical": [
+      1024,
+      768
+    ],
+    "zoom": 1.5,
+    "css": [
+      682,
+      512
+    ],
+    "status": "passed",
+    "boxes": {
+      ".board": {
+        "x": 122,
+        "y": 198.39999389648438,
+        "right": 266,
+        "bottom": 306.3999938964844,
+        "width": 144,
+        "height": 108,
+        "occluded": false
+      },
+      ".expedition-controls": {
+        "x": 17,
+        "y": 87,
+        "right": 371,
+        "bottom": 155,
+        "width": 354,
+        "height": 68,
+        "occluded": false
+      },
+      ".hand": {
+        "x": 16,
+        "y": 408.20001220703125,
+        "right": 372,
+        "bottom": 493.6000213623047,
+        "width": 356,
+        "height": 85.40000915527344,
+        "occluded": false
+      },
+      ".expedition-character": {
+        "x": 387,
+        "y": 54,
+        "right": 672,
+        "bottom": 198.14999389648438,
+        "width": 285,
+        "height": 144.14999389648438,
+        "occluded": false
+      }
+    }
+  },
+  {
+    "engine": "firefox",
+    "benchmark": "80 speed actions including render and local save",
+    "medianMs": 18,
+    "p95Ms": 21
+  },
+  {
+    "engine": "webkit",
+    "status": "unavailable",
+    "reason": "BrowserType.launch: \n\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n\u2551 Host system is missing dependencies to run browsers. \u2551\n\u2551 Missing libraries:                                   \u2551\n\u2551     libicudata.so.66                                 \u2551\n\u2551     libicui18n.so.66                                 \u2551\n\u2551     libicuuc.so.66                                   \u2551\n\u2551     libwoff2dec.so.1.0.2                             \u2551\n\u2551     libjpeg.so.8                                     \u2551\n\u2551     libwebp.so.6                                     \u2551\n\u2551     libffi.so.7                                      \u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d"
+  }
+]

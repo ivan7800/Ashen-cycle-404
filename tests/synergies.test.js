@@ -18,8 +18,8 @@ function recipeSite(p,id){
  }
  throw Error('No legal recipe site '+id);
 }
-test('four original recipes require two distinct orthogonal supporting types',()=>{
- assert.equal(Object.keys(recipes).length,4);
+test('eight recipes require two distinct orthogonal supporting types',()=>{
+ assert.equal(Object.keys(recipes).length,8);
  for(const [id,r] of Object.entries(recipes)){
   const t={'5,4':r.anchor,'5,3':r.supports[0],'6,4':r.supports[1]};
   assert.deepEqual(synergyMatches(t),[{id,anchor:'5,4',cells:['5,4','5,3','6,4'],active:true}]);
@@ -84,3 +84,5 @@ test('synergy module is available in the offline package',()=>{
  const cache=JSON.parse(sw.match(/const FILES=(\[[^\n]+\]);/)[1]);
  assert.ok(cache.includes('./src/synergies.js'));
 });
+
+test('four secret recipes are discovered by legal actions and grant rewards only on traversal',()=>{for(const id of ['vigil','graves','lens','marsh']){const p=run(),r=p.run,recipe=recipes[id],site=recipeSite(p,id);put(p,recipe.anchor,site.anchor);for(let n=0;n<2;n++)put(p,recipe.supports[n],site.supports[n]);assert.ok(p.discoveries.includes(id));const old={...r.resources};r.pos=r.path.findIndex(x=>x.join(',')===site.anchor.join(','))-1;r.steps=1;r.mobs={};r.paused=false;r.hp=10;step(p);for(const [k,v] of Object.entries(recipe.travel))if(k!=='heal')assert.equal(r.resources[k]-old[k],v);assert.ok(valid(p));}});
