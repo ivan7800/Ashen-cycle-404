@@ -27,6 +27,12 @@ jobs:
         run: python tools/browser-qa.py
       - name: Chromium, Firefox and WebKit layout and interaction matrix
         run: python tools/browser-qa.py --layout
+      - name: Upgrade RC6.1 service worker and preserve live save bytes
+        run: |
+          git fetch --depth=1 origin d2b309a49d6c332b864c7a2bd819aeac5c3f4b02
+          mkdir -p /tmp/ashen-previous
+          git archive FETCH_HEAD | tar -x -C /tmp/ashen-previous
+          python tests/browser_upgrade.py /tmp/ashen-previous
       - name: 11000 deterministic campaign and endgame expeditions
         run: node tools/release-audit.mjs
       - name: Mixed terrain balance sample

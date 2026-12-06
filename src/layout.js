@@ -33,3 +33,16 @@ export function fitExpedition(root){
  const width=Math.max(144,Math.min(stage.clientWidth-20,available*4/3));
  board.style.setProperty('--board-fit',Math.floor(width)+'px');
 }
+let layoutObserver=null,layoutFrame=0;
+export function observeExpedition(root){
+ layoutObserver?.disconnect();cancelAnimationFrame(layoutFrame);
+ if(!root.querySelector('.board')||typeof ResizeObserver==='undefined')return;
+ layoutObserver=new ResizeObserver(()=>{
+  cancelAnimationFrame(layoutFrame);layoutFrame=requestAnimationFrame(()=>fitExpedition(root));
+ });
+ // Measure the inputs to board size, never the board itself. Fonts, wrapping and
+ // native <details> can settle after a viewport event, particularly in WebKit.
+ for(const selector of ['.expedition-command','.expedition-hand','.view-options','.map-inspector','.map-legend']){
+  const element=root.querySelector(selector);if(element)layoutObserver.observe(element);
+ }
+}

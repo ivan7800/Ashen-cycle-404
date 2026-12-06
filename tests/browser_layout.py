@@ -8,6 +8,7 @@ SIZES=[(2560,1440),(1920,1080),(1600,900),(1440,900),(1366,768),(1280,800),(1280
 results=[]
 FIXTURE="""async () => {const e=await import('./src/engine.js');const d=await import('./src/data.js');const p=e.freshProfile();p.buildings={archive:1,forge:1,infirmary:1,shrine:1,watch:1,farm:1};p.wins=[0,1,2,3];p.unlocked=3;e.startRun(p,'sentinel',3,42,'normal','fracture');for(const id of ['field','field','wood','wood','rock','rock','canal','hamlet','cairn','beacon','tower','crypt','altar']){outer:for(let y=0;y<9;y++)for(let x=0;x<12;x++)if(e.canPlace(p.run,id,x,y)){p.run.hand=[id];e.place(p,0,x,y);break outer;}}p.run.hand=['field','wood','rock','canal','hamlet','beacon','tower','altar','cairn','mire'];for(let i=0;i<12;i++)e.loot(p.run);localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));localStorage.setItem('ashen-qa-fixture',JSON.stringify(p));}"""
 def geometry(page,selectors,w,h):
+ page.wait_for_function("""ss=>ss.every(s=>{const r=document.querySelector(s).getBoundingClientRect();return r.top>=-1&&r.left>=-1&&r.bottom<=innerHeight+1&&r.right<=innerWidth+1&&r.width>0&&r.height>0})""",arg=selectors,timeout=3000)
  boxes=page.evaluate("""ss=>Object.fromEntries(ss.map(s=>{const el=document.querySelector(s),r=el.getBoundingClientRect();const x=Math.max(0,Math.min(innerWidth-1,r.x+r.width/2)),y=Math.max(0,Math.min(innerHeight-1,r.y+r.height/2));const top=document.elementFromPoint(x,y);return [s,{x:r.x,y:r.y,right:r.right,bottom:r.bottom,width:r.width,height:r.height,occluded:!el.contains(top)&&el!==top}]}))""",selectors)
  assert all(b['x']>=-1 and b['y']>=-1 and b['right']<=w+1 and b['bottom']<=h+1 and b['width']>0 and b['height']>0 and not b['occluded'] for b in boxes.values()),(w,h,boxes)
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
@@ -22,7 +23,7 @@ with sync_playwright() as pw:
    raise
   ctx=b.new_context(viewport={'width':1280,'height':800},reduced_motion='reduce',service_workers='block');page=ctx.new_page();page.add_init_script("const fixture=localStorage.getItem('ashen-qa-fixture');if(fixture){localStorage.setItem('ashen-cycle-404-v1',fixture);localStorage.removeItem('ashen-qa-fixture');}");errors=[];http=[]
   page.on('pageerror',lambda e:(errors.append(str(e)),print('PAGE ERROR',engine,e,flush=True)));page.on('response',lambda r:http.append(str(r.status)+' '+r.url) if r.status>=400 else None)
-  page.goto(BASE);page.wait_for_selector('[data-action=start]');page.screenshot(path=str(ART/(engine+'-camp.png')),full_page=True);page.evaluate(FIXTURE);page.reload();page.wait_for_selector('.board')
+  page.goto(BASE);page.wait_for_selector('[data-action=start]');page.screenshot(path=str(ART/(engine+'-camp.png')),full_page=True);page.evaluate(FIXTURE);page.reload();page.wait_for_selector('.board');page.screenshot(path=str(ART/(engine+'-full-hand.png')))
   for zoom in [1,1.25,1.5]:
    for physical_w,physical_h in SIZES:
     w,h=int(physical_w/zoom),int(physical_h/zoom);page.set_viewport_size({'width':w,'height':h});page.evaluate('scrollTo(0,0)');page.wait_for_timeout(50)

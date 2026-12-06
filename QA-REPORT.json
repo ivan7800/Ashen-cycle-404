@@ -3,7 +3,7 @@
   "label": "Grimdark Definitive Edition — candidate, not GOLD",
   "baselineCommit": "d2b309a49d6c332b864c7a2bd819aeac5c3f4b02",
   "nodeTests": {
-    "passed": 121,
+    "passed": 122,
     "result": "local; see QA.md"
   },
   "layout": {
@@ -64,5 +64,12 @@
     "Mobile landscape of low height and large-text mode can require page scrolling",
     "Content goals remain partial; see acceptance matrix",
     "No physical-device FPS claim"
-  ]
+  ],
+  "serviceWorkerUpgrade": {
+    "baseline": "d2b309a49d6c332b864c7a2bd819aeac5c3f4b02",
+    "localResult": "passed",
+    "saveBytesPreserved": true,
+    "offlineAfterUpgrade": true,
+    "test": "tests/browser_upgrade.py"
+  }
 }

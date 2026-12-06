@@ -64,3 +64,5 @@ test('service worker serves current cached shell and assets, never a different c
  assert.equal(await request(self.registration.scope+'other.html'),undefined);
  assert.equal(await request(self.registration.scope,'navigate','POST'),undefined);assert.ok(calls.includes('./index.html'));
 });
+
+test('new service worker precache bypasses stale HTTP entries on every release install',async()=>{const code=readFileSync(new URL('../sw.js',import.meta.url),'utf8'),listeners={},requests=[];const self={addEventListener:(name,fn)=>listeners[name]=fn};const caches={open:async()=>({addAll:async values=>requests.push(...values)})};class Request{constructor(url,options){this.url=url;this.cache=options.cache;}}vm.runInNewContext(code,{self,caches,Request,URL});let pending;listeners.install({waitUntil:value=>pending=value});await pending;assert.ok(requests.length>450);assert.ok(requests.every(r=>r.cache==='reload'));assert.ok(requests.some(r=>r.url==='./index.html'));});
