@@ -132,3 +132,6 @@ Respuesta a la legibilidad insuficiente: modo claro por defecto, suelos vacíos 
 
 ## Eternal Loop 1.0.0-rc.5 — Pixel Forge: materia y luz
 Pulido de los 74 SVG tácticos existentes: rampas discretas de luz y sombra en siluetas, 29 recursos con detalles propios adicionales, seis caminos de adoquín continuo y 15 canales conectados con reflejos y orillas diferenciados. El canal aislado y los iconos también reciben sombreado. Fondos vacíos regionales de contraste reducido y unión de caminos sin huecos. Sin reemplazar retratos, animaciones, reglas ni guardados; arte ambiental y clásico preservados. La calidad perceptiva requiere aceptación humana; se conservan todas las pruebas anteriores y la auditoría de 1.000 expediciones.
+
+## RC6 — Living Board (candidata)
+19 SVG originales de suelo: 16 variantes regionales y tres bases de terreno. Se integran bajo las siluetas de RC5, sin cambiar cartas, reglas, guardados ni modos clásico/ambiental. Reflejos y humo CSS discretos, solo durante marcha y con movimiento permitido; alto contraste excluido. Caché RC6 y pruebas de precarga, integridad y decodificación. Aceptación visual y CI pendientes hasta comprobar resultados.

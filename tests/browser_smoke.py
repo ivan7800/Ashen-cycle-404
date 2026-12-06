@@ -350,7 +350,7 @@ with sync_playwright() as pw:
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
  page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
- assert '1.0.0-rc.5' in page.title()
+ assert '1.0.0-rc.6' in page.title()
  page.locator('#seed').fill('4294967295')
  page.locator('.settlement-plot[data-id=archive]').click()
  assert page.locator('#seed').input_value()=='4294967295'
@@ -363,7 +363,7 @@ with sync_playwright() as pw:
  page.evaluate('navigator.serviceWorker.ready')
  page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
  ctx.set_offline(True);page.reload();page.wait_for_selector('.board')
- assert '1.0.0-rc.5' in page.title()
+ assert '1.0.0-rc.6' in page.title()
  assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.seed")==4294967295
  ctx.close()
  for kind,name in [('memory','La memoria del fuego'),('power','El círculo bajo custodia'),('balance','El mañana sin mapa')]:
@@ -406,7 +406,7 @@ with sync_playwright() as pw:
  assert page.locator('.tactical-landmark').count()>=10
  assert page.locator('.tactical-card-art').count()==6
  assert page.locator('.tile[data-terrain=wood] .tactical-landmark').first.evaluate("(el)=>getComputedStyle(el).visibility==='visible'")
- assert page.locator('.tile[data-terrain=rock]').first.evaluate("(el)=>getComputedStyle(el).backgroundImage==='none'")
+ assert page.locator('.tile[data-terrain=rock]').first.evaluate("(el)=>getComputedStyle(el).backgroundImage.includes('assets/art/living/rock.svg')")
  assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
  assert page.locator('.tile[data-terrain=hamlet]').count()==1
  tile=page.locator('.tile[data-terrain=hamlet]').first
@@ -456,4 +456,13 @@ with sync_playwright() as pw:
  import base64
  (ART/'pixel-forge-contact-sheet.png').write_bytes(base64.b64decode(result['png']))
  print('Pixel Forge: 74 independent SVG decodes at 64px, map/hand integration, previous modes and offline PASS')
+ browser.close()
+
+# RC6: all new underlays decode; reduced motion and high contrast remain opt-outs.
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ page=browser.new_page()
+ page.goto(ETERNAL_BASE)
+ decoded=page.evaluate("""async()=>{const files=["assets/art/living/ground-0-0.svg","assets/art/living/ground-0-1.svg","assets/art/living/ground-0-2.svg","assets/art/living/ground-0-3.svg","assets/art/living/ground-1-0.svg","assets/art/living/ground-1-1.svg","assets/art/living/ground-1-2.svg","assets/art/living/ground-1-3.svg","assets/art/living/ground-2-0.svg","assets/art/living/ground-2-1.svg","assets/art/living/ground-2-2.svg","assets/art/living/ground-2-3.svg","assets/art/living/ground-3-0.svg","assets/art/living/ground-3-1.svg","assets/art/living/ground-3-2.svg","assets/art/living/ground-3-3.svg","assets/art/living/field.svg","assets/art/living/wood.svg","assets/art/living/rock.svg"];return Promise.all(files.map(async f=>{const i=new Image();i.src=f;await i.decode();return i.naturalWidth===64&&i.naturalHeight===64;}));}""")
+ assert len(decoded)==19 and all(decoded)
  browser.close()
