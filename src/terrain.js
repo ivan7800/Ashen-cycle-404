@@ -2,7 +2,7 @@ import {W,H} from './data.js';
 // Derived entirely from the existing terrain map. No extra save fields or RNG.
 export const formations=Object.freeze({
  rock:{name:'Cresta de ceniza',minimum:3,description:'+1 armadura por cresta (máximo 3).'},
- wood:{name:'Bosque enlutado',minimum:3,description:'+3 puntos de ataque adicional por bosque (máximo 9); atrae bestias cada cuatro amaneceres si toca el camino.'},
+ wood:{name:'Bosque enlutado',minimum:3,description:'+3 puntos porcentuales de probabilidad de ataque adicional por bosque (máximo 9); atrae bestias cada cuatro amaneceres si toca el camino.'},
  field:{name:'Pradera funeraria',minimum:3,description:'+2 vida al amanecer por pradera (máximo 6).'},
  canal:{name:'Canal de los ausentes',minimum:3,description:'+1 esencia al completar una vuelta por canal (máximo 3).'}
 });

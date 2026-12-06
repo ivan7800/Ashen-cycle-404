@@ -95,6 +95,7 @@ with sync_playwright() as pw:
  cp.locator('[data-action=card]').first.focus();press_pad(0);cp.wait_for_selector('.tile.legal');cp.locator('.tile.legal').first.focus();press_pad(0);assert cp.locator('.card').count()==4
  press_pad(3);assert cp.locator('[data-action=toggle]').inner_text()=='Ⅱ Planificar';press_pad(3);assert cp.locator('[data-action=toggle]').inner_text()=='▶ Marchar'
  press_pad(5);cp.wait_for_selector('.list-card');press_pad(5);cp.wait_for_selector('#large-text')
+ cp.locator('#score-catalog-summary').focus();press_pad(0);assert cp.locator('.score-catalog').evaluate('(el)=>el.open')
  for name in ['large-text','low-motion','high-contrast']:cp.locator('#'+name).check()
  assert cp.locator('body').evaluate("e=>['large-text','low-motion','high-contrast'].every(c=>e.classList.contains(c))")
  cp.reload();cp.locator('[data-view=settings]').click();assert cp.locator('#low-motion').is_checked()
@@ -338,4 +339,47 @@ with sync_playwright() as pw:
  assert not page.locator('#music').is_checked()
  assert not errors and not failed,(errors,failed)
  print('Score: 15 themes, regional routing, real oscillator scheduling, crossfade cleanup, hidden mute, resume and offline PASS')
+ browser.close()
+
+# Preview 24: draft seed survives camp rerender; three real final combat outcomes
+# with controlled valid journal fixtures (not three full human campaigns).
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ ctx=browser.new_context(viewport={'width':1280,'height':800})
+ page=ctx.new_page();errors=[];failed=[]
+ page.on('pageerror',lambda e:errors.append(str(e)))
+ page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
+ page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
+ assert '1.0.0-rc.2' in page.title()
+ page.locator('#seed').fill('4294967295')
+ page.locator('.settlement-plot[data-id=archive]').click()
+ assert page.locator('#seed').input_value()=='4294967295'
+ page.locator('.settlement [data-action=art-mode]').click()
+ assert page.locator('#seed').input_value()=='4294967295'
+ page.locator('[data-action=art-mode]').click()
+ assert page.locator('#seed').input_value()=='4294967295'
+ page.locator('[data-action=start]').click()
+ assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.seed")==4294967295
+ page.evaluate('navigator.serviceWorker.ready')
+ page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ ctx.set_offline(True);page.reload();page.wait_for_selector('.board')
+ assert '1.0.0-rc.2' in page.title()
+ assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.seed")==4294967295
+ ctx.close()
+ for kind,name in [('memory','La memoria del fuego'),('power','El círculo bajo custodia'),('balance','El mañana sin mapa')]:
+  fixture=browser.new_context(viewport={'width':1280,'height':800},service_workers='block')
+  fp=fixture.new_page();fp.on('pageerror',lambda e:errors.append(str(e)))
+  fp.goto(ETERNAL_BASE);fp.wait_for_selector('[data-action=start]')
+  fp.evaluate("""async kind=>{const {freshProfile,startRun,beginBattle}=await import('./src/engine.js');const {encounters}=await import('./src/chronicle.js');const {valid}=await import('./src/storage.js');const p=freshProfile();p.wins=[0,1,2];p.unlocked=3;p.chronicle=Object.fromEntries(Object.keys(encounters).map((id,i)=>[id,kind==='memory'?0:kind==='power'?1:i%2]));startRun(p,'sentinel',3,42);const r=p.run;r.equipment.weapon={id:r.nextId++,slot:'weapon',rarity:3,level:10,stats:{attack:3000}};beginBattle(p,['null']);if(!valid(p))throw Error('Invalid ending fixture');localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}""",kind)
+  fp.reload();fp.wait_for_selector('.boss-arena')
+  fp.locator('[data-action=toggle]').click()
+  fp.wait_for_selector('.ending',timeout=10000)
+  assert fp.locator('.ending h3').inner_text()==name
+  assert fp.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).wins.length")==4
+  fp.screenshot(path=str(ART/('ending-'+kind+'.png')),full_page=True)
+  fp.locator('[data-action=close]').click();fp.wait_for_selector('.settlement')
+  assert fp.locator('#oath-select option[value=ash]').is_enabled()
+  fixture.close()
+ assert not errors and not failed,(errors,failed)
+ print('RC2: seed draft, version-coherent offline shell, three real guardian-victory endings, and post-campaign unlock PASS')
  browser.close()
