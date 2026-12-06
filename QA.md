@@ -99,3 +99,7 @@ Updated browser assertions to verify restored scene loading, retained mechanics,
 
 ## Eternal Loop — terrain systems I
 Four derived terrain formations, orthogonal adjacency masks, placement preview and actual armor/extra attack/healing/resource effects, plus forest spawn risk. Existing classic artwork and save schema retained. Added focused regression tests and browser assertions; new CI required. Premium raster visual slice and broader content expansion remain pending.
+
+
+## Eternal Loop — Art Preview 19 (candidato)
+203 recursos rasterizados, 31 cartas, 20 atlas de combate, 4 arenas, 28 terrenos y 16 construcciones regionales. HUD renovado. Se conserva el motor original. El arte clásico sigue disponible con el selector o ?art=classic. Ver README-PREVIEW.txt y QA-REPORT.json. Pruebas originales conservadas; se añade regresión Eternal HTTP/PWA y cuatro guardianes animados. La aceptación artística y partida humana siguen pendientes.
