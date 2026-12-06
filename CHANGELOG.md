@@ -135,3 +135,6 @@ Pulido de los 74 SVG tácticos existentes: rampas discretas de luz y sombra en s
 
 ## RC6 — Living Board (candidata)
 19 SVG originales de suelo: 16 variantes regionales y tres bases de terreno. Se integran bajo las siluetas de RC5, sin cambiar cartas, reglas, guardados ni modos clásico/ambiental. Reflejos y humo CSS discretos, solo durante marcha y con movimiento permitido; alto contraste excluido. Caché RC6 y pruebas de precarga, integridad y decodificación. Aceptación visual y CI pendientes hasta comprobar resultados.
+
+## RC7 — Dark Awakening · I (candidata)
+Cuatro criaturas originales (Peregrino sin rostro, Viuda de ceniza, Caballero profanado, Monje de las raíces), 19 adversarios totales incluidos los cuatro guardianes existentes. Alternan con criaturas anteriores a partir del capítulo III, vuelta 3, cada segundo ciclo de aparición de sus terrenos. No se altera la frecuencia ni el RNG de aparición; los dos primeros capítulos conservan sus encuentros. Maldición periódica, veneno, reflejo y regeneración; 12 SVG originales (táctico, clásico, atlas de cuatro poses) y dos señales sonoras nuevas. No son retratos raster premium ni se añaden guardianes en esta entrega. Guardado v1 conservado; pruebas y balance pendientes de CI.
