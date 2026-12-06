@@ -388,3 +388,31 @@ body.eternal-ui .expedition-command,body.eternal-ui .expedition-world{min-width:
 .large-text .settlement-plot{min-height:160px}
 @media(max-width:850px){.settlement-layout{grid-template-columns:1fr}.settlement-detail{gap:8px}.settlement-detail-art{min-height:120px}}
 @media(max-width:480px){.settlement{padding:9px}.settlement-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:6px}.settlement-plot{min-height:130px;padding:5px}.layer-0{width:76px;height:76px}.layer-1{width:44px;height:44px;left:53%}.layer-2{width:38px;height:38px}.level-2 .layer-0,.level-3 .layer-0{width:66px;height:66px;left:40%}.settlement-summary .resource{font-size:11px;padding:5px}.settlement-header h2{overflow-wrap:anywhere}}
+
+/* Preview 21: illustrated reliquary, original pixel-grid SVG artwork. */
+body.eternal-ui .expedition-equipment .equipment-grid{grid-template-columns:minmax(0,1fr)}
+body.eternal-ui .relic-item{--relic-edge:#9fa9a0;--relic-bg:#1a2223;display:grid;gap:7px;min-width:0;border-left:3px solid var(--relic-edge);background:linear-gradient(120deg,var(--relic-bg),#10171a);padding:8px}
+body.eternal-ui .relic-item.rar1{--relic-edge:#87c5a5;--relic-bg:#1b3029}
+body.eternal-ui .relic-item.rar2{--relic-edge:#83aef0;--relic-bg:#1b2b40}
+body.eternal-ui .relic-item.rar3{--relic-edge:#e4ac6f;--relic-bg:#3a2821}
+body.eternal-ui .relic-item.rar4{--relic-edge:#f5d477;--relic-bg:#392d18;box-shadow:inset 0 0 12px #d5ab4330}
+.equipment-head{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center;gap:9px}
+.equipment-art{display:grid;place-items:center;aspect-ratio:1;border:1px solid var(--relic-edge);background:radial-gradient(ellipse,#4c4434,#12181a 75%);box-shadow:inset 0 0 0 2px #15181b,0 1px 5px #0006;padding:4px}
+.equipment-art.empty{opacity:.5;filter:grayscale(1)}
+.equipment-icon{display:block;width:100%;height:auto;max-height:54px;object-fit:contain;image-rendering:pixelated}
+.equipment-title{display:grid;gap:3px;min-width:0}
+.equipment-title b{font-size:13px;line-height:1.3;overflow-wrap:anywhere}
+.equipment-slot{text-transform:uppercase;letter-spacing:.08em;font-size:10px;color:var(--muted)}
+.equipment-rarity{font-size:11px;color:var(--relic-edge)}
+.equipment-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:4px}
+.equipment-stats>span{display:flex;justify-content:space-between;align-items:baseline;gap:3px;flex-wrap:wrap;border:1px solid #53615c66;background:#10171baa;padding:4px 5px;min-width:0}
+.equipment-stats small{font-size:11px;color:#c5c6b8}
+.equipment-stats b{font:12px monospace;color:#f0d5a5}
+.legendary-bonus{font-size:11px;color:#f6d681;border-top:1px solid #8a713c;padding-top:5px}
+.relic-actions{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.relic-actions button{min-height:36px;font-size:12px;padding:5px;white-space:normal;overflow-wrap:anywhere}
+body.eternal-ui .expedition-sidebar .scroll:has(.relic-item){max-height:440px}
+.high-contrast .relic-item,.high-contrast .equipment-art,.high-contrast .equipment-stats>span{background:#080808!important;border-color:#fff!important;color:#fff}
+.high-contrast .equipment-rarity,.high-contrast .equipment-slot,.high-contrast .equipment-stats small,.high-contrast .equipment-stats b,.high-contrast .legendary-bonus{color:#fff}
+@media(pointer:coarse){.relic-actions button{min-height:44px}}
+@media(max-width:480px){.equipment-head{grid-template-columns:52px minmax(0,1fr)}.relic-actions button{min-height:44px}}

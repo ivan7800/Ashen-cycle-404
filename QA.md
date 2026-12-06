@@ -107,3 +107,7 @@ Four derived terrain formations, orthogonal adjacency masks, placement preview a
 
 ## Eternal Loop — Preview 20: Campamento interactivo
 Plano de seis parcelas seleccionables con cuatro estados visuales y ficha de coste, beneficio y nivel. Composición de arte original ya incluido, no seis atlas arquitectónicos nuevos. Reutiliza las reglas existentes de build(), los mismos guardados y el modo clásico. Se añaden pruebas de proyección, costes y activos precacheados, y recorrido HTTP de construcción y persistencia. Aceptación manual pendiente.
+
+
+## Eternal Loop — Preview 21: Reliquary
+Diez iconos SVG originales dibujados sobre cuadrícula de 48 píxeles: cinco tipos de equipo y cinco legendarios. Rarezas con color y texto, estadísticas, don legendario incluido, comparación real y valor de reciclaje. Conserva los objetos y las reglas de botín, equipar y reciclar del motor. El modo clásico no usa los iconos nuevos. Pruebas nuevas de catálogo, caché y acciones reales, incluida persistencia y offline. La prueba de legendarios usa un estado controlado y no certifica probabilidades de botín; aceptación visual humana pendiente.

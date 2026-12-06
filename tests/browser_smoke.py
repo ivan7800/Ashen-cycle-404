@@ -206,3 +206,57 @@ with sync_playwright() as pw:
  assert not errors and not failed,(errors,failed)
  print('Settlement: selection, build, levels, exact costs, class unlock, persistence, classic, mobile and offline PASS')
  browser.close()
+
+# Preview 21: real equip, swap, salvage and offline illustrated inventory.
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ ctx=browser.new_context(viewport={'width':1280,'height':800})
+ page=ctx.new_page();errors=[];failed=[]
+ page.on('pageerror',lambda e:errors.append(str(e)))
+ page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
+ page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
+ # Controlled valid save fixture; tests presentation, not legendary drop frequency.
+ page.evaluate("""async()=>{const {freshProfile,startRun}=await import('./src/engine.js');const {slots,legendaries}=await import('./src/data.js');const p=freshProfile();startRun(p,'sentinel',0,42);const stat={weapon:['attack',10],armor:['hp',20],shield:['armor',4],ring:['crit',.06],boots:['evade',.05]};for(const [n,slot] of Object.keys(slots).entries()){const [k,v]=stat[slot],i={id:p.run.nextId++,slot,rarity:n,level:2,stats:{[k]:v}};if(n===4){const l=legendaries[slot];i.stats[l.stat]=(i.stats[l.stat]||0)+l.bonus;}p.run.inventory.push(i);}const old={id:p.run.nextId++,slot:'weapon',rarity:0,level:1,stats:{attack:5}};p.run.equipment.weapon=old;const l=legendaries.weapon;p.run.inventory.push({id:p.run.nextId++,slot:'weapon',rarity:4,level:3,stats:{attack:24,[l.stat]:l.bonus}});localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}""")
+ page.reload();page.wait_for_selector('.board')
+ assert page.locator('.equipped-slot').count()==5
+ assert page.locator('.loot-item').count()==6
+ assert page.locator('.equipment-icon').count()==11
+ assert page.locator('.loot-item .equipment-compare').count()==6
+ assert page.locator('.loot-item[data-rarity="4"] .legendary-bonus').count()==2
+ assert page.locator('.loot-item[data-rarity="4"]').last.get_by_text('Filo del eclipse',exact=True).count()==1
+ assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
+ # Independently decode all five basic and legendary assets.
+ assert page.evaluate("""async()=>{const {equipmentIconPaths}=await import('./src/equipment-view.js');for(const src of equipmentIconPaths()){const img=new Image();img.src=src;await img.decode();if(img.naturalWidth!==96)return false;}return true;}""")
+ page.screenshot(path=str(ART/'reliquary-inventory.png'),full_page=True)
+ sword=page.locator('.loot-item[data-rarity="4"]').last
+ sword_id=int(sword.get_attribute('data-item-id'))
+ before=page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.equipment.weapon.id")
+ sword.locator('[data-action=equip]').focus();page.keyboard.press('Enter')
+ assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.equipment.weapon.id")==sword_id
+ assert page.locator('.equipped-slot[data-slot=weapon] .equipment-icon').get_attribute('src').endswith('legendary-weapon.svg')
+ assert page.locator('.loot-item[data-item-id="'+str(before)+'"]').count()==1
+ stone=page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.resources.stone")
+ boots=page.locator('.loot-item[data-rarity="4"]')
+ assert boots.count()==1
+ assert '5 piedra' in boots.locator('[data-action=salvage]').inner_text()
+ boots.locator('[data-action=salvage]').click()
+ assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.resources.stone")==stone+5
+ page.reload();page.wait_for_selector('.equipped-slot[data-slot=weapon]')
+ assert page.locator('.equipped-slot[data-slot=weapon] .equipment-icon').get_attribute('src').endswith('legendary-weapon.svg')
+ assert page.locator('.loot-item').count()==5
+ saved=page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")
+ page.locator('[data-action=art-mode]').click()
+ assert page.locator('.equipment-icon').count()==0
+ assert page.locator('.equipment-compare').count()==5
+ page.locator('[data-action=art-mode]').click()
+ assert page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")==saved
+ page.set_viewport_size({'width':390,'height':844})
+ assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+ page.screenshot(path=str(ART/'reliquary-mobile.png'),full_page=True)
+ page.evaluate('navigator.serviceWorker.ready')
+ page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ ctx.set_offline(True);page.reload();page.wait_for_selector('.equipped-slot[data-slot=weapon]')
+ assert page.locator('.equipped-slot[data-slot=weapon] .equipment-icon').evaluate('(img)=>img.decode().then(()=>img.naturalWidth===96)')
+ assert not errors and not failed,(errors,failed)
+ print('Reliquary: 10 decoded SVG icons, rarity, legendary, real equip/swap, salvage yield, keyboard, mobile, classic, persistence, offline PASS')
+ browser.close()
