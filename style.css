@@ -514,3 +514,24 @@ body .clarity-board .tile.illegal:not(.hero-tile):not([data-occupied="true"]) .t
 .clarity-board .tile[data-occupied="true"] .synergy-mark{top:auto;bottom:1px;left:1px;right:auto}
 @media(min-width:1500px){.clarity-board .map-tile-label{font-size:11px}}
 @media(max-width:600px){.clarity-board .map-tile-label{font-size:7px;padding:0 1px}.map-zoomed .clarity-board .map-tile-label{font-size:11px}}
+
+/* RC5: subdued material contrast; occupied cells remain the visual priority. */
+body .eternal-preview.clarity-board{gap:0}
+body .eternal-preview.clarity-board .tile:not(.route-tile){box-shadow:inset 0 0 0 1px #0e171c66}
+body .eternal-preview.clarity-board .tile.route-tile:not(.hero-tile):not([data-occupied="true"]){box-shadow:none}
+body .eternal-preview.clarity-board .tile[data-terrain="void"]{
+ background-image:radial-gradient(circle at 23% 28%,#bac3b017 0 1px,transparent 1px),radial-gradient(circle at 74% 77%,#10191833 0 1px,transparent 2px),linear-gradient(145deg,#353c37,#29322e)!important;
+ background-size:100% 100%;background-color:#2c3531;
+}
+body .eternal-preview.clarity-board.chapter-1 .tile[data-terrain="void"]{background-image:radial-gradient(circle at 20% 30%,#afc9bd16 0 1px,transparent 2px),linear-gradient(145deg,#31413e,#25332f)!important}
+body .eternal-preview.clarity-board.chapter-2 .tile[data-terrain="void"]{background-image:radial-gradient(circle at 24% 31%,#f2d4a91a 0 1px,transparent 2px),linear-gradient(145deg,#4a4234,#393327)!important}
+body .eternal-preview.clarity-board.chapter-3 .tile[data-terrain="void"]{background-image:radial-gradient(circle at 24% 31%,#cebee71a 0 1px,transparent 2px),linear-gradient(145deg,#413a4c,#302a3c)!important}
+body .eternal-preview.clarity-board .tile[data-terrain="void"][data-art-variant="1"]{background-position:0 0,0 0,0 0;box-shadow:inset 0 0 0 1px #0e171c77,inset 2px 2px 0 #c4c9b109}
+body .eternal-preview.clarity-board .tile[data-terrain="void"][data-art-variant="3"]{box-shadow:inset 0 0 0 1px #0e171c77,inset -2px -2px 0 #10181524}
+body .eternal-preview.clarity-board .tile .tactical-landmark,body .eternal-preview.clarity-board .tile .tactical-unit{image-rendering:pixelated}
+body .eternal-preview.clarity-board .tile .tactical-unit{filter:drop-shadow(0 1px 1px #080d11)}
+body .eternal-preview.clarity-board .tile.hero-tile .tactical-unit{filter:drop-shadow(1px 0 #ffe2a0) drop-shadow(-1px 0 #ffe2a0)}
+body.eternal-ui:not(.large-text) .expedition-hand .tactical-card-art{background:radial-gradient(ellipse at 50% 73%,#465047,#1d2629 68%);border-color:#836f51}
+body .eternal-preview.clarity-board .tile.legal{outline:2px solid #a7f2ab!important;outline-offset:-2px;box-shadow:inset 0 0 0 3px #244a2a;z-index:2}
+body .eternal-preview.clarity-board .tile:focus-visible{outline:3px solid white!important;outline-offset:-3px}
+body.high-contrast .eternal-preview.clarity-board .tile[data-terrain="void"]{background:#080808!important}

@@ -350,7 +350,7 @@ with sync_playwright() as pw:
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
  page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
- assert '1.0.0-rc.4' in page.title()
+ assert '1.0.0-rc.5' in page.title()
  page.locator('#seed').fill('4294967295')
  page.locator('.settlement-plot[data-id=archive]').click()
  assert page.locator('#seed').input_value()=='4294967295'
@@ -363,7 +363,7 @@ with sync_playwright() as pw:
  page.evaluate('navigator.serviceWorker.ready')
  page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
  ctx.set_offline(True);page.reload();page.wait_for_selector('.board')
- assert '1.0.0-rc.4' in page.title()
+ assert '1.0.0-rc.5' in page.title()
  assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.seed")==4294967295
  ctx.close()
  for kind,name in [('memory','La memoria del fuego'),('power','El círculo bajo custodia'),('balance','El mañana sin mapa')]:
