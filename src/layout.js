@@ -42,7 +42,7 @@ export function observeExpedition(root){
  });
  // Measure the inputs to board size, never the board itself. Fonts, wrapping and
  // native <details> can settle after a viewport event, particularly in WebKit.
- for(const selector of ['.expedition-command','.expedition-hand','.view-options','.map-inspector','.map-legend']){
+ for(const selector of ['.expedition-command','.expedition-hand','.view-options','.map-inspector','.map-legend','.expedition-sidebar']){
   const element=root.querySelector(selector);if(element)layoutObserver.observe(element);
  }
 }

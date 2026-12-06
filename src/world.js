@@ -46,3 +46,5 @@ export function worldChoice(p,action){
 export function validWorld(w,lap){
  return w===undefined||!!w&&typeof w==='object'&&!Array.isArray(w)&&w.version===1&&Number.isInteger(w.corruption)&&w.corruption>=0&&w.corruption<=100&&Number.isInteger(w.offeredLap)&&w.offeredLap>=0&&w.offeredLap<=lap&&Object.keys(w).every(k=>['version','corruption','offeredLap'].includes(k));
 }
+
+export const nextGuardianLap=r=>(Math.floor(r.lap/3)+1)*3;

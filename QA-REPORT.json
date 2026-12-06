@@ -3,7 +3,7 @@
   "label": "Grimdark Definitive Edition — candidate, not GOLD",
   "baselineCommit": "d2b309a49d6c332b864c7a2bd819aeac5c3f4b02",
   "nodeTests": {
-    "passed": 122,
+    "passed": 123,
     "result": "local; see QA.md"
   },
   "layout": {

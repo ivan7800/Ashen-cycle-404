@@ -8,7 +8,10 @@ SIZES=[(2560,1440),(1920,1080),(1600,900),(1440,900),(1366,768),(1280,800),(1280
 results=[]
 FIXTURE="""async () => {const e=await import('./src/engine.js');const d=await import('./src/data.js');const p=e.freshProfile();p.buildings={archive:1,forge:1,infirmary:1,shrine:1,watch:1,farm:1};p.wins=[0,1,2,3];p.unlocked=3;e.startRun(p,'sentinel',3,42,'normal','fracture');for(const id of ['field','field','wood','wood','rock','rock','canal','hamlet','cairn','beacon','tower','crypt','altar']){outer:for(let y=0;y<9;y++)for(let x=0;x<12;x++)if(e.canPlace(p.run,id,x,y)){p.run.hand=[id];e.place(p,0,x,y);break outer;}}p.run.hand=['field','wood','rock','canal','hamlet','beacon','tower','altar','cairn','mire'];for(let i=0;i<12;i++)e.loot(p.run);localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));localStorage.setItem('ashen-qa-fixture',JSON.stringify(p));}"""
 def geometry(page,selectors,w,h):
- page.wait_for_function("""ss=>ss.every(s=>{const r=document.querySelector(s).getBoundingClientRect();return r.top>=-1&&r.left>=-1&&r.bottom<=innerHeight+1&&r.right<=innerWidth+1&&r.width>0&&r.height>0})""",arg=selectors,timeout=3000)
+ deadline=time.monotonic()+3
+ while not page.evaluate("""ss=>ss.every(s=>{const r=document.querySelector(s).getBoundingClientRect();return r.top>=-1&&r.left>=-1&&r.bottom<=innerHeight+1&&r.right<=innerWidth+1&&r.width>0&&r.height>0})""",selectors):
+  if time.monotonic()>=deadline:break
+  page.wait_for_timeout(40)
  boxes=page.evaluate("""ss=>Object.fromEntries(ss.map(s=>{const el=document.querySelector(s),r=el.getBoundingClientRect();const x=Math.max(0,Math.min(innerWidth-1,r.x+r.width/2)),y=Math.max(0,Math.min(innerHeight-1,r.y+r.height/2));const top=document.elementFromPoint(x,y);return [s,{x:r.x,y:r.y,right:r.right,bottom:r.bottom,width:r.width,height:r.height,occluded:!el.contains(top)&&el!==top}]}))""",selectors)
  assert all(b['x']>=-1 and b['y']>=-1 and b['right']<=w+1 and b['bottom']<=h+1 and b['width']>0 and b['height']>0 and not b['occluded'] for b in boxes.values()),(w,h,boxes)
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
@@ -55,6 +58,8 @@ with sync_playwright() as pw:
   # Defeating the final guardian on low/high corruption reaches both new endings.
   for level,title in [(0,'La aurora sin tributo'),(100,'El refugio de los huecos')]:
    page.set_viewport_size({'width':1280,'height':800});page.evaluate("""async level=>{const p=JSON.parse(localStorage.getItem('ashen-cycle-404-v1'));const e=await import('./src/engine.js');p.run.finished=false;p.run.hp=e.stats(p).hp;p.run.world.corruption=level;e.beginBattle(p,['null']);p.run.battle.enemies[0].hp=1;e.combatRound(p);localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));localStorage.setItem('ashen-qa-fixture',JSON.stringify(p));}""",level);page.reload();page.wait_for_selector('.ending');assert title in page.locator('.ending').inner_text();page.screenshot(path=str(ART/(engine+'-ending-'+str(level)+'.png')))
+  # Unlock and start the endless mode through its actual camp selector.
+  page.evaluate("""async()=>{const {freshProfile}=await import('./src/engine.js');const p=freshProfile();p.wins=[0,1,2,3];p.unlocked=3;localStorage.setItem('ashen-qa-fixture',JSON.stringify(p));}""");page.reload();page.wait_for_selector('#mode-select');page.locator('#mode-select').select_option('endless');page.locator('[data-action=start]').click();page.locator('[data-action=manage-tab][data-id=world]').click();assert 'Ciclo sin fin' in page.locator('.world-panel h3').inner_text();assert page.locator('.expedition-command progress').last.get_attribute('max')=='3'
   assert not errors and not http,(engine,errors,http)
   print(engine,'layout, 24 zoom/size combinations, full hand, inventory, modes, combat and endings PASS',flush=True);ctx.close();b.close()
 (ART/'layout-results.json').write_text(json.dumps(results,indent=2))

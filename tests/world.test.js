@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {freshProfile,startRun,beginBattle,combatRound,step,makeEnemy,stats,loot,chooseRelic} from '../src/engine.js';
-import {weather,worldChoice,worldDawn,validWorld,corruptionTier,cursedRelics} from '../src/world.js';
+import {weather,worldChoice,worldDawn,validWorld,corruptionTier,cursedRelics,nextGuardianLap} from '../src/world.js';
 import {valid,importSave} from '../src/storage.js';
 import {readLayout,writeLayout,resetLayout} from '../src/layout.js';
 const run=(mode='fracture')=>{const p=freshProfile();if(mode==='endless'){p.wins=[0,1,2,3];p.unlocked=3;}startRun(p,'sentinel',0,42,'normal',mode);return p;};
@@ -22,3 +22,5 @@ test('first RC8 save preserves original local bytes in a separate recovery copy'
 
 test('item identifiers stay unique at imported allocator boundaries',()=>{const p=run();p.run.nextId=1e9;const a=loot(p.run),b=loot(p.run);assert.notEqual(a.id,b.id);assert.ok(valid(p));p.run.inventory.push(structuredClone(a));assert.equal(valid(p),false);assert.throws(()=>importSave(JSON.stringify(p)));});
 test('mode and corruption state must be mutually consistent',()=>{for(const modify of [p=>delete p.run.world,p=>delete p.run.mode]){const p=run();modify(p);assert.equal(valid(p),false);}});
+
+test('endless guardian HUD follows laps instead of obsolete campaign pressure',()=>{for(const [lap,next] of [[1,3],[2,3],[3,6],[5,6],[6,9],[998,999]])assert.equal(nextGuardianLap({lap}),next);});
