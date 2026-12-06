@@ -116,3 +116,7 @@ Cuatro transformaciones derivadas de una carta central y dos vecinas ortogonales
 
 ## Eternal Loop — Preview 23: Echoes of Ash, partitura adaptativa
 Quince temas procedurales originales (doce conservados y tres nuevos de combate regional), cada uno con cuatro frases de 16 pasos, motivos, armonías, drones y pulsos tonales regionales. Transición suave entre buses, liberación de osciladores, límite de 96 voces, mute independiente y silencio al ocultar la pestaña. Catálogo en opciones y tema actual en expedición. No se descargan muestras ni se usa RNG de juego; no se cambia el motor ni el guardado. La prueba Web Audio verifica planificación y limpieza, no la calidad musical percibida ni dispositivos de audio físicos.
+
+
+## Eternal Loop — Preview 24 / 1.0.0-rc.2
+Candidata final, no GOLD. Corregidos ataques del eco/atalaya tras muerte por reflejo, pérdida de semilla durante redibujado del campamento, acceso del mando al catálogo musical, y coherencia de versión del shell PWA. Textos de cartas, clase y formación alineados con el motor. Sin migración de guardado: versión de datos 1. Auditoría ampliada a 1.000 expediciones con desglose por clase, pruebas de los tres epílogos mediante duelos finales reales con fixtures de diario, controles, caché y regresión acumulada. Sin cambios deliberados de dificultad ni arte. No se certifica ausencia total de bugs. Para actualizar una PWA controlada, cerrar todas las pestañas/ventanas del juego y volver a abrir. Aceptación manual pendiente.

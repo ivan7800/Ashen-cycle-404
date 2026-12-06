@@ -1,7 +1,7 @@
 export const W=12,H=9;
 // All names, rules, values, and artwork in this project are original.
 export const classes={
- sentinel:{name:'Centinela',hp:110,attack:12,armor:3,evade:.06,crit:.09,desc:'Resiste y contraataca. Escudo innato.',unlock:null},
+ sentinel:{name:'Centinela',hp:110,attack:12,armor:3,evade:.06,crit:.09,desc:'Equilibrio entre vida, ataque y defensa.',unlock:null},
  stalker:{name:'Acechador',hp:82,attack:16,armor:1,evade:.22,crit:.23,desc:'Golpes críticos y evasión. Dos ataques ocasionales.',unlock:'forge'},
  medium:{name:'Médium',hp:90,attack:10,armor:2,evade:.10,crit:.12,desc:'Invoca un eco que absorbe daño y ataca.',unlock:'archive'},
  warden:{name:'Custodio',hp:124,attack:10,armor:5,evade:.04,crit:.07,desc:'Devuelve 4 de daño al primer adversario que lo hiere cada asalto.',unlock:'watch'},
@@ -11,9 +11,9 @@ export const classes={
 export const cards={
  cairn:{name:'Túmulo',zone:'road',symbol:'†',desc:'Genera un huesudo cada dos días.',spawn:'bone',rate:2},
  mire:{name:'Ciénaga',zone:'road',symbol:'≈',desc:'Genera una larva cada día. Cura recibida -30%.',spawn:'larva',rate:1},
- hamlet:{name:'Refugio',zone:'road',symbol:'⌂',desc:'Cura 12 al cruzarlo; concede encargos.',heal:12},
+ hamlet:{name:'Refugio',zone:'road',symbol:'⌂',desc:'Cura 12 al cruzarlo; concede 2 XP y 1 vívere.',heal:12},
  grove:{name:'Arboleda negra',zone:'road',symbol:'♠',desc:'Genera una bestia cada dos días.',spawn:'beast',rate:2},
- crossing:{name:'Puesto del cuervo',zone:'road',symbol:'╬',desc:'Entrega una carta y un fragmento al cruzarlo.'},
+ crossing:{name:'Puesto del cuervo',zone:'road',symbol:'╬',desc:'Entrega una carta y 1 esencia al cruzarlo.'},
  altar:{name:'Altar de sal',zone:'road',symbol:'‡',desc:'Cura 5 y purga veneno al cruzarlo.',heal:5},
  ruins:{name:'Ruinas',zone:'road',symbol:'▥',desc:'Genera un espectro cada dos días.',spawn:'wraith',rate:2},
  thorn:{name:'Espino',zone:'near',symbol:'✦',desc:'Añade una espina enemiga al camino vecino.',spawn:'thornling',rate:2},
@@ -25,11 +25,11 @@ export const cards={
  tower:{name:'Atalaya',zone:'near',symbol:'♜',desc:'Dispara 4 de daño por asalto en caminos vecinos.'},
  field:{name:'Pradera',zone:'wild',symbol:'✿',desc:'Cura 2 cada amanecer; 4 junto a terreno, 6 junto a canal.'},
  rock:{name:'Peñasco',zone:'wild',symbol:'◆',desc:'+5 vida máxima; +2 por roca vecina.'},
- wood:{name:'Bosque',zone:'wild',symbol:'♣',desc:'+2% velocidad de ataque; +5% junto a un canal.'},
+ wood:{name:'Bosque',zone:'wild',symbol:'♣',desc:'+2 puntos porcentuales de ataque adicional; +5 junto a un canal.'},
  canal:{name:'Canal de ceniza',zone:'wild',symbol:'~',desc:'Potencia bosques y praderas contiguos.'},
  desert:{name:'Salinas',zone:'wild',symbol:'░',desc:'Reduce 2% vida enemiga (máx. 24%).'},
  library:{name:'Biblioteca',zone:'wild',symbol:'▤',desc:'+1 XP por combate. Requiere Archivo.',unlock:'archive'},
- garden:{name:'Jardín de huesos',zone:'wild',symbol:'✚',desc:'+2 daño al eco o +1 daño base. Requiere Archivo.',unlock:'archive'},
+ garden:{name:'Jardín de huesos',zone:'wild',symbol:'✚',desc:'+1 ataque base; además +2 daño al eco del Médium. Requiere Archivo.',unlock:'archive'},
  furnace:{name:'Horno',zone:'wild',symbol:'▧',desc:'+1 armadura; +2 junto a roca. Requiere Forja.',unlock:'forge'},
  obelisk:{name:'Obelisco',zone:'wild',symbol:'♦',desc:'+3% daño crítico. Requiere Santuario.',unlock:'shrine'},
  well:{name:'Pozo del alba',zone:'road',symbol:'○',desc:'Cura 8 y reduce el veneno en 3 al cruzarlo.',heal:8,unlock:'infirmary'},
