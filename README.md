@@ -1,4 +1,4 @@
-# ASHEN CYCLE 404 · Eternal Loop Edition · v1.0.0-rc.6.1
+# ASHEN CYCLE 404 · Eternal Loop Edition · v1.0.0-rc.8
 
 Roguelite web de fantasía oscura: construye el mundo mientras tu aventurero recorre un circuito y combate automáticamente. Elige cuándo arriesgar el botín y cuándo volver al fuego. Inspiración mecánica: el género de expediciones circulares (Loop Hero); no es un port oficial ni una reproducción de sus contenidos. Código, ilustraciones pixel art, nombres, narrativa y sonido sintetizado originales de este proyecto.
 
@@ -125,7 +125,7 @@ Respuesta a la legibilidad insuficiente: modo claro por defecto, suelos vacíos 
 74 recursos SVG originales de cuadrícula de 32 unidades, diseñados para pequeñas escalas: 32 iconos de cartas/campamento, 20 siluetas de personajes, 6 conexiones de camino y 16 variantes de canal. El modo claro utiliza los nuevos sprites en tablero y mano; los modos ambiental y clásico mantienen sus recursos. Los retratos y las animaciones de combate permanecen intactos. Se priorizan siluetas, contraste y continuidad del camino sobre detalle pictórico. No se modifican las reglas ni partidas. La aceptación artística del usuario sigue pendiente.
 
 
-## Eternal Loop 1.0.0-rc.6.1 — Pixel Forge: materia y luz
+## Eternal Loop 1.0.0-rc.8 — Pixel Forge: materia y luz
 Pulido de los 74 SVG tácticos existentes: rampas discretas de luz y sombra en siluetas, 29 recursos con detalles propios adicionales, seis caminos de adoquín continuo y 15 canales conectados con reflejos y orillas diferenciados. El canal aislado y los iconos también reciben sombreado. Fondos vacíos regionales de contraste reducido y unión de caminos sin huecos. Sin reemplazar retratos, animaciones, reglas ni guardados; arte ambiental y clásico preservados. La calidad perceptiva requiere aceptación humana; se conservan todas las pruebas anteriores y la auditoría de 1.000 expediciones.
 
 ## RC6 — Living Board (candidata)
@@ -133,3 +133,6 @@ Pulido de los 74 SVG tácticos existentes: rampas discretas de luz y sombra en s
 
 ## RC6.1 — Visual recovery
 Por valoración del titular, se restablece exactamente el CSS de RC5 y su lista de precarga. Los 19 SVG experimentales Living Board se conservan en el repositorio pero no se cargan ni se precachean. Se conserva la prueba dinámica de versión de caché, el motor, los 74 sprites originales, los modos gráficos y el guardado v1. No se integra RC7. Aceptación visual humana pendiente.
+
+## RC8 — Grimdark Definitive · Interface candidate
+Primera entrega de la renovación integral: modo raster regional atmosférico por defecto para nuevas preferencias, modo táctico y clásico conservados, mapa con presupuesto vertical adaptativo, controles superiores, mano horizontal, combate y gestión en columna lateral desplazable, pantalla completa y restablecimiento de vista. Hoja adicional assets/definitive.css; CSS RC5 intacto, sin sustituir arte. Nuevas capturas y aserciones de viewport en ocho resoluciones de escritorio y dos móviles. No se integra RC7 ni se amplían los catálogos en este incremento. CI, aceptación perceptiva y despliegue pendientes.

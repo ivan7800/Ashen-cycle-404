@@ -138,3 +138,6 @@ Pulido de los 74 SVG tácticos existentes: rampas discretas de luz y sombra en s
 
 ## RC6.1 — Visual recovery
 Por valoración del titular, se restablece exactamente el CSS de RC5 y su lista de precarga. Los 19 SVG experimentales Living Board se conservan en el repositorio pero no se cargan ni se precachean. Se conserva la prueba dinámica de versión de caché, el motor, los 74 sprites originales, los modos gráficos y el guardado v1. No se integra RC7. Aceptación visual humana pendiente.
+
+## RC8 — Grimdark Definitive · Interface candidate
+Primera entrega de la renovación integral: modo raster regional atmosférico por defecto para nuevas preferencias, modo táctico y clásico conservados, mapa con presupuesto vertical adaptativo, controles superiores, mano horizontal, combate y gestión en columna lateral desplazable, pantalla completa y restablecimiento de vista. Hoja adicional assets/definitive.css; CSS RC5 intacto, sin sustituir arte. Nuevas capturas y aserciones de viewport en ocho resoluciones de escritorio y dos móviles. No se integra RC7 ni se amplían los catálogos en este incremento. CI, aceptación perceptiva y despliegue pendientes.
