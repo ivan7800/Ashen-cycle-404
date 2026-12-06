@@ -416,3 +416,25 @@ body.eternal-ui .expedition-sidebar .scroll:has(.relic-item){max-height:440px}
 .high-contrast .equipment-rarity,.high-contrast .equipment-slot,.high-contrast .equipment-stats small,.high-contrast .equipment-stats b,.high-contrast .legendary-bonus{color:#fff}
 @media(pointer:coarse){.relic-actions button{min-height:44px}}
 @media(max-width:480px){.equipment-head{grid-template-columns:52px minmax(0,1fr)}.relic-actions button{min-height:44px}}
+
+/* Preview 22: derived mixed terrain transformations, not an extra save layer. */
+.synergy-panel{display:grid;gap:6px;margin:6px 0;padding:7px;border:1px solid var(--line);background:#131c20;min-width:0}
+.synergy-toolbar{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.synergy-toolbar>small{font:10px/1.5 monospace;letter-spacing:1px;color:var(--gold)}
+.synergy-toolbar button{font-size:12px;padding:4px 8px;min-height:28px}
+.synergy-list{display:flex;flex-wrap:wrap;gap:4px}
+.synergy-entry{border:1px solid #6c9079;padding:4px 6px;font-size:12px;color:#cbe1be;background:#1a2c25}
+.synergy-entry.is-dormant{border-color:#7c7771;background:#252426;color:#bdb9ac}
+.synergy-recipes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:5px;margin:3px 0}
+.synergy-recipe{display:grid;gap:3px;padding:6px;border:1px solid #715b40;background:#24201a;font-size:12px;min-width:0;overflow-wrap:anywhere}
+.synergy-recipe b{color:var(--gold)}.synergy-recipe small{font-size:11px;color:#c8c0af}
+.tile.synergy-active{box-shadow:inset 0 0 0 2px #d4cb77}
+.synergy-mark{position:absolute;bottom:2px;left:2px;display:grid;place-items:center;width:15px;height:15px;font:bold 11px/1 monospace;color:#ffe9a7;background:#302819;border:1px solid #dec482;z-index:5;pointer-events:none}
+.tile.synergy-dormant .synergy-mark{color:#bab6ad;background:#252426;border-color:#87817a}
+.tile.synergy-preview{outline:2px dashed #7cf2b6!important;outline-offset:-3px;z-index:2}
+.tile.synergy-loss-preview{outline:2px dashed #f3a18d!important;outline-offset:-3px;z-index:2}
+.tile.synergy-preview.synergy-loss-preview{outline-color:#f6cb80!important}
+.high-contrast .synergy-panel,.high-contrast .synergy-entry,.high-contrast .synergy-recipe{background:#080808;border-color:#fff;color:#fff}
+.high-contrast .synergy-recipe small,.high-contrast .synergy-recipe b{color:#fff}
+.high-contrast .tile.synergy-preview,.high-contrast .tile.synergy-loss-preview{outline-color:white!important}
+@media(max-width:480px){.synergy-mark{width:11px;height:11px;font-size:8px;bottom:1px;left:1px}.synergy-toolbar button{min-height:38px}}

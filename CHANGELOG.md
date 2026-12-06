@@ -108,3 +108,7 @@ Plano de seis parcelas seleccionables con cuatro estados visuales y ficha de cos
 
 ## Eternal Loop — Preview 21: Reliquary
 Diez iconos SVG originales dibujados sobre cuadrícula de 48 píxeles: cinco tipos de equipo y cinco legendarios. Rarezas con color y texto, estadísticas, don legendario incluido, comparación real y valor de reciclaje. Conserva los objetos y las reglas de botín, equipar y reciclar del motor. El modo clásico no usa los iconos nuevos. Pruebas nuevas de catálogo, caché y acciones reales, incluida persistencia y offline. La prueba de legendarios usa un estado controlado y no certifica probabilidades de botín; aceptación visual humana pendiente.
+
+
+## Eternal Loop — Preview 22: Sinergias mixtas
+Cuatro transformaciones derivadas de una carta central y dos vecinas ortogonales: Veta de rescoldo (+1 ataque), Refugio fértil (+2 víveres al pasar), Santuario del alba (+6 curación al pasar), Puesto de caravanas (+1 madera y +1 piedra al pasar). Se conservan las 31 cartas, las cuatro formaciones anteriores, las reglas de colocación y el formato de guardado. Tres anclas activas por receta, orden determinista, reserva automática, avisos de activación/desactivación en tablero y códice. Las recompensas de paso requieren atravesar la casilla y no se conceden al construir. Los nuevos efectos modifican el equilibrio; no son una migración ni nuevos PNG. Añadidas pruebas de geometría, límite, acciones reales, offline y muestra de 400 expediciones deterministas; la muestra no sustituye una partida humana ni mide una política optimizada para sinergias.
