@@ -116,7 +116,7 @@ with sync_playwright() as pw:
  assert page.locator('.eternal-preview').count()==1
  assert page.locator('.expedition-layout').count()==1
  assert page.locator('.premium-card-art').count()>0
- assert page.locator('.route-base').first.get_attribute('src').endswith('.png')
+ assert page.locator('.route-base').first.get_attribute('src').startswith('assets/art/tactical/road-')
  assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
  before=page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")
  page.locator('[data-action=art-mode]').click();assert page.locator('.eternal-preview').count()==0
@@ -350,7 +350,7 @@ with sync_playwright() as pw:
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
  page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
- assert '1.0.0-rc.3' in page.title()
+ assert '1.0.0-rc.4' in page.title()
  page.locator('#seed').fill('4294967295')
  page.locator('.settlement-plot[data-id=archive]').click()
  assert page.locator('#seed').input_value()=='4294967295'
@@ -363,7 +363,7 @@ with sync_playwright() as pw:
  page.evaluate('navigator.serviceWorker.ready')
  page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
  ctx.set_offline(True);page.reload();page.wait_for_selector('.board')
- assert '1.0.0-rc.3' in page.title()
+ assert '1.0.0-rc.4' in page.title()
  assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.seed")==4294967295
  ctx.close()
  for kind,name in [('memory','La memoria del fuego'),('power','El círculo bajo custodia'),('balance','El mañana sin mapa')]:
@@ -401,7 +401,13 @@ with sync_playwright() as pw:
  assert page.locator('.map-tile-label').count()>=10
  assert page.locator('.map-legend').count()==1
  assert page.locator('.tile[data-terrain=void]').first.evaluate("(el)=>getComputedStyle(el).backgroundImage.startsWith('radial-gradient')")
- assert page.locator('.route-base').first.evaluate("(el)=>getComputedStyle(el).filter.includes('brightness(1.42)')")
+ assert page.locator('.route-base').first.evaluate("(el)=>getComputedStyle(el).filter==='none'")
+ assert page.locator('.tactical-unit').count()>0
+ assert page.locator('.tactical-landmark').count()>=10
+ assert page.locator('.tactical-card-art').count()==6
+ assert page.locator('.tile[data-terrain=wood] .tactical-landmark').first.evaluate("(el)=>getComputedStyle(el).visibility==='visible'")
+ assert page.locator('.tile[data-terrain=rock]').first.evaluate("(el)=>getComputedStyle(el).backgroundImage==='none'")
+ assert page.evaluate("() => Promise.all(Array.from(document.images,i=>i.decode().then(()=>true,()=>false))).then(a=>a.every(Boolean))")
  assert page.locator('.tile[data-terrain=hamlet]').count()==1
  tile=page.locator('.tile[data-terrain=hamlet]').first
  tile.focus();assert 'Refugio' in page.locator('.map-inspector').inner_text()
@@ -410,6 +416,10 @@ with sync_playwright() as pw:
  page.screenshot(path=str(ART/'clarity-1280x800.png'),full_page=False)
  page.locator('[data-action=map-clarity]').click();assert page.locator('.clarity-board').count()==0
  assert page.locator('.map-tile-label').count()==0
+ assert page.locator('.route-base').first.get_attribute('src').endswith('.png')
+ assert page.locator('.tactical-unit').count()==0
+ assert page.locator('.tactical-landmark').count()==0
+ assert page.locator('.tactical-card-art').count()==0
  page.screenshot(path=str(ART/'atmosphere-1280x800.png'),full_page=False)
  page.reload();page.wait_for_selector('.board');assert page.locator('.clarity-board').count()==0
  page.locator('[data-action=map-clarity]').click()
@@ -434,4 +444,16 @@ with sync_playwright() as pw:
  assert page.locator('.map-hero-mark').count()==1
  assert not errors and not failed,(errors,failed)
  print('Clarity: tactical vs atmospheric, labels, hero/enemy badges, inspection, legal tiles, persistent preference, local zoom and offline PASS')
+ browser.close()
+
+# RC4: independently decode every tactical asset and generate a sprite contact sheet.
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ page=browser.new_page(viewport={'width':1280,'height':900})
+ page.goto(ETERNAL_BASE)
+ result=page.evaluate("""async()=>{const {cards,classes,enemies}=await import('./src/data.js');const ids=[...Object.keys(cards).map(id=>'tile-'+id),'tile-camp-tile',...Object.keys(classes).concat(Object.keys(enemies)).map(id=>'unit-'+id),...['ne','ns','nw','es','ew','sw'].map(id=>'road-'+id),...Array.from({length:16},(_,i)=>'canal-'+i)];const imgs=await Promise.all(ids.map(async id=>{const img=new Image();img.src='assets/art/tactical/'+id+'.svg';await img.decode();return [id,img];}));const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=900;const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;c.fillStyle='#182328';c.fillRect(0,0,1080,900);c.fillStyle='#f0e5d1';c.font='bold 20px monospace';c.fillText('PIXEL FORGE / 74 sprites / original 32-unit grid',15,27);imgs.forEach(([id,img],i)=>{const x=(i%10)*108,y=40+Math.floor(i/10)*105;c.fillStyle='#354047';c.fillRect(x+4,y+2,100,100);c.drawImage(img,x+22,y+3,64,64);c.fillStyle='#f0e5d1';c.font='11px monospace';c.fillText(id.replace('unit-','').replace('tile-',''),x+8,y+84);});return {count:imgs.length,valid:imgs.every(([id,img])=>img.naturalWidth===64&&img.naturalHeight===64),png:canvas.toDataURL('image/png').split(',')[1]};}""")
+ assert result['count']==74 and result['valid']
+ import base64
+ (ART/'pixel-forge-contact-sheet.png').write_bytes(base64.b64decode(result['png']))
+ print('Pixel Forge: 74 independent SVG decodes at 64px, map/hand integration, previous modes and offline PASS')
  browser.close()

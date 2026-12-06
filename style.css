@@ -492,3 +492,25 @@ body.eternal-ui .expedition-hand .card.selected{outline:3px solid #fff0a1;outlin
 .high-contrast .clarity-board .tile{background:#080808!important}.high-contrast .clarity-board .tile.legal,.high-contrast .clarity-board .tile.hero-tile{outline-color:white!important}
 .high-contrast .map-inspector,.high-contrast .map-legend span{border-color:white;color:white}
 @media(max-width:600px){.map-tile-label{font-size:7px;padding:0 1px}.map-hero-mark,.map-enemy-mark{font-size:8px;min-width:10px;padding:0 1px}.map-legend{font-size:10px}.map-zoomed .map-tile-label{font-size:11px}.map-zoomed .map-hero-mark,.map-zoomed .map-enemy-mark{font-size:11px}}
+
+/* RC4 Pixel Forge: bespoke small-scale sprites and uninterrupted paths. */
+body .eternal-preview.clarity-board .tile:is([data-terrain="field"],[data-terrain="wood"],[data-terrain="rock"]){background-image:none!important;background-color:#344438}
+body .eternal-preview.clarity-board .tile[data-terrain="rock"]{background-color:#414850}
+body .eternal-preview.clarity-board .tile[data-terrain="field"]{background-color:#474d32}
+body .eternal-preview.clarity-board .tile[data-terrain="canal"]{background-color:#263e49}
+body .eternal-preview.clarity-board .tile[data-map-kind="danger"]:not(.route-tile){background-color:#44333b}
+body .eternal-preview.clarity-board .tile[data-map-kind="support"]:not(.route-tile){background-color:#34434a}
+body .eternal-preview.clarity-board .tile .tactical-landmark{visibility:visible!important;position:absolute;inset:1% 3% 12%;width:94%;height:87%;object-fit:contain;filter:none!important;transform:none;box-shadow:none;border-radius:0}
+body .eternal-preview.clarity-board .tile[data-terrain="canal"] .tactical-landmark{inset:0;width:100%;height:100%}
+body .eternal-preview.clarity-board .tile.route-tile .tactical-landmark{inset:0 4% 12%;width:92%;height:88%}
+body .eternal-preview.clarity-board .tile.route-tile .route-base{filter:none!important}
+body .eternal-preview.clarity-board .tile.route-tile[data-occupied="true"] .tactical-landmark,body .eternal-preview.clarity-board .tile.hero-tile .tactical-landmark{inset:auto 0 0 auto;width:40%;height:40%;opacity:.85}
+body .eternal-preview.clarity-board .tile.route-tile .unit.tactical-unit{inset:0 1% 9%;width:98%;height:91%;filter:drop-shadow(0 1px 1px #121519)}
+body .eternal-preview.clarity-board .tile.hero-tile .unit.tactical-unit{filter:drop-shadow(1px 0 #ffe2a0) drop-shadow(-1px 0 #ffe2a0)}
+body.eternal-ui:not(.large-text) .expedition-hand .tactical-card-art{object-fit:contain;background:radial-gradient(ellipse,#344448,#171d21);padding:3px}
+body .clarity-board .tile.illegal:not(.hero-tile):not([data-occupied="true"]) .tactical-landmark{filter:none!important}
+.clarity-board .map-tile-label{padding:0 2px;font-size:9px}
+.clarity-board .synergy-mark{top:1px;left:auto;right:1px;bottom:auto}
+.clarity-board .tile[data-occupied="true"] .synergy-mark{top:auto;bottom:1px;left:1px;right:auto}
+@media(min-width:1500px){.clarity-board .map-tile-label{font-size:11px}}
+@media(max-width:600px){.clarity-board .map-tile-label{font-size:7px;padding:0 1px}.map-zoomed .clarity-board .map-tile-label{font-size:11px}}
