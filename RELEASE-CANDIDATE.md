@@ -1,4 +1,4 @@
-# ASHEN CYCLE 404 — Eternal Loop Edition 1.0.0-rc.2
+# ASHEN CYCLE 404 — Eternal Loop Edition 1.0.0-rc.3
 
 Candidata final de Preview 24. No GOLD ni certificación de ausencia total de defectos. Versión de guardado 1.
 
@@ -20,3 +20,7 @@ La PR de RC2 exige Node, Chromium y auditoría de 1.000 expediciones. El artefac
 
 ## Limitaciones
 No auditoría externa certificada, no REA, no revisión perceptiva o física completa. El balance se estima con políticas y semillas determinadas, no representa tasas de éxito humanas. Construcciones y sinergias comparten parte del arte. Si una pestaña conserva una versión anterior, cerrar todas las ventanas del juego y reabrir para activar el nuevo service worker. No borrar datos del sitio sin exportar antes la partida.
+
+
+## Eternal Loop 1.0.0-rc.3 — Claridad táctica
+Respuesta a la legibilidad insuficiente: modo claro por defecto, suelos vacíos de baja frecuencia visual, caminos más luminosos, contraste de unidades, etiquetas compactas distintas por carta, indicadores de héroe/enemigos, detalle al tocar/enfocar, zoom local y preferencia gráfica persistente independiente del guardado. Arte atmosférico y clásico conservados; animación Eternal activada por defecto. Cartas sin recortar y nombres de combate contrastados. Sin cambios en el motor, economía ni guardado. Se valida en Chromium y se conserva la aceptación visual humana pendiente.

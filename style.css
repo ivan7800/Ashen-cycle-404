@@ -447,3 +447,48 @@ body.eternal-ui .expedition-sidebar .scroll:has(.relic-item){max-height:440px}
 .score-groups b{color:var(--gold)}.score-groups p{font-size:12px;line-height:1.6;overflow-wrap:anywhere}
 .now-playing{flex-basis:100%;font-size:11px;overflow-wrap:anywhere}
 .high-contrast .score-catalog,.high-contrast .score-groups>section{background:#000;border-color:#fff}
+
+/* RC3: visual hierarchy at actual gameplay scale, without changing map geometry. */
+.map-scroll{width:100%;max-width:100%;min-width:0;overflow:auto;scrollbar-color:#b89a6a #231e19;overscroll-behavior:contain}
+body.eternal-ui .expedition-map .map-scroll.map-zoomed .board{min-width:850px;max-width:none;width:100%;margin:0}
+.clarity-board{--hero-mark:#fff4af;--enemy-mark:#ffb1a2;gap:1px;background:#0d1416!important}
+.clarity-board:after{display:none!important}
+body .eternal-preview.clarity-board .tile{filter:none!important;opacity:1!important;box-shadow:none;background-color:#202a2c;isolation:isolate}
+body .eternal-preview.clarity-board .tile[data-terrain="void"]{background-image:radial-gradient(ellipse at 42% 42%,#353b38,#252b2a 76%)!important;background-size:100% 100%;background-color:#252b2a}
+body .eternal-preview.clarity-board.chapter-1 .tile[data-terrain="void"]{background-image:radial-gradient(ellipse,#34423e,#202c2b 75%)!important}
+body .eternal-preview.clarity-board.chapter-2 .tile[data-terrain="void"]{background-image:radial-gradient(ellipse,#514c40,#37332d 75%)!important}
+body .eternal-preview.clarity-board.chapter-3 .tile[data-terrain="void"]{background-image:radial-gradient(ellipse,#423b51,#272532 75%)!important}
+body .eternal-preview.clarity-board .tile.route-tile{background-color:#64543c;box-shadow:inset 0 0 0 1px #cab17b44}
+body .eternal-preview.clarity-board .tile .route-base{filter:brightness(1.42) contrast(1.1) saturate(.8)!important}
+body .eternal-preview.clarity-board .tile .premium-landmark,body .eternal-preview.clarity-board .tile .premium-road-landmark{filter:brightness(1.24) contrast(1.08) saturate(1.12)!important}
+body .eternal-preview.clarity-board .tile[data-terrain="field"],body .eternal-preview.clarity-board .tile[data-terrain="wood"],body .eternal-preview.clarity-board .tile[data-terrain="rock"]{background-color:#30352b;background-blend-mode:normal;box-shadow:inset 0 0 0 1px #b6b99370}
+body .eternal-preview.clarity-board .tile .premium-canal{filter:brightness(1.16) saturate(1.25)!important}
+body .eternal-preview.clarity-board .tile.route-tile .unit.premium-unit{inset:1% 3% 12%;width:94%;height:87%;transform:none;z-index:3;filter:brightness(1.25) contrast(1.1) drop-shadow(1px 0 #070a0d) drop-shadow(-1px 0 #070a0d) drop-shadow(0 1px #070a0d) drop-shadow(0 -1px #070a0d)}
+body .eternal-preview.clarity-board .tile.hero-tile .unit.premium-unit{filter:brightness(1.36) drop-shadow(1px 0 #ffe2a0) drop-shadow(-1px 0 #ffe2a0) drop-shadow(0 1px #ffe2a0) drop-shadow(0 -1px #ffe2a0)}
+body .eternal-preview.clarity-board .tile.hero-tile{outline:2px solid #fff4af!important;outline-offset:-2px;box-shadow:inset 0 0 0 3px #584522}
+body .eternal-preview.clarity-board .tile[data-occupied="true"]:not(.hero-tile){box-shadow:inset 0 0 0 2px #c46b57}
+.clarity-board .count{display:none}
+.map-hero-mark,.map-enemy-mark,.map-tile-label{position:absolute;z-index:5;pointer-events:none;display:block;font:bold 10px/1.15 system-ui,sans-serif;letter-spacing:0;border:1px solid #0b1014;box-shadow:0 1px 2px #000b}
+.map-hero-mark{top:1px;left:1px;min-width:14px;text-align:center;padding:1px 2px;background:#fff0a1;color:#201a0d;border-color:#514322;border-radius:2px}
+.map-enemy-mark{top:1px;right:1px;min-width:14px;text-align:center;padding:1px 2px;color:#fff4eb;background:#902e25;border-color:#ffb6a1;border-radius:2px}
+.map-tile-label{bottom:1px;left:50%;transform:translateX(-50%);padding:1px 3px;background:#13222a;color:#fff6dc;border-color:#9caca4;border-radius:2px;max-width:98%;white-space:nowrap}
+.map-kind-danger{background:#57281e;border-color:#eaa78a}.map-kind-healing{background:#214b35;border-color:#9bd3a3}.map-kind-support{background:#233e52;border-color:#a1c8e5}.map-kind-terrain{background:#303c25;border-color:#bfce93}.map-kind-camp{background:#685027;border-color:#f6dfa1}
+body .eternal-preview.clarity-board .tile.legal{outline:2px solid #a7f2ab!important;outline-offset:-2px;box-shadow:inset 0 0 0 3px #244a2a;z-index:2}
+body .eternal-preview.clarity-board .tile.illegal:not(.hero-tile):not([data-occupied="true"]) .terrain-art{filter:brightness(.77)!important}
+body .eternal-preview.clarity-board .tile.synergy-preview{outline:2px dashed #7cf2b6!important;outline-offset:-3px}
+body .eternal-preview.clarity-board .tile.synergy-loss-preview{outline:2px dashed #f3a18d!important;outline-offset:-3px}
+body .eternal-preview.clarity-board .tile:focus-visible{outline:3px solid white!important;outline-offset:-3px;z-index:6}
+.map-legend{display:flex;flex-wrap:wrap;gap:5px 8px;padding:3px 0;font:11px/1.3 system-ui,sans-serif;color:#f0e5d1}
+.map-legend span{border-left:3px solid #c9b17c;padding-left:4px}.map-legend .legend-hero{border-color:#fff0a1}.map-legend .legend-enemy{border-color:#ec9984}.map-legend .legend-build{border-color:#a1c8e5}.map-legend .legend-legal{border-color:#a7f2ab}
+.map-inspector{min-height:1.55em;padding:3px 5px;background:#111b20;color:#e8e1d3;font:12px/1.4 system-ui,sans-serif;border:1px solid #53615c;overflow-wrap:anywhere}
+body.eternal-ui:not(.large-text) .expedition-hand .premium-card-art{object-fit:contain;background:#101719}
+body.eternal-ui .expedition-hand .card b{color:#fff3dc;font-family:system-ui,sans-serif;font-weight:650}
+body.eternal-ui .expedition-hand .card small{color:#d8d1c3}
+body.eternal-ui .expedition-hand .card.selected{outline:3px solid #fff0a1;outline-offset:-3px}
+.battle.eternal-arena .arena::before{background:linear-gradient(180deg,#0b0b1530 0%,#08090d28 42%,#101013bd 76%,#0b0b13e8 100%)}
+.battle.eternal-arena .fighter .combat-sprite{filter:brightness(1.17) drop-shadow(0 2px 2px #000) drop-shadow(1px 0 #0b0d12) drop-shadow(-1px 0 #0b0d12)}
+.battle.eternal-arena .fighter>b{background:#101820e8;border:1px solid #a89c83;padding:3px 5px;color:#fff0d6;line-height:1.3}
+.battle.eternal-arena .enemy-fighter>b{border-color:#cc8d7e;color:#ffe0d6}
+.high-contrast .clarity-board .tile{background:#080808!important}.high-contrast .clarity-board .tile.legal,.high-contrast .clarity-board .tile.hero-tile{outline-color:white!important}
+.high-contrast .map-inspector,.high-contrast .map-legend span{border-color:white;color:white}
+@media(max-width:600px){.map-tile-label{font-size:7px;padding:0 1px}.map-hero-mark,.map-enemy-mark{font-size:8px;min-width:10px;padding:0 1px}.map-legend{font-size:10px}.map-zoomed .map-tile-label{font-size:11px}.map-zoomed .map-hero-mark,.map-zoomed .map-enemy-mark{font-size:11px}}

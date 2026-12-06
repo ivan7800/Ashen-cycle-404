@@ -133,7 +133,7 @@ with sync_playwright() as pw:
   fp=fixture.new_page();fp.on('pageerror',lambda e:errors.append(str(e)));fp.goto(ETERNAL_BASE);fp.wait_for_selector('[data-action=start]')
   fp.evaluate("""async chapter=>{const e=await import('./src/engine.js');const d=await import('./src/data.js');const p=e.freshProfile();p.unlocked=3;e.startRun(p,'sentinel',chapter,42);e.beginBattle(p,[d.chapters[chapter].boss]);localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}""",chapter)
   fp.reload();fp.wait_for_selector('.boss-arena.chapter-'+str(chapter))
-  fp.locator('[data-action=pilot-art]').first.click()
+  assert fp.locator('[data-action=pilot-art]').first.get_attribute('aria-pressed')=='true'
   assert fp.locator('.pilot-strip').count()==2
   assert fp.locator('.guardian-cue').count()==1
   assert fp.locator('.pilot-strip').evaluate_all("(imgs)=>Promise.all(imgs.map(i=>i.decode().then(()=>i.naturalWidth===768&&i.naturalHeight===192))).then(v=>v.every(Boolean))")
@@ -350,7 +350,7 @@ with sync_playwright() as pw:
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
  page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
- assert '1.0.0-rc.2' in page.title()
+ assert '1.0.0-rc.3' in page.title()
  page.locator('#seed').fill('4294967295')
  page.locator('.settlement-plot[data-id=archive]').click()
  assert page.locator('#seed').input_value()=='4294967295'
@@ -363,7 +363,7 @@ with sync_playwright() as pw:
  page.evaluate('navigator.serviceWorker.ready')
  page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
  ctx.set_offline(True);page.reload();page.wait_for_selector('.board')
- assert '1.0.0-rc.2' in page.title()
+ assert '1.0.0-rc.3' in page.title()
  assert page.evaluate("JSON.parse(localStorage.getItem('ashen-cycle-404-v1')).run.seed")==4294967295
  ctx.close()
  for kind,name in [('memory','La memoria del fuego'),('power','El círculo bajo custodia'),('balance','El mañana sin mapa')]:
@@ -382,4 +382,56 @@ with sync_playwright() as pw:
   fixture.close()
  assert not errors and not failed,(errors,failed)
  print('RC2: seed draft, version-coherent offline shell, three real guardian-victory endings, and post-campaign unlock PASS')
+ browser.close()
+
+# RC3: readability checks across the actual board, not subjective visual certification.
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ ctx=browser.new_context(viewport={'width':1280,'height':800})
+ page=ctx.new_page();errors=[];failed=[]
+ page.on('pageerror',lambda e:errors.append(str(e)))
+ page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
+ page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
+ # Fill a valid board using real placement rules and retain its saved state.
+ page.evaluate("""async()=>{const {freshProfile,startRun,canPlace,place}=await import('./src/engine.js');const {W,H}=await import('./src/data.js');const {valid}=await import('./src/storage.js');const p=freshProfile();startRun(p,'sentinel',0,42);for(const id of ['field','field','wood','wood','rock','rock','canal','hamlet','cairn','beacon','tower','crypt','altar']){let done=false;for(let y=0;y<H&&!done;y++)for(let x=0;x<W&&!done;x++)if(canPlace(p.run,id,x,y)){p.run.hand=[id];done=place(p,0,x,y);}}p.run.hand=['field','wood','rock','canal','hamlet','beacon'];if(!valid(p))throw Error('Invalid map fixture');localStorage.setItem('ashen-cycle-404-v1',JSON.stringify(p));}""")
+ page.reload();page.wait_for_selector('.clarity-board')
+ assert page.locator('.tile').count()==108
+ assert page.locator('.map-hero-mark').count()==1
+ assert page.locator('.map-enemy-mark').count()>0
+ assert page.locator('.map-tile-label').count()>=10
+ assert page.locator('.map-legend').count()==1
+ assert page.locator('.tile[data-terrain=void]').first.evaluate("(el)=>getComputedStyle(el).backgroundImage.startsWith('radial-gradient')")
+ assert page.locator('.route-base').first.evaluate("(el)=>getComputedStyle(el).filter.includes('brightness(1.42)')")
+ assert page.locator('.tile[data-terrain=hamlet]').count()==1
+ tile=page.locator('.tile[data-terrain=hamlet]').first
+ tile.focus();assert 'Refugio' in page.locator('.map-inspector').inner_text()
+ before=page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")
+ tile.click();assert page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")==before
+ page.screenshot(path=str(ART/'clarity-1280x800.png'),full_page=False)
+ page.locator('[data-action=map-clarity]').click();assert page.locator('.clarity-board').count()==0
+ assert page.locator('.map-tile-label').count()==0
+ page.screenshot(path=str(ART/'atmosphere-1280x800.png'),full_page=False)
+ page.reload();page.wait_for_selector('.board');assert page.locator('.clarity-board').count()==0
+ page.locator('[data-action=map-clarity]').click()
+ assert page.evaluate("localStorage.getItem('ashen-cycle-404-v1')")==before
+ page.locator('[data-action=card]').first.click();assert page.locator('.tile.legal').count()>0
+ assert page.locator('.tile.legal').first.evaluate("(el)=>getComputedStyle(el).outlineStyle==='solid'||getComputedStyle(el).outlineStyle==='dashed'")
+ page.keyboard.press('Escape')
+ for width,height in [(1920,1080),(390,844)]:
+  page.set_viewport_size({'width':width,'height':height})
+  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+  page.screenshot(path=str(ART/('clarity-'+str(width)+'.png')),full_page=False)
+ page.locator('[data-action=map-zoom]').click()
+ assert page.locator('.map-scroll').evaluate('(el)=>el.scrollWidth>el.clientWidth')
+ assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+ page.locator('.map-scroll').evaluate('(el)=>el.scrollLeft=150')
+ page.locator('[data-action=card]').first.click()
+ assert page.locator('.map-scroll').evaluate('(el)=>el.scrollLeft')>=140
+ page.locator('[data-action=map-zoom]').click()
+ page.evaluate('navigator.serviceWorker.ready')
+ page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ ctx.set_offline(True);page.reload();page.wait_for_selector('.clarity-board')
+ assert page.locator('.map-hero-mark').count()==1
+ assert not errors and not failed,(errors,failed)
+ print('Clarity: tactical vs atmospheric, labels, hero/enemy badges, inspection, legal tiles, persistent preference, local zoom and offline PASS')
  browser.close()
