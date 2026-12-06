@@ -58,7 +58,7 @@ export function scoreStep(scene,index){
  // Four related phrases: original motif, octave response, sparse passage, cadential answer.
  const m=t.melody[i];
  if(m!==null&&(!quiet||i%2===0)){
-  const pitch=m+(phrase===1&&i%4===2?12:phrase===3&&i>=12?-12:0);
+  const pitch=m+(phrase===1&&i%4===2?12:phrase===2&&combatScenes.has(id)&&i%4===0?-12:phrase===3&&i>=12?-12:0);
   add(pitch,a.texture==='stone'?'sine':'triangle',quiet?.034:.058,beat*(phrase===3?1.35:1.55),.025,'melody');
  }
  if(!quiet&&((a.texture==='crystal'&&i%4===3)||(a.texture==='stone'&&i%8===5)||(a.texture==='embers'&&i%8===6)||(a.texture==='abyss'&&i%8===7))){
