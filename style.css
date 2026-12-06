@@ -340,3 +340,51 @@ body.eternal-ui .expedition-command,body.eternal-ui .expedition-world{min-width:
  body.eternal-ui:not(.large-text) .expedition-world .art-tools{margin:5px 0 0}
 }
 @media(min-width:1100px){body.eternal-ui:not(.large-text) .expedition-map .board{max-width:min(100%,clamp(500px,calc((100vh - 320px) * 1.33333),1240px))}}
+
+/* Preview 20: an interactive settlement assembled from existing original art. */
+.settlement{display:grid;gap:12px;min-width:0}
+.settlement-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.settlement-header h2{margin:4px 0}
+.settlement-summary{min-width:0}
+.settlement-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,300px);gap:14px;align-items:stretch}
+.settlement-map{min-width:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:12px;border:3px double #84623e;border-radius:4px;background:linear-gradient(#1716169e,#100e0cd9),url('assets/art/masterpiece/tilesets/regional/0-void-0.png') repeat;background-size:auto,128px;image-rendering:pixelated}
+.settlement-fire{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid #795737;background:#1f1712;border-radius:4px;color:#edc584}
+.settlement-fire-art{width:64px;height:64px;object-fit:contain;image-rendering:pixelated}
+.settlement-fire small{display:block;color:#dbccb7;margin-top:3px}
+.settlement-plot{position:relative;min-width:0;min-height:145px;display:grid;grid-template-rows:minmax(90px,1fr) auto auto;gap:4px;justify-items:stretch;align-items:center;text-align:left;overflow:hidden;padding:7px;border:1px solid #7d6650;background:linear-gradient(180deg,#34291f,#171511);color:#f2dfbe}
+.settlement-plot[aria-pressed=true]{border:2px solid #f3cb81;box-shadow:inset 0 0 0 2px #8b5a2a;outline-offset:1px}
+.settlement-plot:focus-visible{outline:3px solid #fff1bd;outline-offset:2px;z-index:1}
+.settlement-plot.level-0 .plot-art{filter:saturate(.55) brightness(.78)}
+.plot-art,.settlement-detail-art{position:relative;min-width:0;display:block;min-height:92px;background:radial-gradient(ellipse at 50% 70%,#75543555,transparent 70%);isolation:isolate}
+.plot-layer{position:absolute;object-fit:contain;image-rendering:pixelated;pointer-events:none;filter:drop-shadow(2px 3px 1px #0008)}
+.layer-0{width:92px;height:92px;left:50%;bottom:0;transform:translateX(-50%);z-index:2}
+.level-2 .layer-0,.level-3 .layer-0{width:84px;height:84px;left:43%}
+.layer-1{width:55px;height:55px;left:56%;bottom:0;z-index:3}
+.layer-2{width:48px;height:48px;left:5%;bottom:1px;z-index:1}
+.plot-label{display:flex;justify-content:space-between;align-items:center;gap:5px;flex-wrap:wrap}
+.plot-label b{overflow-wrap:anywhere}
+.plot-label>span{font:12px monospace;color:#f0c887}
+.settlement-plot small{color:#d8cab6}
+.settlement-plot.level-3{border-color:#b9955e}
+.settlement-detail{border:1px solid var(--line);background:#11191e;padding:14px;border-radius:4px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.settlement-detail h3,.settlement-detail h4{margin:0;color:var(--gold)}
+.settlement-detail-art{min-height:120px;background:linear-gradient(#211b17a0,#211b1750),url('assets/art/masterpiece/tilesets/regional/0-void-2.png') repeat;background-size:auto,128px;border:1px solid var(--line)}
+.settlement-detail-art .layer-0{height:112px;width:112px}
+.settlement-detail-art .layer-1{height:70px;width:70px}
+.settlement-detail-art .layer-2{height:60px;width:60px}
+.settlement-levels{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.settlement-levels span{text-align:center;border:1px solid var(--line);padding:3px;color:var(--muted)}
+.settlement-levels .reached{background:#654322;color:#fff4d8;border-color:var(--gold)}
+.settlement-cost{display:grid;gap:5px}
+.settlement-cost>div{display:grid;grid-template-columns:1fr auto;gap:2px;padding:6px;border:1px solid var(--line);min-width:0}
+.settlement-cost small{grid-column:1/-1;color:var(--green)}
+.settlement-cost .shortage small{color:var(--red)}
+.settlement-detail>.primary{margin-top:auto;min-height:44px;white-space:normal}
+.settlement-status{font-size:.9em;color:var(--muted)}
+.high-contrast .settlement-map,.high-contrast .settlement-fire,.high-contrast .settlement-plot,.high-contrast .settlement-detail,.high-contrast .settlement-detail-art{background:#080808;border-color:#fff;color:#fff}
+.high-contrast .settlement-plot[aria-pressed=true]{outline:3px solid #fff;outline-offset:-4px}
+.high-contrast .settlement-plot small,.high-contrast .settlement-fire small,.high-contrast .plot-label>span{color:#fff}
+.large-text .settlement-layout{grid-template-columns:1fr}
+.large-text .settlement-plot{min-height:160px}
+@media(max-width:850px){.settlement-layout{grid-template-columns:1fr}.settlement-detail{gap:8px}.settlement-detail-art{min-height:120px}}
+@media(max-width:480px){.settlement{padding:9px}.settlement-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:6px}.settlement-plot{min-height:130px;padding:5px}.layer-0{width:76px;height:76px}.layer-1{width:44px;height:44px;left:53%}.layer-2{width:38px;height:38px}.level-2 .layer-0,.level-3 .layer-0{width:66px;height:66px;left:40%}.settlement-summary .resource{font-size:11px;padding:5px}.settlement-header h2{overflow-wrap:anywhere}}
