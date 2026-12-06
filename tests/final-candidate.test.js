@@ -51,7 +51,7 @@ test('service worker serves current cached shell and assets, never a different c
  const code=readFileSync(new URL('../sw.js',import.meta.url),'utf8'),listeners={},calls=[];
  const cache={match:async req=>{const key=typeof req==='string'?req:req.url;calls.push(key);return key==='./index.html'?'rc2-shell':key.endsWith('/src/ui.js')?'rc2-ui':undefined;}};
  const self={registration:{scope:'https://example.test/Ashen-cycle-404/'},location:{origin:'https://example.test'},addEventListener:(name,fn)=>listeners[name]=fn};
- const caches={open:async name=>{assert.equal(name,'ashen-cycle-eternal-1.0.0-rc.4');return cache;},match(){throw Error('global cache lookup');}};
+ const caches={open:async name=>{assert.equal(name,'ashen-cycle-eternal-1.0.0-rc.5');return cache;},match(){throw Error('global cache lookup');}};
  let network=0;vm.runInNewContext(code,{self,caches,URL,fetch:async()=>{network++;return 'network';}});
  async function request(url,mode='navigate',method='GET'){let p;listeners.fetch({request:{url,mode,method},respondWith:promise=>p=promise});return p;}
  assert.equal(await request(self.registration.scope+'?art=classic'),'rc2-shell');
