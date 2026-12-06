@@ -308,3 +308,34 @@ with sync_playwright() as pw:
  assert not errors and not failed,(errors,failed)
  print('Synergies: recipe guide, legal placement preview, real attack, persistence, mobile, offline and dissolution PASS')
  browser.close()
+
+# Preview 23: actual Web Audio nodes, adaptive scene changes and deterministic score.
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(headless=True)
+ ctx=browser.new_context(viewport={'width':1280,'height':800})
+ page=ctx.new_page();errors=[];failed=[]
+ page.on('pageerror',lambda e:errors.append(str(e)))
+ page.on('response',lambda r:failed.append(str(r.status)+' '+r.url) if r.status>=400 else None)
+ page.goto(ETERNAL_BASE);page.wait_for_selector('[data-action=start]')
+ page.locator('[data-view=settings]').click()
+ page.locator('.score-catalog summary').click()
+ assert page.locator('.score-groups p').count()==15
+ page.locator('#music').check()
+ page.locator('#sound').check()
+ page.screenshot(path=str(ART/'soundtrack-catalog.png'),full_page=True)
+ result=page.evaluate("""async()=>{const {AshAudio,tracks,scoreStep,musicScene,regionalBattles}=await import('./src/audio.js');const {freshProfile,startRun,beginBattle}=await import('./src/engine.js');const p=freshProfile();p.unlocked=3;const actual=[];for(let i=0;i<4;i++){p.run=null;startRun(p,'sentinel',i,42);actual.push(musicScene(p,'run'));beginBattle(p,['shade']);actual.push(musicScene(p,'run'));}const a=new AshAudio();const s={music:true,sound:true,volume:.5,musicVolume:.4,effectsVolume:.8};a.sync(s,'ash');await a.unlock();if(a.ctx.state!=='running')throw Error('Web Audio context did not resume');const first=a.activeBus;const initial=a.nodes.size;await new Promise(r=>setTimeout(r,120));a.sync(s,'choirBattle');const switched=a.activeBus!==first;await new Promise(r=>setTimeout(r,650));const retired=!a.sceneBuses.has(first);a.play('critical');a.sync({...s,sound:false},'choirBattle');a.sync(s,'void',true);await new Promise(r=>setTimeout(r,200));const silent=a.timer===null&&a.activeBus===null&&a.sceneBuses.size===0&&a.nodes.size===0;a.sync(s,'saltBattle',false,true);const resumed=a.activeBus!==null&&a.timer!==null;const bounded=a.nodes.size<=96;a.stopMusic();await a.ctx.close();return {tracks:Object.keys(tracks).length,actual,initial,switched,retired,silent,resumed,bounded};}""")
+ assert result['tracks']==15 and result['initial']>0
+ assert result['actual']==['ash','battle','choir','choirBattle','salt','saltBattle','void','voidBattle']
+ assert all(result[k] for k in ['switched','retired','silent','resumed','bounded']),result
+ page.locator('[data-view=camp]').click();page.locator('#seed').fill('42');page.locator('[data-action=start]').click()
+ assert page.locator('.now-playing').get_attribute('data-scene')=='ash'
+ assert 'Sendero de brasas' in page.locator('.now-playing').inner_text()
+ page.locator('[data-view=settings]').click();page.locator('#music').uncheck();page.locator('#sound').uncheck()
+ page.evaluate('navigator.serviceWorker.ready')
+ page.wait_for_function('!!navigator.serviceWorker.controller',timeout=60000)
+ ctx.set_offline(True);page.reload();page.locator('[data-view=settings]').click();page.locator('.score-catalog summary').click()
+ assert page.locator('.score-groups p').count()==15
+ assert not page.locator('#music').is_checked()
+ assert not errors and not failed,(errors,failed)
+ print('Score: 15 themes, regional routing, real oscillator scheduling, crossfade cleanup, hidden mute, resume and offline PASS')
+ browser.close()

@@ -438,3 +438,12 @@ body.eternal-ui .expedition-sidebar .scroll:has(.relic-item){max-height:440px}
 .high-contrast .synergy-recipe small,.high-contrast .synergy-recipe b{color:#fff}
 .high-contrast .tile.synergy-preview,.high-contrast .tile.synergy-loss-preview{outline-color:white!important}
 @media(max-width:480px){.synergy-mark{width:11px;height:11px;font-size:8px;bottom:1px;left:1px}.synergy-toolbar button{min-height:38px}}
+
+/* Preview 23: score catalog and current soundtrack information. */
+.score-catalog{margin:8px 0;padding:9px;border:1px solid var(--line);background:#121c20}
+.score-catalog summary{cursor:pointer;color:var(--gold);font-weight:bold;line-height:1.5}
+.score-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:7px;margin-top:8px}
+.score-groups>section{padding:9px;border:1px solid var(--line);min-width:0;background:#171d20}
+.score-groups b{color:var(--gold)}.score-groups p{font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+.now-playing{flex-basis:100%;font-size:11px;overflow-wrap:anywhere}
+.high-contrast .score-catalog,.high-contrast .score-groups>section{background:#000;border-color:#fff}
